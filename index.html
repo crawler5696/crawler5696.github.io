@@ -1342,8 +1342,8 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
 
 </style>
 <style id="nrTrack">
-  /* 📈 포착 성적 (v214) — 우리가 짚은 자리가 어떻게 됐는지 보는 계측기.
-     게스트도 보는 화면이라 **추천일 · 진행/마감 · 누적%** 세 칸만 둔다(종목은 잠금 안). */
+  /* 📈 포착 성적 (v215) — 우리가 짚은 자리가 어떻게 됐는지 보는 계측기.
+     게스트도 보는 화면이라 **추천일 · 진행/마감 · 누적%** 세 칸만 둔다(무리 이름·종목은 잠금 안). */
   .tk-panel{margin:14px 0 4px;border:1px solid rgba(32,28,24,.10);background:rgba(32,28,24,.030);border-radius:12px;padding:0 11px}
   .tk-panel>summary{display:flex;align-items:center;gap:6px;cursor:pointer;list-style:none;font-size:13.5px;font-weight:800;
     color:#3e362f;padding:10px 0;letter-spacing:-.2px}
@@ -1356,7 +1356,7 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
   .tk-sum b{color:#2f2a24;font-weight:800}
   .tk-tbl{display:flex;flex-direction:column}
   .tk-hd,.tk-r{display:grid;grid-template-columns:62px 1fr 66px;align-items:center;column-gap:6px}
-  .tk-tbl.lock .tk-hd,.tk-tbl.lock .tk-r{grid-template-columns:44px 50px minmax(0,1fr) 58px}
+  .tk-tbl.lock .tk-hd,.tk-tbl.lock .tk-r{grid-template-columns:44px minmax(0,1fr) 44px 58px}
   .tk-hd{font-size:10.5px;font-weight:800;color:#8a8279;letter-spacing:0;padding:0 1px 4px;border-bottom:1px solid rgba(32,28,24,.10);white-space:nowrap}
   .tk-hd .tk-c{text-align:right}
   .tk-r{padding:6px 1px;border-bottom:1px solid rgba(32,28,24,.07);min-width:0}
@@ -1367,6 +1367,18 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
   .tk-c{text-align:right;font-size:12.5px;font-weight:800;color:#4a423a;font-variant-numeric:tabular-nums;letter-spacing:-.2px}
   .tk-c.up{color:var(--up)}
   .tk-n{min-width:0;font-size:12.5px;font-weight:800;color:#2f2a24;letter-spacing:-.2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  /* v215 — 무리 한 줄에 **종목명 + 종목별 누적%**(최대 3개). 좁은 폰에서도 이름이 잘리지 않게 줄을 따로 쓴다. */
+  .tk-st{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 0;
+    margin-top:2px;font-size:11.5px;font-weight:700;color:#4a423a;letter-spacing:-.2px;line-height:1.45}
+  .tk-st i{font-style:normal;white-space:nowrap}
+  .tk-st i b{font-weight:800;color:#2f2a24;text-decoration:none}
+  .tk-st i.up b{color:var(--up)}
+  .tk-st i.dn b{color:#00257b}
+  .tk-st i.shut b{color:#8d857b}
+  .tk-st i em{font-style:normal;font-size:10.5px;font-weight:700;color:#8d857b}
+  .tk-st s{text-decoration:none;color:#a39a91;margin:0 4px}
+  .tk-note{margin:0 1px 7px;font-size:10.5px;font-weight:600;line-height:1.5;color:#7a726a;letter-spacing:-.15px}
+  .tk-note b{color:#4a423a;font-weight:800}
   .tk-th{display:block;font-size:11px;font-weight:600;color:#7a726a;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;letter-spacing:-.2px}
   .tk-why{display:block;font-size:10.5px;font-weight:700;color:#8d857b;letter-spacing:-.1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .tk-more{width:100%;appearance:none;border:1px dashed rgba(32,28,24,.16);background:transparent;color:#6a625a;
@@ -1385,6 +1397,14 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
   html[data-theme="dark"] .tk-c{color:#c2cee0}
   html[data-theme="dark"] .tk-c.up{color:var(--up)}
   html[data-theme="dark"] .tk-n{color:#eef2f7}
+  html[data-theme="dark"] .tk-st{color:#c2cee0}
+  html[data-theme="dark"] .tk-st i b{color:#eef2f7}
+  html[data-theme="dark"] .tk-st i.up b{color:var(--up)}
+  html[data-theme="dark"] .tk-st i.dn b{color:#7ea2ff}
+  html[data-theme="dark"] .tk-st i.shut b,html[data-theme="dark"] .tk-st i em{color:#8b98ad}
+  html[data-theme="dark"] .tk-st s{color:#6f7c90}
+  html[data-theme="dark"] .tk-note{color:#9aa7bd}
+  html[data-theme="dark"] .tk-note b{color:#ced8e7}
   html[data-theme="dark"] .tk-th,html[data-theme="dark"] .tk-why{color:#9aa7bd}
   html[data-theme="dark"] .tk-more{color:#9aa7bd;border-color:rgba(255,255,255,.18)}
 </style>
@@ -1981,9 +2001,9 @@ function renderNews(force){
   more.textContent = state.more ? '이슈 접기' : '이슈 더 보기';
 }
 
-/* 📈 포착 성적 (v214) — 우리가 짚은 자리가 어떻게 됐는지 보는 계측기.
+/* 📈 포착 성적 (v215) — 우리가 짚은 자리가 어떻게 됐는지 보는 계측기.
    게스트도 보는 news 탭 패널이라 **추천일 · 진행/마감 · 누적%** 세 칸만 그린다.
-   종목명·테마는 잠금 안(⚡ 발몽)에서만 — 자료도 따로다(data/track_public.json ↔ today_apply.json). */
+   무리 이름·종목명은 잠금 안(⚡ 발몽)에서만 — 자료도 따로다(data/track_public.json ↔ today_apply.json). */
 const TRACK_SRC = 'data/track_public.json';
 const TRACK_FIRST = 10;
 let trackDoc = null, trackWait = null, trackAll = false;
