@@ -2547,13 +2547,13 @@ async function loadCalendarPrivate(){
     let d = null;
     try{
       const res = await fetch(CAL_SRC + '?_=' + Date.now(), {cache:'no-store'});
-      if(!res.ok){ window.__caldbg = 'http:' + res.status; return null; }
+      if(!res.ok) return null;
       d = await res.json();
-    }catch(err){ window.__caldbg = 'fetch:' + (err && err.name) + ':' + (err && err.message); return null; }
+    }catch(err){ return null; }
     try{
       
       return (Number(d && d.enc) === 1) ? await hotDecrypt(d, code) : d;
-    }catch(err){ window.__caldbg = 'dec:' + (err && err.name) + ':' + (err && err.message); return null; }
+    }catch(err){ return null; }
   })().then(d => { if(d && visOn()) calPriv = d; calPrivLoading = null; return d; },
             () => { calPrivLoading = null; return null; });
   return calPrivLoading;
@@ -2565,13 +2565,14 @@ function calReset(){
 }
 
 async function ensureCalendar(){
-  if(state.calendar && calVis === visOn()) return state.calendar;
-  if(state.calendar && calVis !== visOn()) calReset();
-  let d = visOn() ? await loadCalendarPrivate() : null;
+  const wasOn = visOn();                     /* 자료를 받기 시작할 때의 잠금 상태 */
+  if(state.calendar && calVis === wasOn) return state.calendar;
+  if(state.calendar && calVis !== wasOn) calReset();
+  let d = wasOn ? await loadCalendarPrivate() : null;
   if(!d || !(d.months || []).length) d = await loadCalendar();
   if(!d || !(d.months || []).length) return null;
   state.calendar = d;
-  calVis = visOn();
+  calVis = wasOn;                            /* 받는 사이에 잠금이 풀려도 공개 껍데기를 잠금 자료로 굳히지 않는다 */
   LEADER_RANK = null;                    
   for(const m of ((d.months) || [])){
     for(const t of (m.themes || [])){
