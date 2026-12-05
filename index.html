@@ -1691,17 +1691,20 @@ let TABS = ['news', 'track', 'map', 'now', 'truth'];
 
 const TAB_ROLE = {
   news: '<b>📰 뉴스</b> — 오늘 자금 방향 · 주요 뉴스',
-  track: '<b>📈 추천주</b> — 1~12달내 자리 · 새 뉴스 · 다가오는 일정이 맞은 종목만 자동 선별해 추적',
+  track: '<b>📈 추천주</b> — 추천가 대비 지금 %',
   map: '<b>🎯 통합 레이더</b> — 📅 테마달력',
-  now: '<b>⚡ 발몽</b> — 다가오는 일정에 걸린 테마 · 대장(1등 고정) · 반응 없는 졸개 확인용',
-  truth: '<b>🔥 진위</b> — 이미 지난 일정과 최근 반등한 무리가 진짜 살아 있는지 검증',
+  now: '<b>⚡ 발몽</b> — 오늘 적용',
+  truth: '<b>🔥 진위</b>',
 };
+const TAB_ROLE_PRIV = Object.create(null);
+let ROLE_PRIV = false;
 
 function paintTabRole(name){
   const el = $('#tabRole');
   if(!el) return;
   el.hidden = false;
-  let h = (name in TAB_ROLE) ? TAB_ROLE[name] : TAB_ROLE.news;
+  let h = (ROLE_PRIV && TAB_ROLE_PRIV[name]) ? TAB_ROLE_PRIV[name]
+        : ((name in TAB_ROLE) ? TAB_ROLE[name] : TAB_ROLE.news);
   el.innerHTML = h;
   el.hidden = !String(h || '').trim();
 }
@@ -5194,6 +5197,7 @@ function paintLock(){
   if(!on) P11();                         
   
   if(!on && chartCur && $('#chartOv') && !$('#chartOv').hidden) chartThemePaint(chartCur);
+  ROLE_PRIV = on;
   paintTabRole(state.tab);
   if(state.tab === 'map') renderMap();
 }
