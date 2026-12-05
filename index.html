@@ -1342,51 +1342,62 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
 
 </style>
 <style id="nrTrack">
-  /* 📈 포착 성적 (v214) — 우리가 짚은 자리가 어떻게 됐는지 보는 계측기.
-     게스트도 보는 화면이라 **추천일 · 진행/마감 · 누적%** 세 칸만 둔다(종목은 잠금 안). */
-  .tk-panel{margin:14px 0 4px;border:1px solid rgba(32,28,24,.10);background:rgba(32,28,24,.030);border-radius:12px;padding:0 11px}
-  .tk-panel>summary{display:flex;align-items:center;gap:6px;cursor:pointer;list-style:none;font-size:13.5px;font-weight:800;
-    color:#3e362f;padding:10px 0;letter-spacing:-.2px}
-  .tk-panel>summary::-webkit-details-marker{display:none}
-  .tk-panel>summary::after{content:"▾";margin-left:8px;font-weight:700;opacity:.5}
-  .tk-panel[open]>summary::after{content:"▴"}
-  .tk-panel>summary .tk-sub{margin-left:auto;font-size:11.5px;font-weight:700;color:#6a625a;letter-spacing:0}
-  .tk-body{padding:0 0 10px}
-  .tk-sum{font-size:11.5px;color:#6a625a;padding:0 1px 6px;letter-spacing:-.2px}
-  .tk-sum b{color:#2f2a24;font-weight:800}
-  .tk-tbl{display:flex;flex-direction:column}
-  .tk-hd,.tk-r{display:grid;grid-template-columns:62px 1fr 66px;align-items:center;column-gap:6px}
-  .tk-tbl.lock .tk-hd,.tk-tbl.lock .tk-r{grid-template-columns:44px 50px minmax(0,1fr) 58px}
-  .tk-hd{font-size:10.5px;font-weight:800;color:#8a8279;letter-spacing:0;padding:0 1px 4px;border-bottom:1px solid rgba(32,28,24,.10);white-space:nowrap}
-  .tk-hd .tk-c{text-align:right}
-  .tk-r{padding:6px 1px;border-bottom:1px solid rgba(32,28,24,.07);min-width:0}
+  /* 📈 추천주 (v217) — 사람이 고른 종목의 추천가와 지금까지 %.
+     게스트는 종목명 자리에 ***** 만 — 종목명·코드·테마·마감 사유는 잠금 안에서만 그린다.
+     표 다섯 칸: 날짜 | 추천가 | 종목명 | 진행/마감 | % · 마감 줄은 아래로. */
+  .tabs{grid-template-columns:repeat(4,1fr)}
+  .tabs.tab5{grid-template-columns:repeat(5,1fr);gap:2px}
+  .tabs .tab .tl{display:inline}
+  .tabs .tab .ts{display:none}
+  @media (max-width:400px){ .tabs .tab .tl{display:none} .tabs .tab .ts{display:inline} }
+  .tabs.tab5 .tab .tl{display:none}
+  .tabs.tab5 .tab .ts{display:inline}
+  @media (max-width:410px){ .tabs .tab{font-size:13.2px;letter-spacing:-.4px;padding:6px 1px} }
+  @media (max-width:360px){ .tabs .tab{font-size:12.4px;letter-spacing:-.5px} }
+  @media (max-width:410px){ .tabs.tab5 .tab{font-size:12px;letter-spacing:-.5px;padding:6px 0} }
+  @media (max-width:360px){ .tabs.tab5 .tab{font-size:11.3px;letter-spacing:-.6px} }
+  .tabs .tab[hidden]{display:none}
+
+  .tk-tbl{display:flex;flex-direction:column;margin:4px 0 6px;padding:8px 11px 6px;
+    border:1px solid rgba(32,28,24,.10);background:rgba(32,28,24,.030);border-radius:12px}
+  .tk-hd,.tk-r{display:grid;grid-template-columns:46px 64px minmax(0,1fr) 50px 56px;
+    align-items:center;column-gap:5px}
+  .tk-hd{font-size:10.5px;font-weight:800;color:#8a8279;letter-spacing:0;padding:0 1px 5px;
+    border-bottom:1px solid rgba(32,28,24,.10);white-space:nowrap}
+  .tk-hd .h-p{text-align:right}
+  .tk-hd .h-s{text-align:center}
+  .tk-hd .h-c{text-align:right}
+  .tk-r{padding:8px 1px;border-bottom:1px solid rgba(32,28,24,.07);min-width:0}
   .tk-r:last-child{border-bottom:0}
-  .tk-d{font-size:12px;font-weight:700;color:#4a423a;font-variant-numeric:tabular-nums;letter-spacing:-.2px}
-  .tk-s{font-size:11px;font-weight:800;color:#4a423a;white-space:nowrap}
-  .tk-s.shut{color:#8d857b}
-  .tk-c{text-align:right;font-size:12.5px;font-weight:800;color:#4a423a;font-variant-numeric:tabular-nums;letter-spacing:-.2px}
+  .tk-d{font-size:12px;font-weight:700;color:#4a423a;font-variant-numeric:tabular-nums;
+    letter-spacing:-.2px;white-space:nowrap}
+  .tk-p{text-align:right;font-size:12px;font-weight:700;color:#4a423a;
+    font-variant-numeric:tabular-nums;letter-spacing:-.3px;white-space:nowrap}
+  .tk-nm{min-width:0;font-size:13px;font-weight:800;color:#2f2a24;letter-spacing:-.2px;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .tk-nm[data-code]{cursor:pointer;border-bottom:1px dashed rgba(143,178,255,.42)}
+  .tk-why{display:block;font-size:10.5px;font-weight:700;color:#8d857b;letter-spacing:-.1px;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .tk-st{text-align:center;font-size:11px;font-weight:800;color:#4a423a;white-space:nowrap;letter-spacing:-.3px}
+  .tk-st.shut{color:#8d857b}
+  .tk-c{text-align:right;font-size:12.5px;font-weight:800;color:#4a423a;
+    font-variant-numeric:tabular-nums;letter-spacing:-.2px;white-space:nowrap}
   .tk-c.up{color:var(--up)}
-  .tk-n{min-width:0;font-size:12.5px;font-weight:800;color:#2f2a24;letter-spacing:-.2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .tk-th{display:block;font-size:11px;font-weight:600;color:#7a726a;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;letter-spacing:-.2px}
-  .tk-why{display:block;font-size:10.5px;font-weight:700;color:#8d857b;letter-spacing:-.1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .tk-more{width:100%;appearance:none;border:1px dashed rgba(32,28,24,.16);background:transparent;color:#6a625a;
-    font-family:inherit;font-size:11.5px;font-weight:700;padding:6px;border-radius:9px;margin-top:7px;cursor:pointer}
-  .tk-more:active{opacity:.7}
-  .tk-empty{font-size:12px;color:#8a8279;padding:6px 1px 2px}
-  html[data-theme="dark"] .tk-panel{background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.12)}
-  html[data-theme="dark"] .tk-panel>summary{color:#ced8e7}
-  html[data-theme="dark"] .tk-panel>summary .tk-sub{color:#9aa7bd}
-  html[data-theme="dark"] .tk-sum{color:#9aa7bd}
-  html[data-theme="dark"] .tk-sum b{color:#eef2f7}
+  .tk-mask{color:#8d857b;font-weight:800;letter-spacing:1px}
+  .tk-empty{font-size:12px;color:#8a8279;padding:8px 1px 4px}
+
+  html[data-theme="dark"] .tk-tbl{background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.12)}
   html[data-theme="dark"] .tk-hd{color:#8b98ad;border-bottom-color:rgba(255,255,255,.14)}
   html[data-theme="dark"] .tk-r{border-bottom-color:rgba(255,255,255,.09)}
-  html[data-theme="dark"] .tk-d,html[data-theme="dark"] .tk-s{color:#c2cee0}
-  html[data-theme="dark"] .tk-s.shut{color:#8b98ad}
+  html[data-theme="dark"] .tk-d,html[data-theme="dark"] .tk-p{color:#c2cee0}
+  html[data-theme="dark"] .tk-nm{color:#eef2f7}
+  html[data-theme="dark"] .tk-why{color:#9aa7bd}
+  html[data-theme="dark"] .tk-st{color:#c2cee0}
+  html[data-theme="dark"] .tk-st.shut{color:#8b98ad}
   html[data-theme="dark"] .tk-c{color:#c2cee0}
   html[data-theme="dark"] .tk-c.up{color:var(--up)}
-  html[data-theme="dark"] .tk-n{color:#eef2f7}
-  html[data-theme="dark"] .tk-th,html[data-theme="dark"] .tk-why{color:#9aa7bd}
-  html[data-theme="dark"] .tk-more{color:#9aa7bd;border-color:rgba(255,255,255,.18)}
+  html[data-theme="dark"] .tk-mask{color:#9aa7bd}
+  html[data-theme="dark"] .tk-empty{color:#8b98ad}
 </style>
 </head>
 <body>
@@ -1427,8 +1438,9 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
       <button class="thbtn" id="btnTheme" type="button" aria-label="화면 밝기 바꾸기" title="낮에는 ☀️ 미색, 밤에는 🌙 다크">
         <b id="thIcon" aria-hidden="true">☀️</b><span id="thTxt">미색</span></button>
     </div>
-    <div class="tabs tab3" id="tabsBar" role="tablist" aria-label="화면 전환">
+    <div class="tabs" id="tabsBar" role="tablist" aria-label="화면 전환">
       <button class="tab" role="tab" data-tab="news" aria-selected="true">📰 뉴스</button>
+      <button class="tab trk" role="tab" data-tab="track" aria-selected="false" aria-label="추천주">📈 추천주</button>
       <button class="tab map" role="tab" data-tab="map" aria-selected="false" aria-label="통합 레이더"><span class="tl">🎯 통합 레이더</span><span class="ts">🎯 레이더</span></button>
       <button class="tab now" role="tab" data-tab="now" aria-selected="false" aria-label="발몽 — 오늘 적용">⚡ 발몽</button>
       <button class="tab truth" role="tab" data-tab="truth" aria-selected="false" aria-label="진위 — 지난 일정 생존 · 두 달 무리 반등" hidden>🔥 진위</button>
@@ -1456,18 +1468,14 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
       <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
     </div>
     <button class="more" id="moreIssues" hidden>이슈 더 보기</button>
+    </div>
+  </section>
 
-    <details class="tk-panel" id="trackPanel" hidden>
-      <summary><b>📈 포착 성적</b><span class="tk-sub" id="trackSub"></span></summary>
-      <div class="tk-body">
-        <div class="tk-sum" id="trackSum"></div>
-        <div class="tk-tbl" id="trackTbl">
-          <div class="tk-hd"><span>추천일</span><span>진행/마감</span><span class="tk-c">누적%</span></div>
-          <div id="trackRows"></div>
-        </div>
-        <button class="tk-more" id="trackMore" type="button" hidden></button>
-      </div>
-    </details>
+  <section class="view" data-view="track" id="view-track" hidden>
+    <div class="viewhead"><b>📈 추천주</b><span id="trackSub"></span></div>
+    <div class="tk-tbl" id="trackTbl">
+      <div class="tk-hd"><span class="h-d">날짜</span><span class="h-p">추천가</span><span class="h-n">종목명</span><span class="h-s">진행/마감</span><span class="h-c">%</span></div>
+      <div id="trackRows"><div class="tk-empty">불러오는 중…</div></div>
     </div>
   </section>
 
@@ -1640,7 +1648,7 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
 <script>
 
 const privFns = Object.create(null);
-const PRIV_ASYNC = {1:1, 2:1, 3:1, 4:1, 5:1, 6:1, 10:1, 12:1, 13:1, 15:1, 16:1, 17:1, 18:1, 19:1, 20:1, 21:1, 22:1, 24:1, 25:1, 26:1, 27:1};
+const PRIV_ASYNC = {1:1, 2:1, 3:1, 4:1, 5:1, 6:1, 10:1, 12:1, 13:1, 15:1, 16:1, 17:1, 18:1, 19:1, 20:1, 21:1, 22:1, 24:1, 25:1, 26:1, 27:1, 28:1};
 const PRIV_EMPTY = {7:'', 8:'', 9:() => [], 23:null};      
 function privCall(n, a){
   const f = privFns[n];
@@ -1675,13 +1683,15 @@ function P23(){ return privCall(23, arguments); }
 function P24(){ return privCall(24, arguments); }   
 function P26(){ return privCall(26, arguments); }   
 function P27(){ return privCall(27, arguments); }   
+function P28(){ return privCall(28, arguments); }   
 
 const state = { data:null, calendar:null, radar:null, month:null, tab:'news', more:false, open:new Set(), sameOpen:new Set(), hotOpen:new Set(), flowOpen:new Set(), calKind:'동반테마' };
 
-let TABS = ['news', 'map', 'now', 'truth'];
+let TABS = ['news', 'track', 'map', 'now', 'truth'];
 
 const TAB_ROLE = {
   news: '<b>📰 뉴스</b> — 오늘 자금 방향 · 주요 뉴스',
+  track: '<b>📈 추천주</b> — 추천가 대비 지금 %',
   map: '<b>🎯 통합 레이더</b> — 📅 테마달력',
   now: '<b>⚡ 발몽</b> — 일정순 · 주요포인트 · 대장주/졸개',
   truth: '<b>🔥 진위</b> — 지난 일정 · 두 달 무리 반등 · 재료 살아있나',
@@ -1778,7 +1788,7 @@ function issueList(){
 
 function normTab(n){
   n = String(n || '').replace('#', '');
-  const m = {news:'news', map:'map', radar:'map', calendar:'map', hotbar:'map', now:'now', truth:'truth', result:'', lab:''};
+  const m = {news:'news', track:'track', map:'map', radar:'map', calendar:'map', hotbar:'map', now:'now', truth:'truth', result:'', lab:''};
   return m[n] || '';
 }
 function legacySub(n){
@@ -1796,6 +1806,7 @@ function switchTab(name, keepScroll){
   if(!keepScroll) window.scrollTo({top:0});
   paintTabRole(name);
   if(name === 'news'){ renderNews(false); }
+  if(name === 'track') renderTrackTab();
   if(name === 'map') renderMap();
   if(name === 'now') renderNowTab();
   if(name === 'truth') renderTruthTab();
@@ -1981,12 +1992,12 @@ function renderNews(force){
   more.textContent = state.more ? '이슈 접기' : '이슈 더 보기';
 }
 
-/* 📈 포착 성적 (v214) — 우리가 짚은 자리가 어떻게 됐는지 보는 계측기.
-   게스트도 보는 news 탭 패널이라 **추천일 · 진행/마감 · 누적%** 세 칸만 그린다.
-   종목명·테마는 잠금 안(⚡ 발몽)에서만 — 자료도 따로다(data/track_public.json ↔ today_apply.json). */
+/* 📈 추천주 (v217) — 고른 종목의 추천가와 지금까지 %.
+   다섯 칸: 날짜 | 추천가 | 종목명 | 진행/마감 | % — 진행 위, 마감 아래.
+   게스트는 종목명 자리에 ***** 만 그린다(공개 자료에 이름 자체가 없다).
+   잠금 안의 종목명·마감 사유는 이 파일이 아니라 잠긴 자료에서 그린다(P28). */
 const TRACK_SRC = 'data/track_public.json';
-const TRACK_FIRST = 10;
-let trackDoc = null, trackWait = null, trackAll = false;
+let trackDoc = null, trackWait = null;
 
 function trackPct(v){
   const n = Number(v);
@@ -1996,6 +2007,22 @@ function trackPct(v){
 function trackMD(s){
   const x = String(s || '').slice(0, 10);
   return x.length === 10 ? x.slice(5, 7) + '.' + x.slice(8, 10) : x;
+}
+function trackPrice(v){
+  const n = Number(v);
+  if(v === null || v === undefined || isNaN(n) || n <= 0) return '–';
+  try{ return n.toLocaleString('ko-KR'); }catch(e){ return String(n); }
+}
+/* ① 진행 위 / 마감 아래 ② 최신 추천일 순 ③ 누적 % 높은 순 */
+function trackSort(rows){
+  const st = r => (r && r.state === '마감') ? 1 : 0;
+  return (Array.isArray(rows) ? rows.slice() : []).sort((a, b) => {
+    const sa = st(a), sb = st(b);
+    if(sa !== sb) return sa - sb;
+    const da = String(a.date || ''), db = String(b.date || '');
+    if(da !== db) return da < db ? 1 : -1;
+    return (Number(b.cum) || 0) - (Number(a.cum) || 0);
+  });
 }
 async function ensureTrack(force){
   if(trackDoc && !force) return trackDoc;
@@ -2012,40 +2039,37 @@ async function ensureTrack(force){
   return trackWait;
 }
 function paintTrack(){
-  const panel = $('#trackPanel'), box = $('#trackRows'), mb = $('#trackMore');
-  if(!panel || !box) return;
-  const d = trackDoc, rows = (d && d.rows) || [];
-  if(!rows.length){ panel.hidden = true; return; }
-  panel.hidden = false;
-  const s = d.summary || {};
+  const box = $('#trackRows');
+  if(!box) return;
+  const d = trackDoc, rows = trackSort((d && d.rows) || []);
   const sub = $('#trackSub');
-  if(sub) sub.textContent = `${rows.length}건` + (d.as_of ? ` · ${trackMD(d.as_of)} 종가` : '');
-  const sum = $('#trackSum');
-  if(sum){
-    const avg = Number(s.avg);
-    const avgT = isNaN(avg) ? '–' : trackPct(avg);
-    sum.innerHTML = `진행 <b>${s.open || 0}</b> · 마감 <b>${s.closed || 0}</b> · 평균 <b${avg > 0 ? ' class="up"' : ''}>${avgT}</b>`;
+  if(sub) sub.textContent = rows.length
+    ? `${rows.length}건` + (d.as_of ? ` · ${trackMD(d.as_of)} 종가` : '')
+    : '';
+  if(!rows.length){
+    box.innerHTML = '<div class="tk-empty">아직 올린 추천주가 없습니다.</div>';
+    return;
   }
-  const shown = trackAll ? rows : rows.slice(0, TRACK_FIRST);
-  box.innerHTML = shown.map(r => {
+  box.innerHTML = rows.map(r => {
     const shut = r.state === '마감';
     const cum = Number(r.cum);
-    return `<div class="tk-r"><span class="tk-d">${esc(trackMD(r.date))}</span>` +
-      `<span class="tk-s${shut ? ' shut' : ''}">${shut ? '마감' : '진행'}</span>` +
+    return `<div class="tk-r">` +
+      `<span class="tk-d">${esc(trackMD(r.date))}</span>` +
+      `<span class="tk-p">${esc(trackPrice(r.rec_price))}</span>` +
+      `<span class="tk-nm"><span class="tk-mask">*****</span></span>` +
+      `<span class="tk-st${shut ? ' shut' : ''}">${shut ? '마감' : '진행'}</span>` +
       `<span class="tk-c${cum > 0 && !shut ? ' up' : ''}">${esc(trackPct(r.cum))}</span></div>`;
   }).join('');
-  if(mb){
-    mb.hidden = rows.length <= TRACK_FIRST;
-    mb.textContent = trackAll ? '접기' : `+ ${rows.length - TRACK_FIRST}줄 더 보기`;
-  }
 }
 function renderTrack(force){
+  if(visOn()) return;          /* 잠금 안에서는 공개 자료로 그리지 않는다(P28 이 이름까지 그린다) */
   ensureTrack(force).then(paintTrack).catch(() => {});
 }
-(function bindTrack(){
-  const mb = $('#trackMore');
-  if(mb) mb.addEventListener('click', () => { trackAll = !trackAll; paintTrack(); });
-})();
+function renderTrackTab(force){
+  if(visOn()){ P28(force); return; }   /* 잠금 안 — 종목명·마감 사유까지 */
+  renderTrack(force);
+}
+
 
 const MOOD_GOOD = ['급등','상승','반등','호실적','사상최대','수주','타결','강세','돌파','상한가','최고치','흑자','회복','기대감','신기록'];
 
@@ -5180,13 +5204,15 @@ function visPaint(){
   const tb = document.querySelector('#tabsBar .tab[data-tab="truth"]');
   if(tb) tb.hidden = !on;
   const bar = $('#tabsBar');
-  if(bar) bar.classList.toggle('tab4', !!on);
+  if(bar) bar.classList.toggle('tab5', !!on);
   if(!on){
     const ti = $('#truthInner');
     if(ti) ti.innerHTML = '';
     if(state && state.tab === 'truth') switchTab('news');
   }
   paintLock();
+  /* 📈 추천주 — 잠그면 ***** 로, 풀면 종목명까지. 그 화면에 서 있을 때 그 자리에서 다시 그린다. */
+  if(state && state.tab === 'track' && typeof renderTrackTab === 'function') renderTrackTab();
   /* ⚡ 발몽 — 잠그면 그 자리에서 바로 지운다(잠근 뒤 화면에 남지 않게). */
   if(state && state.tab === 'now' && typeof renderNowTab === 'function') renderNowTab();
   if(state && state.tab === 'truth' && typeof renderTruthTab === 'function') renderTruthTab();
