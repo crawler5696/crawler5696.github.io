@@ -1,10 +1,10 @@
-const CACHE = 'newsradar-v222';
+const CACHE = 'newsradar-v223';
 
 const SHELL = ['./', './index.html', './manifest.json', './icons/icon-192.png', './data/calendar_shell.json', './data/radar.json'];
 const NEWS_KEY = './data/news.json';
 const UPPER_KEY = './data/upper_issues.json';
 
-/* 2026-12-05 v222 — 📰 뉴스는 국내 보도만(해외·정부 보도자료 카드와 표시를 걷어냄). 이 아래 v220 — 🎯 레이더는 달 요약 중심으로 간결하게 · 탭별 도움말을 이어지는 흐름에 맞게 정리. 이 아래 v219 — 탭 위 한 줄에서 내부 기준 문구를 걷어냈다(잠금 안에서만 그 문구).
+/* 2026-12-06 v223 — 🌙/☀️ 밝기 단추가 탭 줄(🔥 진위) 위를 덮어 가리던 자리를 뉴스보기 줄 오른쪽으로 옮겼다(높이 0 상자에 떠 있던 문제). 이 아래 v222 — 📰 뉴스는 국내 보도만(해외·정부 보도자료 카드와 표시를 걷어냄). 이 아래 v220 — 🎯 레이더는 달 요약 중심으로 간결하게 · 탭별 도움말을 이어지는 흐름에 맞게 정리. 이 아래 v219 — 탭 위 한 줄에서 내부 기준 문구를 걷어냈다(잠금 안에서만 그 문구).
    구버전 캐시는 install·activate 두 번에 걸쳐 곧바로 지운다(폰에 옛 화면이 남지 않게). */
 async function purge(keep){
   try{

@@ -90,7 +90,12 @@
   @media (max-width:430px){ .brand small{display:none} .brand{font-size:14.5px} }
   @media (max-width:400px){ .brand .who{font-size:14.5px;padding:0 4px;margin-right:4px} }
    
-  .kkwrap{display:flex;justify-content:center;margin:0 0 6px}
+  /* 2026-12-06 — 🌙/☀️ 밝기 단추가 탭 줄(🔥 진위) 위를 덮어 가리던 자리 고침.
+     빈 상자(.mkt)에 absolute 로 떠 있어 높이가 0 이 되어 아래 탭을 덮었습니다.
+     → 뉴스보기 줄 안 오른쪽에 두고, 줄 높이를 단추 키(29px)로 잡아 겹칠 수 없게 합니다. */
+  .kkwrap{display:flex;justify-content:center;align-items:center;margin:0 0 6px;position:relative;min-height:29px}
+  .kkwrap .thbtn{position:absolute;right:0;top:50%;transform:translateY(-50%)}
+  .kkwrap .thbtn:active{transform:translateY(-50%) scale(.94)}
   .kk{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
     background:#FEE500;color:#191919;font-weight:700;font-size:13px;letter-spacing:-.3px;
     white-space:nowrap;text-decoration:none;border:1px solid #f2d900;
@@ -1432,12 +1437,9 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
       <button class="lockbtn" id="btnLock" type="button" aria-label="비밀코드 입력" title="비밀코드 입력 — 본인용 화면">🔒</button>
       <button class="refresh" id="btnRefresh" aria-label="새로고침" title="새로고침 — 최신 뉴스를 지금 다시 받아옵니다">⟳</button>
     </div>
-    <div class="kkwrap"><a class="kk" href="https://www.youtube.com/live/aZyD6EPl6KU?si=f2xDpMJWiH08VApW" target="_blank" rel="noopener noreferrer" aria-label="실시간 뉴스 보기">📺 실시간 뉴스 · <b>뉴스보기</b></a></div>
-    
-    <div class="mkt" id="mktBar">
+    <div class="kkwrap" id="mktBar"><a class="kk" href="https://www.youtube.com/live/aZyD6EPl6KU?si=f2xDpMJWiH08VApW" target="_blank" rel="noopener noreferrer" aria-label="실시간 뉴스 보기">📺 실시간 뉴스 · <b>뉴스보기</b></a>
       <button class="thbtn" id="btnTheme" type="button" aria-label="화면 밝기 바꾸기" title="낮에는 ☀️ 미색, 밤에는 🌙 다크">
-        <b id="thIcon" aria-hidden="true">☀️</b><span id="thTxt">미색</span></button>
-    </div>
+        <b id="thIcon" aria-hidden="true">☀️</b><span id="thTxt">미색</span></button></div>
     <div class="tabs" id="tabsBar" role="tablist" aria-label="화면 전환">
       <button class="tab" role="tab" data-tab="news" aria-selected="true">📰 뉴스</button>
       <button class="tab trk" role="tab" data-tab="track" aria-selected="false" aria-label="추천주">📈 추천주</button>
