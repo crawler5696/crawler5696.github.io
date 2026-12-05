@@ -78,7 +78,8 @@ THEME_RULES = [
     ("battery", "2차전지·에너지", ["배터리", "태양광", "수소", "ESS", "전력망"], [
         r"\bbattery\b", r"lithium", r"solid-state", r"\bsolar\b", r"\bhydrogen\b",
         r"fuel cell", r"energy storage", r"\bess\b", r"power grid", r"\bphotovoltaic\b",
-        r"wind power", r"electric vehicle",
+        r"wind power", r"electric vehicle", r"\blng\b", r"natural gas", r"\bcoal\b",
+        r"power grid", r"\bgrid\b", r"electricity", r"hydropower", r"geothermal",
     ]),
     ("defense", "방산·우주", ["방산", "우주", "위성"], [
         r"\bdefense\b", r"\bmissile\b", r"hypersonic", r"\bsatellite\b", r"space launch",
@@ -147,17 +148,34 @@ def _fetch(url: str) -> str:
     with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
         if getattr(r, "status", 200) != 200:
             raise RuntimeError("HTTP %s" % r.status)
-        return r.read(600_000).decode("utf-8", "replace")
+        return r.read(2_000_000).decode("utf-8", "replace")
+
+
+def _link_of(el) -> str:
+    """RSS <link>글자 · Atom <link href=...> 둘 다 받는다."""
+    txt = _text(el, "link")
+    if txt:
+        return txt
+    for ch in el:
+        if _local(ch.tag) == "link" and (ch.get("href") or "").strip():
+            return ch.get("href").strip()
+    return _text(el, "guid", "id")
 
 
 def _items(xml_text: str):
-    root = ET.fromstring(xml_text)
+    try:
+        root = ET.fromstring(xml_text)
+    except ET.ParseError:
+        cut = xml_text.rfind("</item>")          # 잘려 온 피드는 마지막 item 까지만 읽는다
+        if cut < 0:
+            raise
+        root = ET.fromstring(xml_text[:cut + len("</item>")] + "</channel></rss>")
     out = []
     for el in root.iter():
-        if _local(el.tag) != "item":
+        if _local(el.tag) not in ("item", "entry"):
             continue
         title = _clean(_text(el, "title"), 180)
-        link = _text(el, "link") or _text(el, "guid")
+        link = _link_of(el)
         desc = _clean(_text(el, "description", "summary", "encoded", "content"), 300)
         when = _text(el, "pubdate", "date", "published", "updated")
         if not title or not link:
@@ -242,7 +260,19 @@ def collect_origin(now: datetime | None = None, limit: int = 6) -> list:
             if kept >= PER_FEED:
                 break
 
-    cards.sort(key=lambda c: c["time"], reverse=True)
+    def _score(c):
+        t = c["title"].lower()
+        s = 0
+        if re.search(r"announc|launch|unveil|introduc|releas|partner|agree|approv|"
+                     r"breakthrough|reveal|deploy|invest|expand|first|record|new ", t):
+            s += 2
+        if re.search(r"case study|customer|how .* uses|completes .* with|webinar|podcast|"
+                     r"award|honor|correction|opinion|interview", t):
+            s -= 2
+        return s
+
+    cards.sort(key=lambda c: c["time"], reverse=True)   # 최신 먼저
+    cards.sort(key=lambda c: -_score(c))                # 그 안에서 '발표' 글이 앞으로(안정 정렬)
     out, per_theme, per_press = [], {}, {}
     for c in cards:                      # 한 곳·한 테마가 화면을 다 차지하지 않게 고루 담는다
         if per_press.get(c["press"], 0) >= 2 or per_theme.get(c["theme"], 0) >= 3:
