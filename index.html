@@ -1340,39 +1340,6 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
   html[data-theme="dark"] .tabhelp p{color:#b9c6d8}
   html[data-theme="dark"] .tabhelp b{color:#eef2f7}
 
-  /* 🔄 테마 파동 — 테마 카드 안의 한 줄 요약 + 눌러서 최근 파동 이력 */
-  .cyc{margin:3px 0 8px;border:1px solid rgba(124,92,255,.22);background:rgba(124,92,255,.055);border-radius:10px;overflow:hidden}
-  .cyc-hd{width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;background:transparent;border:0;padding:8px 10px;font-family:inherit;color:inherit;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none}
-  .cyc-hd:active{opacity:.8}
-  .cyc-hd b{font-size:12.5px;color:#3d2b7a;letter-spacing:-.3px;flex:1 1 auto;min-width:120px}
-  .cyc-hd .c1{flex:1 1 100%;font-size:11.5px;color:#5b544c;letter-spacing:-.2px;font-variant-numeric:tabular-nums}
-  .cyc-st{font-style:normal;font-size:10.5px;font-weight:800;padding:1.5px 7px;border-radius:999px;flex:0 0 auto;letter-spacing:-.2px}
-  .cyc-st .cyc-ex{font-style:normal;font-weight:700;margin-left:4px;opacity:.75}
-  .cyc-st.go{color:#0f6b45;background:rgba(34,160,110,.15)}
-  .cyc-st.hold{color:#8a5b0a;background:rgba(233,166,45,.18)}
-  .cyc-st.end{color:#6b6b6b;background:rgba(32,28,24,.075)}
-  .cyc-ex{font-style:normal;font-size:10px;color:#8a857e}  .cyc-body{padding:1px 10px 9px}
-  .cyc-sum{margin:0 0 6px;font-size:11.5px;line-height:1.45;color:#5b544c;letter-spacing:-.2px}
-  .cyc-sum b{color:#2f2a24}
-  .cyc-list{margin:0;padding:0;list-style:none;font-size:11.5px;color:#5b544c}
-  .cyc-list li{display:flex;gap:6px;align-items:baseline;padding:3px 0;border-top:1px dashed rgba(32,28,24,.09);letter-spacing:-.2px}
-  .cyc-list li i{font-style:normal;font-weight:800;color:#3d2b7a;min-width:34px}
-  .cyc-list li em{font-style:normal;margin-left:auto;font-weight:800;font-variant-numeric:tabular-nums}
-  .cyc-list li em.up{color:#c2413a}
-  .cyc-list li em.dn{color:#2f6fc4}
-  html[data-theme="dark"] .cyc{border-color:rgba(129,100,247,.34);background:rgba(124,92,255,.10)}
-  html[data-theme="dark"] .cyc-hd b{color:#c9bcf7}
-  html[data-theme="dark"] .cyc-hd .c1{color:#b9c6d8}
-  html[data-theme="dark"] .cyc-st.go{color:#85ecc1;background:rgba(31,91,65,.34)}
-  html[data-theme="dark"] .cyc-st.hold{color:#f6de79;background:rgba(92,71,31,.34)}
-  html[data-theme="dark"] .cyc-st.end{color:#b2c0d4;background:rgba(255,255,255,.07)}
-  html[data-theme="dark"] .cyc-sum{color:#b9c6d8}
-  html[data-theme="dark"] .cyc-sum b{color:#eef2f7}
-  html[data-theme="dark"] .cyc-list{color:#b9c6d8}
-  html[data-theme="dark"] .cyc-list li{border-top-color:rgba(255,255,255,.10)}
-  html[data-theme="dark"] .cyc-list li i{color:#c9bcf7}
-  html[data-theme="dark"] .cyc-list li em.up{color:#fbc2ca}
-  html[data-theme="dark"] .cyc-list li em.dn{color:#a5cff9}
 </style>
 </head>
 <body>
@@ -1469,7 +1436,6 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
       <p>달마다 그 달에 <b>상한가로 함께 움직인 테마</b>를 모아 둡니다. 테마를 누르면 그 안의 종목·대장주·처음 붙은 뉴스가 펼쳐집니다.</p>
       <p>종목 칩 색은 최근 상한가가 얼마나 오래됐는지(<b>2주~이번 달 / 1~3개월 / 3개월↑</b>)를 뜻합니다.</p>
     </details>
-    <div id="helpCalPriv"></div>
     
     <div id="calCal">
     <p class="cal-note">동반테마 = 비슷한 시기에 함께 움직인 테마. 달은 오늘이 든 달까지 최근 12개월이 굴러갑니다(26.01~26.12).</p>
@@ -2701,7 +2667,6 @@ function calCardHtml(t, opts){
       </button>
       <div class="th-body">
         ${leadHtml}
-        ${cycHtml(t.name)}
         ${fireHtml}
         ${t.why ? `<p class="th-why">${individual ? '개별 근거' : '동반 근거'} — ${esc(t.why)}</p>` : ''}
         ${t.issue ? `<p class="th-issue"><b>오늘 이슈</b> ${esc(t.issue)}</p>` : ''}
@@ -2717,8 +2682,6 @@ async function renderCalendar(){
   
   state.calKind = '동반테마';
   const cal = await ensureCalendar();
-  paintCalHelp();
-  if(visOn()) await ensureCycles();
   if(!cal || !(cal.months || []).length){
     if($('#monGrid')) $('#monGrid').innerHTML = '';
     box.innerHTML = `<div class="empty">테마달력 자료를 불러오지 못했습니다.<br>잠시 후 다시 열어 주세요.</div>`;
@@ -2790,86 +2753,6 @@ function ymd6(n){
   return '20' + s.slice(0, 2) + '-' + s.slice(2, 4) + '-' + s.slice(4, 6);
 }
 
-/* 🔄 테마 파동 — 잠금을 푼 뒤에만 data/cycles.json 을 받아 그 자리에서 푼다.
-   잠그면 바로 지운다(게스트 화면에는 이 자료도 이 글자도 남지 않는다). */
-const CYC_SRC = 'data/cycles.json';
-let cycDoc = null, cycLoad = null;
-const CYC = Object.create(null);
-
-function cycReset(){
-  cycDoc = null; cycLoad = null;
-  for(const k in CYC) delete CYC[k];
-}
-
-async function ensureCycles(){
-  if(cycDoc) return cycDoc;
-  if(!visOn()) return null;
-  const code = savedCode();
-  if(!code) return null;
-  if(cycLoad) return cycLoad;
-  cycLoad = (async () => {
-    try{
-      const res = await fetch(CYC_SRC + '?_=' + Date.now(), {cache:'no-store'});
-      if(!res.ok) return null;
-      const j = await res.json();
-      const d = (Number(j && j.enc) === 1) ? await hotDecrypt(j, code) : j;
-      if(!d || !(d.themes || []).length) return null;
-      if(!visOn()) return null;
-      cycDoc = d;
-      (d.themes || []).forEach(t => { if(t && t.theme) CYC[t.theme] = t; });
-      return d;
-    }catch(e){ return null; }
-  })().then(d => { cycLoad = null; return d; }, () => { cycLoad = null; return null; });
-  return cycLoad;
-}
-
-const cycMD = v => String(v || '').slice(5).replace('-', '/');
-const cycPct = v => (v == null || isNaN(Number(v))) ? '–' : ((Number(v) > 0 ? '+' : '') + Math.round(Number(v) * 100) + '%');
-
-function cycHistHtml(c){
-  return (c.history || []).map(h =>
-    `<li><i>${h.n}번째</i><span>${cycMD(h.start_date)} 시작</span>` +
-    `<span>${h.duration_days}일</span>` +
-    `<em class="${Number(h.return_pct) >= 0 ? 'up' : 'dn'}">${cycPct(h.return_pct)}</em></li>`).join('');
-}
-
-function cycHtml(name){
-  if(!visOn()) return '';
-  const c = CYC[String(name || '').trim()];
-  if(!c || !c.current) return '';
-  const cur = c.current;
-  const stTxt = cur.status === '진행' ? '진행' : (cur.status === '조정' ? '눌림' : '끝');
-  const stCls = cur.status === '진행' ? 'go' : (cur.status === '조정' ? 'hold' : 'end');
-  const med = (c.median_days != null) ? `중앙 ${Math.round(c.median_days)}일` : '중앙 –';
-  const t1 = cur.t1_vol ? cycMD(cur.t1_vol) : '–';
-  const t2 = cycMD(cur.t2_limit);
-  const hist = cycHistHtml(c);
-  return `<div class="cyc">
-      <button class="cyc-hd" type="button" aria-expanded="false">
-        <b>🔄 ${cur.n}번째 파동</b>
-        <i class="cyc-st ${stCls}">${stTxt}<em class="cyc-ex">▾</em></i>
-        <span class="c1">${med} · ${esc(c.signal_type || '')} · T1 ${t1} → T2 ${t2}</span>
-      </button>
-      <div class="cyc-body" hidden>
-        <p class="cyc-sum">이 테마 전체 <b>${c.cycle_count}번</b> 중 <b>${cur.n}번째</b> · 최근 1년 <b>${c.count_1y}번</b>
-          · 이번 파동 ${cur.duration_days}일${cur.peak_date ? ` (고점 ${cycMD(cur.peak_date)})` : ''} · 최고 <b>${cycPct(cur.return_pct)}</b>${cur.leader_name ? ` (${esc(cur.leader_name)})` : ''}</p>
-        <ul class="cyc-list">${hist || '<li><i>–</i><span>지난 파동 기록이 없습니다</span></li>'}</ul>
-      </div>
-    </div>`;
-}
-
-function paintCalHelp(){
-  const box = $('#helpCalPriv');
-  if(!box) return;
-  if(!visOn()){ if(box.dataset.on){ box.innerHTML = ''; box.dataset.on = ''; } return; }
-  if(box.dataset.on === '1') return;
-  box.dataset.on = '1';
-  box.innerHTML = `<details class="tabhelp">
-      <summary>📖 파동(cycle) 보는 법</summary>
-      <p><b>🔄 파동</b>은 같은 테마가 상한가로 한 번 크게 움직인 무리입니다. <b>N번째 파동</b>은 이 테마가 지난 10년 동안 그렇게 몇 번 움직였는지, <b>중앙 M일</b>은 지난 파동들이 보통 며칠씩 갔는지입니다.</p>
-      <p><b>T1</b>은 거래량이 먼저 터진 날, <b>T2</b>는 첫 상한가 날입니다. 테마 카드의 파동 줄을 누르면 최근 파동 이력이 펼쳐집니다.</p>
-    </details>`;
-}
 
 const SEC_CLS = {'호재':'strong','강세':'strong','바닥':'bottom','약세':'weak'};
 
@@ -4862,19 +4745,6 @@ $('#monGrid').addEventListener('click', e => {
 });
 
 $('#calThemes').addEventListener('click', e => {
-  const cb = e.target.closest('.cyc-hd');
-  if(cb){
-    const box = cb.closest('.cyc');
-    const body = box && box.querySelector('.cyc-body');
-    if(body){
-      const open = body.hidden;
-      body.hidden = !open;
-      cb.setAttribute('aria-expanded', open ? 'true' : 'false');
-      const ex = cb.querySelector('.cyc-ex');
-      if(ex) ex.textContent = open ? '▴' : '▾';
-    }
-    return;
-  }
   const h = e.target.closest('.th-head');
   if(!h) return;
   
@@ -5188,11 +5058,8 @@ function visPaint(){
   if(!on){
     const ti = $('#truthInner');
     if(ti) ti.innerHTML = '';
-    cycReset();
-    paintCalHelp();
     if(state && state.tab === 'truth') switchTab('news');
   }
-  if(on) ensureCycles().then(d => { if(d && state.tab === 'map' && mapSub === 'cal') renderCalendar(); });
   paintLock();
   /* ⚡ 발몽 — 잠그면 그 자리에서 바로 지운다(잠근 뒤 화면에 남지 않게). */
   if(state && state.tab === 'now' && typeof renderNowTab === 'function') renderNowTab();
