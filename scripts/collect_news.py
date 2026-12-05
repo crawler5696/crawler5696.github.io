@@ -2684,6 +2684,19 @@ def build_market_mood(now: datetime) -> dict:
     return {"generated_at": now.isoformat(), "kr": kr, "us": us,
             "futures": {"kr": kr_fut, "us": us_fut}}
 
+def interleave_origin(kept: list, origin: list, every: int = 3) -> list:
+    """원천 카드를 한국 뉴스 세 장마다 한 장씩 끼워 넣는다 — 한 덩어리로 화면을 덮지 않게."""
+    if not origin:
+        return list(kept)
+    out, oi = [], 0
+    for i, c in enumerate(kept):
+        out.append(c)
+        if (i + 1) % every == 0 and oi < len(origin):
+            out.append(origin[oi]); oi += 1
+    out.extend(origin[oi:])
+    return out
+
+
 def build(out_path: str):
     now = datetime.now(KST)
     print(f"[info] settings: ARTICLE_LIMIT={ARTICLE_LIMIT} ARTICLE_FETCH_WORKERS={ARTICLE_FETCH_WORKERS} "
@@ -2791,8 +2804,7 @@ def build(out_path: str):
     if etc:
         themes.append({"id": "etc", "label": "기타", "color": "#9aa4b2", "count": etc})
 
-    # 원천 카드는 한국 주요 뉴스 앞 3장 뒤에 끼워 넣는다 — 화면 맨 위를 다 차지하지 않게.
-    issues_out = kept[:3] + origin_cards + kept[3:]
+    issues_out = interleave_origin(kept, origin_cards)
 
     upper_limits = build_upper_limits(now, kept)
 

@@ -73,6 +73,7 @@ THEME_RULES = [
     ("bio", "바이오·헬스케어", ["바이오", "FDA", "임상", "신약"], [
         r"\bfda\b", r"clinical trial", r"drug approval", r"biotech", r"\bvaccine\b",
         r"gene therapy", r"\bobesity\b", r"\bglp-1\b", r"oncolog", r"\bantibody\b",
+        r"\bhealth", r"medical", r"pregnan", r"\bdisease\b", r"\bpatients?\b",
     ]),
     ("battery", "2차전지·에너지", ["배터리", "태양광", "수소", "ESS", "전력망"], [
         r"\bbattery\b", r"lithium", r"solid-state", r"\bsolar\b", r"\bhydrogen\b",

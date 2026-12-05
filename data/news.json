@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T22:03:11.296430+09:00",
- "generated_at_kst": "2026.12.05 22:03",
+ "generated_at": "2026-12-05T22:06:09.120359+09:00",
+ "generated_at_kst": "2026.12.05 22:06",
  "flash_count": 3,
  "flash_fresh_min": 60,
- "flash_fresh_count": 2,
+ "flash_fresh_count": 1,
  "flash_updated": "2026-12-05T21:30:06+09:00",
  "count": 36,
  "article_count": 109,
@@ -12,6 +12,7 @@
   "presses": [
    "MIT News",
    "NVIDIA",
+   "SK하이닉스",
    "World Nuclear News"
   ],
   "themes": [
@@ -369,8 +370,8 @@
    "color": "#c9a2ff",
    "count": 3,
    "recent_6h": 2,
-   "recent_6h_ratio": 50,
-   "day_count": 4,
+   "recent_6h_ratio": 67,
+   "day_count": 3,
    "hot": 0,
    "presses": 1,
    "span_hours": 7.1,
@@ -399,7 +400,7 @@
    "hint": {
     "type": "short",
     "label": "단기 흐름",
-    "reason": "최근 3시간 1건 · 최근 6시간 2건(50%) · 보도 폭 7.0시간 · 매체 1곳"
+    "reason": "최근 3시간 1건 · 최근 6시간 2건(67%) · 보도 폭 7.0시간 · 매체 1곳"
    },
    "rank": 7
   },
@@ -725,7 +726,7 @@
   ]
  },
  "market_mood": {
-  "generated_at": "2026-12-05T22:03:11.296430+09:00",
+  "generated_at": "2026-12-05T22:06:09.120359+09:00",
   "kr": {
    "key": "bad",
    "label": "악재",
@@ -991,16 +992,16 @@
   ],
   "policy": [
    [
-    "ytn/0101_20261205175923",
-    "2026-12-05T17",
+    "ytn/0103_20261205211632",
+    "2026-12-05T21",
     "YTN",
     0,
     0,
     0
    ],
    [
-    "ytn/0103_20261205142650",
-    "2026-12-05T14",
+    "ytn/0101_20261205175923",
+    "2026-12-05T17",
     "YTN",
     0,
     0,
@@ -1012,14 +1013,6 @@
     "YTN",
     0,
     1,
-    0
-   ],
-   [
-    "ytn/0103_20261205211632",
-    "2026-12-05T21",
-    "YTN",
-    0,
-    0,
     0
    ]
   ],
@@ -1141,8 +1134,8 @@
    "theme_label": "기타",
    "theme_color": "#9aa4b2",
    "leaders": [],
-   "hot": 1.0,
-   "fresh": true,
+   "hot": 0.0,
+   "fresh": false,
    "breaking": false
   },
   {
@@ -1194,7 +1187,7 @@
      "title": "트럼프 \"한국도 관세로 美 괴롭혀…공장 안 지으면 최대 300% 부과\"",
      "press": "조세일보",
      "url": "https://n.news.naver.com/article/123/0002395539",
-     "time": "2026-12-05T14:03:11.296430+09:00"
+     "time": "2026-12-05T14:06:09.120359+09:00"
     },
     {
      "title": "SK하이닉스, 美 대중 수출규제에 뉴욕 낸드공장 계획 철회",
@@ -1206,7 +1199,7 @@
      "title": "SK하이닉스, 美 60조 규모 반도체 공장 계획 철회",
      "press": "데일리안",
      "url": "https://n.news.naver.com/article/119/0003162963",
-     "time": "2026-12-05T09:03:11.296430+09:00"
+     "time": "2026-12-05T09:06:09.120359+09:00"
     }
    ],
    "article_count": 23,
@@ -1252,19 +1245,19 @@
      "title": "[속보]비트코인, 급락 '충격'",
      "press": "한경비즈니스",
      "url": "https://n.news.naver.com/article/050/0000114173",
-     "time": "2026-12-05T10:03:11.296430+09:00"
+     "time": "2026-12-05T09:06:09.120359+09:00"
     },
     {
      "title": "비트코인 급락...유통량 58% 손실권",
      "press": "kbc광주방송",
      "url": "https://n.news.naver.com/article/660/0000122939",
-     "time": "2026-12-05T10:03:11.296430+09:00"
+     "time": "2026-12-05T10:06:09.120359+09:00"
     },
     {
      "title": "비트코인 5만달러 방어선 붕괴…ETF 자금 이탈 직격탄",
      "press": "시대신문",
      "url": "https://n.news.naver.com/article/417/0001166829",
-     "time": "2026-12-05T10:03:11.296430+09:00"
+     "time": "2026-12-05T10:06:09.120359+09:00"
     }
    ],
    "article_count": 14,
@@ -1306,7 +1299,7 @@
      "title": "美 증시 ‘하루 23시간’ 열리는데…월가가 마냥 웃지 못하는 이유",
      "press": "조세일보",
      "url": "https://n.news.naver.com/article/123/0002395541",
-     "time": "2026-12-05T17:03:11.296430+09:00"
+     "time": "2026-12-05T17:06:09.120359+09:00"
     },
     {
      "title": "뉴욕 증시 일제히 하락…트럼프 \"연준 금리 인하해야\"",
@@ -1341,12 +1334,12 @@
    "mc": "3-1"
   },
   {
-   "id": "origin:nvidiacombloggtcwashingtondcgiladshainer",
-   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-   "summary": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-   "press": "NVIDIA",
-   "time": "2026-12-04T08:53:06+09:00",
+   "id": "origin:newsskhynixcokrtradeday2026",
+   "title": "SK하이닉스 강진수 부사장, ‘무역의 날 기념식’서 금탑산업훈장 수훈… 해외 생산 기반 확보해 대한민국 수출 경쟁력 강화",
+   "summary": "▲ 제63회 무역의 날 기념식 현장 세계 최고 수준의 메모리 반도체 기술력을 바탕으로 글로벌 AI 산업 생태계를 주도하고 있는 SK하이닉스가 대한민국 수출 경쟁력 강화에 기여한 공로를 인정받았다. SK하이닉스는 지난 4일 서울 코엑스(COEX)에서 열린 ‘제63회 무역의 날’ 기념식에서 강진수 부사장(Product Planning 출처",
+   "url": "https://news.skhynix.co.kr/trade-day-2026/",
+   "press": "SK하이닉스",
+   "time": "2026-12-04T16:59:35+09:00",
    "source": "origin",
    "src": "원천",
    "theme": "semiconductor",
@@ -1355,106 +1348,6 @@
     "반도체",
     "AI",
     "데이터센터"
-   ],
-   "relevance": 3,
-   "presses": 1,
-   "mc": ""
-  },
-  {
-   "id": "origin:blogsnvidiacombloggriddatacenters",
-   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-   "summary": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-   "press": "NVIDIA",
-   "time": "2026-12-04T08:41:53+09:00",
-   "source": "origin",
-   "src": "원천",
-   "theme": "semiconductor",
-   "theme_label": "반도체·AI",
-   "tags": [
-    "반도체",
-    "AI",
-    "데이터센터"
-   ],
-   "relevance": 3,
-   "presses": 1,
-   "mc": ""
-  },
-  {
-   "id": "origin:ibeusedpredictpregnancycomplications1203",
-   "title": "Could AI be used to predict pregnancy complications?",
-   "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
-   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-   "press": "MIT News",
-   "time": "2026-12-04T07:00:00+09:00",
-   "source": "origin",
-   "src": "원천",
-   "theme": "semiconductor",
-   "theme_label": "반도체·AI",
-   "tags": [
-    "반도체",
-    "AI",
-    "데이터센터"
-   ],
-   "relevance": 3,
-   "presses": 1,
-   "mc": ""
-  },
-  {
-   "id": "origin:icsiaeaagreemoltensaltreactorcooperation",
-   "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
-   "summary": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology.",
-   "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
-   "press": "World Nuclear News",
-   "time": "2026-12-03T18:01:21+09:00",
-   "source": "origin",
-   "src": "원천",
-   "theme": "nuclear",
-   "theme_label": "원전·SMR",
-   "tags": [
-    "초전도",
-    "핵융합",
-    "원전"
-   ],
-   "relevance": 3,
-   "presses": 1,
-   "mc": ""
-  },
-  {
-   "id": "origin:mrconstructiontimewithcompositestructure",
-   "title": "KHNP aims to cut SMR construction time with composite structure",
-   "summary": "Korea Hydro & Nuclear Power has completed construction of a full-scale steel-plate composite structure mock-up. It says the composite could reduce the construction period of small modular reactors by 40%.",
-   "url": "https://www.world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure",
-   "press": "World Nuclear News",
-   "time": "2026-12-02T20:15:27+09:00",
-   "source": "origin",
-   "src": "원천",
-   "theme": "nuclear",
-   "theme_label": "원전·SMR",
-   "tags": [
-    "초전도",
-    "핵융합",
-    "원전"
-   ],
-   "relevance": 3,
-   "presses": 1,
-   "mc": ""
-  },
-  {
-   "id": "origin:mmemoryhelpsrobotslearncomplexskills1201",
-   "title": "A new form of memory helps robots learn complex skills",
-   "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
-   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-   "press": "MIT News",
-   "time": "2026-12-02T06:35:00+09:00",
-   "source": "origin",
-   "src": "원천",
-   "theme": "robot",
-   "theme_label": "로봇·자율주행",
-   "tags": [
-    "로봇",
-    "휴머노이드",
-    "자율주행"
    ],
    "relevance": 3,
    "presses": 1,
@@ -1549,7 +1442,7 @@
      "title": "삼성전자, 美 데이터센터 냉각업체 인수 막바지 협상… 역대 최대 ‘빅딜’",
      "press": "조선비즈",
      "url": "https://n.news.naver.com/article/366/0001209603",
-     "time": "2026-12-05T12:03:11.296430+09:00"
+     "time": "2026-12-05T12:06:09.120359+09:00"
     },
     {
      "title": "삼성, AI 데이터센터 '냉각' 승부수…모덱서스 인수 막바지",
@@ -1607,7 +1500,7 @@
      "title": "코스피 상승세 발목 잡은 오픈AI 쇼크… 외국인, 6거래일 만에 순매도 전환",
      "press": "주간동아",
      "url": "https://n.news.naver.com/article/037/0000039262",
-     "time": "2026-12-04T22:03:11.296430+09:00"
+     "time": "2026-12-04T22:06:09.120359+09:00"
     },
     {
      "title": "'AI 수익성' 우려에‥코스피·코스닥 5%대 급락",
@@ -1634,6 +1527,26 @@
    "db_themes": [],
    "lv": 0,
    "mc": "3-1"
+  },
+  {
+   "id": "origin:nvidiacombloggtcwashingtondcgiladshainer",
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "summary": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "press": "NVIDIA",
+   "time": "2026-12-04T08:53:06+09:00",
+   "source": "origin",
+   "src": "원천",
+   "theme": "semiconductor",
+   "theme_label": "반도체·AI",
+   "tags": [
+    "반도체",
+    "AI",
+    "데이터센터"
+   ],
+   "relevance": 3,
+   "presses": 1,
+   "mc": ""
   },
   {
    "id": "055/0001408339",
@@ -1753,6 +1666,26 @@
    "mc": "3-1"
   },
   {
+   "id": "origin:blogsnvidiacombloggriddatacenters",
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "summary": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "press": "NVIDIA",
+   "time": "2026-12-04T08:41:53+09:00",
+   "source": "origin",
+   "src": "원천",
+   "theme": "semiconductor",
+   "theme_label": "반도체·AI",
+   "tags": [
+    "반도체",
+    "AI",
+    "데이터센터"
+   ],
+   "relevance": 3,
+   "presses": 1,
+   "mc": ""
+  },
+  {
    "id": "050/0000114188",
    "title": "앱클론, ‘국적보다 유효성’ 승인 우려 없다 [베스트 애널리스트 추천 종목]",
    "url": "https://n.news.naver.com/mnews/article/050/0000114188",
@@ -1867,6 +1800,26 @@
    "mc": "1-1"
   },
   {
+   "id": "origin:icsiaeaagreemoltensaltreactorcooperation",
+   "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
+   "summary": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology.",
+   "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
+   "press": "World Nuclear News",
+   "time": "2026-12-03T18:01:21+09:00",
+   "source": "origin",
+   "src": "원천",
+   "theme": "nuclear",
+   "theme_label": "원전·SMR",
+   "tags": [
+    "초전도",
+    "핵융합",
+    "원전"
+   ],
+   "relevance": 3,
+   "presses": 1,
+   "mc": ""
+  },
+  {
    "id": "ytn/0102_20261205130930",
    "title": "산업은행도 고객정보 유출 가능성...일상화된 해킹",
    "url": "https://www.ytn.co.kr/_ln/0102_20261205130930",
@@ -1969,6 +1922,26 @@
    "mc": "3-1"
   },
   {
+   "id": "origin:mrconstructiontimewithcompositestructure",
+   "title": "KHNP aims to cut SMR construction time with composite structure",
+   "summary": "Korea Hydro & Nuclear Power has completed construction of a full-scale steel-plate composite structure mock-up. It says the composite could reduce the construction period of small modular reactors by 40%.",
+   "url": "https://www.world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure",
+   "press": "World Nuclear News",
+   "time": "2026-12-02T20:15:27+09:00",
+   "source": "origin",
+   "src": "원천",
+   "theme": "nuclear",
+   "theme_label": "원전·SMR",
+   "tags": [
+    "초전도",
+    "핵융합",
+    "원전"
+   ],
+   "relevance": 3,
+   "presses": 1,
+   "mc": ""
+  },
+  {
    "id": "ytn/0104_20261205170155",
    "title": "최강 엘니뇨 덮칠 올해 겨울…폭우·폭설 대비해야",
    "url": "https://www.ytn.co.kr/_ln/0104_20261205170155",
@@ -2069,6 +2042,26 @@
    "db_themes": [],
    "lv": 0,
    "mc": "3-1"
+  },
+  {
+   "id": "origin:mmemoryhelpsrobotslearncomplexskills1201",
+   "title": "A new form of memory helps robots learn complex skills",
+   "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "press": "MIT News",
+   "time": "2026-12-02T06:35:00+09:00",
+   "source": "origin",
+   "src": "원천",
+   "theme": "robot",
+   "theme_label": "로봇·자율주행",
+   "tags": [
+    "로봇",
+    "휴머노이드",
+    "자율주행"
+   ],
+   "relevance": 3,
+   "presses": 1,
+   "mc": ""
   },
   {
    "id": "ytn/0104_20261205141321",
@@ -2552,108 +2545,18 @@
    "issue_rank": 3
   },
   {
-   "id": "origin:nvidiacombloggtcwashingtondcgiladshainer",
-   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-   "summary": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-   "press": "NVIDIA",
-   "time": "2026-12-04T08:53:06+09:00",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "id": "origin:newsskhynixcokrtradeday2026",
+   "title": "SK하이닉스 강진수 부사장, ‘무역의 날 기념식’서 금탑산업훈장 수훈… 해외 생산 기반 확보해 대한민국 수출 경쟁력 강화",
+   "summary": "▲ 제63회 무역의 날 기념식 현장 세계 최고 수준의 메모리 반도체 기술력을 바탕으로 글로벌 AI 산업 생태계를 주도하고 있는 SK하이닉스가 대한민국 수출 경쟁력 강화에 기여한 공로를 인정받았다. SK하이닉스는 지난 4일 서울 코엑스(COEX)에서 열린 ‘제63회 무역의 날’ 기념식에서 강진수 부사장(Product Planning 출처",
+   "press": "SK하이닉스",
+   "time": "2026-12-04T16:59:35+09:00",
+   "url": "https://news.skhynix.co.kr/trade-day-2026/",
    "theme": "semiconductor",
    "theme_label": "반도체·AI",
    "tags": [
     "반도체",
     "AI",
     "데이터센터"
-   ],
-   "relevance": 3,
-   "source": "origin",
-   "src": "원천"
-  },
-  {
-   "id": "origin:blogsnvidiacombloggriddatacenters",
-   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-   "summary": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-   "press": "NVIDIA",
-   "time": "2026-12-04T08:41:53+09:00",
-   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-   "theme": "semiconductor",
-   "theme_label": "반도체·AI",
-   "tags": [
-    "반도체",
-    "AI",
-    "데이터센터"
-   ],
-   "relevance": 3,
-   "source": "origin",
-   "src": "원천"
-  },
-  {
-   "id": "origin:ibeusedpredictpregnancycomplications1203",
-   "title": "Could AI be used to predict pregnancy complications?",
-   "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
-   "press": "MIT News",
-   "time": "2026-12-04T07:00:00+09:00",
-   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-   "theme": "semiconductor",
-   "theme_label": "반도체·AI",
-   "tags": [
-    "반도체",
-    "AI",
-    "데이터센터"
-   ],
-   "relevance": 3,
-   "source": "origin",
-   "src": "원천"
-  },
-  {
-   "id": "origin:icsiaeaagreemoltensaltreactorcooperation",
-   "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
-   "summary": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology.",
-   "press": "World Nuclear News",
-   "time": "2026-12-03T18:01:21+09:00",
-   "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
-   "theme": "nuclear",
-   "theme_label": "원전·SMR",
-   "tags": [
-    "초전도",
-    "핵융합",
-    "원전"
-   ],
-   "relevance": 3,
-   "source": "origin",
-   "src": "원천"
-  },
-  {
-   "id": "origin:mrconstructiontimewithcompositestructure",
-   "title": "KHNP aims to cut SMR construction time with composite structure",
-   "summary": "Korea Hydro & Nuclear Power has completed construction of a full-scale steel-plate composite structure mock-up. It says the composite could reduce the construction period of small modular reactors by 40%.",
-   "press": "World Nuclear News",
-   "time": "2026-12-02T20:15:27+09:00",
-   "url": "https://www.world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure",
-   "theme": "nuclear",
-   "theme_label": "원전·SMR",
-   "tags": [
-    "초전도",
-    "핵융합",
-    "원전"
-   ],
-   "relevance": 3,
-   "source": "origin",
-   "src": "원천"
-  },
-  {
-   "id": "origin:mmemoryhelpsrobotslearncomplexskills1201",
-   "title": "A new form of memory helps robots learn complex skills",
-   "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
-   "press": "MIT News",
-   "time": "2026-12-02T06:35:00+09:00",
-   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-   "theme": "robot",
-   "theme_label": "로봇·자율주행",
-   "tags": [
-    "로봇",
-    "휴머노이드",
-    "자율주행"
    ],
    "relevance": 3,
    "source": "origin",
@@ -2727,6 +2630,24 @@
    "issue_rank": 6
   },
   {
+   "id": "origin:nvidiacombloggtcwashingtondcgiladshainer",
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "summary": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "press": "NVIDIA",
+   "time": "2026-12-04T08:53:06+09:00",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "theme": "semiconductor",
+   "theme_label": "반도체·AI",
+   "tags": [
+    "반도체",
+    "AI",
+    "데이터센터"
+   ],
+   "relevance": 3,
+   "source": "origin",
+   "src": "원천"
+  },
+  {
    "id": "055/0001408339",
    "title": "미국에 공장 지으라면서…하이닉스 구상엔 제동",
    "summary": "트럼프 미국 대통령이 관세를 가지고 또 엄포를 놨습니다. 미국에 공장을 짓지 않으면 관세를 300%까지 물리겠단 겁니다. 그러면서 SK하이닉스가 중국에 먼저 추가 투자를 하고 그 이익으로 미국에 공장을 세우겠다고 제",
@@ -2789,6 +2710,24 @@
    "issue_rank": 9
   },
   {
+   "id": "origin:blogsnvidiacombloggriddatacenters",
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "summary": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "press": "NVIDIA",
+   "time": "2026-12-04T08:41:53+09:00",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "theme": "semiconductor",
+   "theme_label": "반도체·AI",
+   "tags": [
+    "반도체",
+    "AI",
+    "데이터센터"
+   ],
+   "relevance": 3,
+   "source": "origin",
+   "src": "원천"
+  },
+  {
    "id": "050/0000114188",
    "title": "앱클론, ‘국적보다 유효성’ 승인 우려 없다 [베스트 애널리스트 추천 종목]",
    "summary": "미국 하원 중국특별위원회의 중국 임상 데이터 제한 권고 및 자니다타맙의 미국 식품의약국(FDA) 승인으로 승인 가능성 및 경쟁 약물에 대한 우려가 생겼으나, 중국 비원(BeOne)이 개발한 자니다타맙의 FDA 승인은",
@@ -2846,6 +2785,24 @@
    "source": "press",
    "leaders": [],
    "issue_rank": 12
+  },
+  {
+   "id": "origin:icsiaeaagreemoltensaltreactorcooperation",
+   "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
+   "summary": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology.",
+   "press": "World Nuclear News",
+   "time": "2026-12-03T18:01:21+09:00",
+   "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
+   "theme": "nuclear",
+   "theme_label": "원전·SMR",
+   "tags": [
+    "초전도",
+    "핵융합",
+    "원전"
+   ],
+   "relevance": 3,
+   "source": "origin",
+   "src": "원천"
   },
   {
    "id": "ytn/0102_20261205130930",
@@ -2912,6 +2869,24 @@
    "issue_rank": 15
   },
   {
+   "id": "origin:mrconstructiontimewithcompositestructure",
+   "title": "KHNP aims to cut SMR construction time with composite structure",
+   "summary": "Korea Hydro & Nuclear Power has completed construction of a full-scale steel-plate composite structure mock-up. It says the composite could reduce the construction period of small modular reactors by 40%.",
+   "press": "World Nuclear News",
+   "time": "2026-12-02T20:15:27+09:00",
+   "url": "https://www.world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure",
+   "theme": "nuclear",
+   "theme_label": "원전·SMR",
+   "tags": [
+    "초전도",
+    "핵융합",
+    "원전"
+   ],
+   "relevance": 3,
+   "source": "origin",
+   "src": "원천"
+  },
+  {
    "id": "ytn/0104_20261205170155",
    "title": "최강 엘니뇨 덮칠 올해 겨울…폭우·폭설 대비해야",
    "summary": "",
@@ -2976,6 +2951,24 @@
     "세진중공업"
    ],
    "issue_rank": 18
+  },
+  {
+   "id": "origin:mmemoryhelpsrobotslearncomplexskills1201",
+   "title": "A new form of memory helps robots learn complex skills",
+   "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+   "press": "MIT News",
+   "time": "2026-12-02T06:35:00+09:00",
+   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "theme": "robot",
+   "theme_label": "로봇·자율주행",
+   "tags": [
+    "로봇",
+    "휴머노이드",
+    "자율주행"
+   ],
+   "relevance": 3,
+   "source": "origin",
+   "src": "원천"
   },
   {
    "id": "ytn/0104_20261205141321",
