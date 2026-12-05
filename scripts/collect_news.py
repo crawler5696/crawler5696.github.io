@@ -42,6 +42,7 @@ CIVIC_SECTIONS = [
 ]
 
 MAX_ARTICLES = 50          
+ORIGIN_MAX = 6             # 해외·정부 원천 카드 — 화면 맨 위에 붙는 수
 ARTICLE_LIMIT = 35         
 ARTICLE_FETCH_WORKERS = 3  
 
@@ -2762,6 +2763,15 @@ def build(out_path: str):
     kept = issues[:MAX_ARTICLES]
     flash = collect_flash_news(now, extra=candidates, popular=main_items)
 
+    # 해외·정부 원천(공식 보도자료) — 실패해도 한국 뉴스 수집은 그대로 간다.
+    origin_cards = []
+    try:
+        from origin_news import collect_origin
+        origin_cards = collect_origin(now, limit=ORIGIN_MAX) or []
+    except Exception as e:
+        print(f"[warn] origin news skipped: {type(e).__name__}: {e}", file=sys.stderr)
+        origin_cards = []
+
     history = update_history(load_history(out_path), kept, now)
     flow = update_flow(seed_flow(load_flow(out_path), history, now), kept, now)
     for c in kept:
@@ -2771,7 +2781,7 @@ def build(out_path: str):
         else:
             c["mc"] = flow_mark(flow, tid, now) or f"{c.get('presses') or 1}-1"
     counts = {}
-    for a in kept:
+    for a in kept + origin_cards:
         counts[a["theme"]] = counts.get(a["theme"], 0) + 1
     order = [t[0] for t in THEMES]
     themes = [{"id": tid, "label": THEME_LABEL[tid], "color": THEME_COLOR[tid], "count": counts.get(tid, 0)}
@@ -2780,6 +2790,9 @@ def build(out_path: str):
     etc = counts.get("etc")
     if etc:
         themes.append({"id": "etc", "label": "기타", "color": "#9aa4b2", "count": etc})
+
+    # 원천 카드는 한국 주요 뉴스 앞 3장 뒤에 끼워 넣는다 — 화면 맨 위를 다 차지하지 않게.
+    issues_out = kept[:3] + origin_cards + kept[3:]
 
     upper_limits = build_upper_limits(now, kept)
 
@@ -2792,8 +2805,11 @@ def build(out_path: str):
         "flash_fresh_min": FLASH_FRESH_MIN,
         "flash_fresh_count": sum(1 for f in flash if f.get("fresh")),
         "flash_updated": flash[0]["time"] if flash else None,
-        "count": len(kept),
-        "article_count": sum(c.get("article_count", 1) for c in kept),
+        "count": len(kept) + len(origin_cards),
+        "article_count": sum(c.get("article_count", 1) for c in kept) + len(origin_cards),
+        "origin_source": {"cards": len(origin_cards),
+                          "presses": sorted({c.get("press") for c in origin_cards if c.get("press")}),
+                          "themes": sorted({c.get("theme_label") for c in origin_cards if c.get("theme_label")})},
         "main_source": {
             "presses": len({a.get("press") for a in main_items if a.get("press")}),
             "collected": len(main_items),
@@ -2813,11 +2829,11 @@ def build(out_path: str):
         "history": history,
         "flow": flow,
         "flash": flash,
-        "issues": [{k: v for k, v in c.items() if not k.startswith("_")} for c in kept],
+        "issues": [{k: v for k, v in c.items() if not k.startswith("_")} for c in issues_out],
         "articles": [{k: c.get(k) for k in ("id", "title", "summary", "press", "time", "url",
                                             "theme", "theme_label", "tags", "section", "relevance",
-                                            "source", "leaders", "issue_rank")
-                      if c.get(k) is not None} for c in kept],
+                                            "source", "src", "leaders", "issue_rank")
+                      if c.get(k) is not None} for c in issues_out],
     }
 
     os.makedirs(os.path.dirname(out_path), exist_ok=True)

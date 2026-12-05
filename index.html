@@ -311,6 +311,9 @@
   .cl-it.brk .cl-t{color:#63000e;font-weight:900}
   .cl-meta{display:flex;align-items:center;gap:5px;margin-top:3px;font-size:12.5px;color:var(--dim2);min-width:0}
   .cl-meta .src{color:var(--dim);font-weight:700;white-space:nowrap}
+  .cl-org{font-size:11.5px;font-weight:800;color:#1d5ea8;background:#e7f0fc;border:1px solid #b9d3f4;
+    border-radius:999px;padding:1px 6px;white-space:nowrap}
+  html[data-theme="dark"] .cl-org{color:#bcd8ff;background:rgba(31,70,122,0.45);border-color:rgba(120,170,240,0.5)}
   .cl-meta .sep{color:#524a41}
   .lead{display:inline-flex;align-items:center;gap:3px;font-size:12.5px;font-weight:700;color:#332c26;
     min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -1473,6 +1476,10 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
 
   <section class="view" data-view="track" id="view-track" hidden>
     <div class="viewhead"><b>📈 추천주</b><span id="trackSub"></span></div>
+    <details class="tabhelp" id="helpTrack">
+      <summary>📖 이 탭 보는 법</summary>
+      <p>자동으로 골라 담은 종목의 추천가와 그 뒤 지금까지의 %를 봅니다. 진행 위 · 마감 아래로 정렬합니다.</p>
+    </details>
     <div class="tk-tbl" id="trackTbl">
       <div class="tk-hd"><span class="h-d">날짜</span><span class="h-p">추천가</span><span class="h-n">종목명</span><span class="h-s">진행/마감</span><span class="h-c">%</span></div>
       <div id="trackRows"><div class="tk-empty">불러오는 중…</div></div>
@@ -1487,11 +1494,6 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
     </div>
     <div id="mapPriv" hidden>
       <div class="map-pane" id="mapPane-ps" hidden>
-      <details class="tabhelp">
-        <summary>📖 이 탭 보는 법</summary>
-        <p>상한가 이력이 있는 종목이 <b>지금 눌려 있는 자리</b>만 모읍니다. 위의 달(1달내~12달내)은 그 상한가가 몇 달 전인지를 뜻합니다.</p>
-        <p>목록은 그 달 안에서 <b>테마끼리</b> 묶었습니다. 종목 줄을 누르면 차트가, <b>📅</b>를 누르면 그 달 테마 카드가 열립니다.</p>
-      </details>
       <div id="psInner"></div></div>
     </div>
     <div class="map-pane" id="mapPane-cal" hidden>
@@ -1503,7 +1505,6 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
       <p>달마다 그 달에 <b>상한가로 함께 움직인 테마</b>를 모아 둡니다. 테마를 누르면 그 안의 종목·대장주·처음 붙은 뉴스가 펼쳐집니다.</p>
       <p>종목 칩 색은 최근 상한가가 얼마나 오래됐는지(<b>2주~이번 달 / 1~3개월 / 3개월↑</b>)를 뜻합니다.</p>
     </details>
-    
     <div id="calCal">
     <p class="cal-note">동반테마 = 비슷한 시기에 함께 움직인 테마. 달은 오늘이 든 달까지 최근 12개월이 굴러갑니다(26.01~26.12).</p>
     <div class="mon-grid" id="monGrid"></div>
@@ -1532,8 +1533,7 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
     <div id="nowInner"></div>
     <details class="tabhelp" id="helpNow" hidden>
       <summary>📖 이 탭 보는 법</summary>
-      <p>다가오는 일정을 <b>D-day 순</b>으로 놓고, 그 일정과 맞물린 자리만 보여 줍니다. 일정 제목을 누르면 주요 포인트·이어지는 일정·대장주가 그 자리에서 펼쳐집니다.</p>
-      <p>위쪽 <b>기준 ?</b>을 누르면 어떤 기준으로 골랐는지 볼 수 있습니다.</p>
+      <p>날짜가 정해진 증시 일정과 그 일정에 맞물린 테마를 날짜 순으로 봅니다. 잠금을 풀면 종목까지 보입니다.</p>
     </details>
   </section>
 
@@ -1541,8 +1541,7 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
     <div id="truthInner"></div>
     <details class="tabhelp" id="helpTruth" hidden>
       <summary>📖 이 탭 보는 법</summary>
-      <p>지난 14일 일정 중 <b>재료가 아직 살아 있는 테마</b>를 최신 순으로 모읍니다. 아래에는 최근 두 달 바닥에서 무리가 같이 반등하고 재료가 남은 테마가 <b>1달내 → 2달내</b> 순으로 붙습니다.</p>
-      <p>누르면 생존 근거·관련 일정·대장주가 펼쳐집니다.</p>
+      <p>지난 일정의 재료가 아직 살아 있는지, 최근 두 달 무리가 같이 움직였는지 검증합니다. 잠금을 풀면 종목까지 보입니다.</p>
     </details>
   </section>
 </main>
@@ -1943,9 +1942,9 @@ function issueHtml(a, i){
   const related = (a.related||[]);
   
   const mc = String(a.mc || `${pressN}-1`);
-  const pressBadge = related.length
+  const pressBadge = a.src ? '' : (related.length
     ? `<button class="presses" type="button" aria-label="다른 기사 펼치기">${esc(mc)}</button>`
-    : `<span class="presses flat">${esc(mc)}</span>${a.main_rank ? `<span class="rankp">메인 ${a.main_rank}위</span>` : ''}`;
+    : `<span class="presses flat">${esc(mc)}</span>${a.main_rank ? `<span class="rankp">메인 ${a.main_rank}위</span>` : ''}`);
   const relHtml = related.length
     ? `<div class="cl-rel">` + related.map(r =>
         `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)} <span class="rp">· ${esc(r.press||'')}</span></a>`).join('') + `</div>`
@@ -1955,12 +1954,13 @@ function issueHtml(a, i){
   
   const seed = (!(a.db_themes && a.db_themes.length) && pressN >= 3 && a.theme !== 'macro')
     ? `<span class="newseed" title="우리 테마 DB에 아직 없는 새 이슈">새 이슈</span>` : '';
+  const org = a.src ? `<span class="cl-org" title="해외·정부 공식 발표 — ${esc(a.press || '')}">🌐 원천</span>` : '';
   return `<article class="cl-it icard${a.lv === 2 ? ' t2' : (a.lv === 1 ? ' t1' : '')}${open?' open':''}" data-id="${esc(a.id)}">
     ${rank !== '' ? `<span class="cl-t">${rank}</span>` : ''}
     <div class="cl-b">
       <a class="cl-tt" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a>
       <div class="cl-meta">
-        <span class="src">${hm(a.time)||relTime(a.time)} · ${esc(a.press||'')}</span>${themeChip(a)}${seed}${leadBadge(a.leaders)}${pressBadge}
+        <span class="src">${hm(a.time)||relTime(a.time)} · ${esc(a.press||'')}</span>${themeChip(a)}${org}${seed}${leadBadge(a.leaders)}${pressBadge}
         ${det ? `<button class="cl-exp exp" type="button" aria-label="요약과 다른 매체 기사 펼치기">${open?'▴':'▾'}</button>` : ''}
       </div>
       ${det}
