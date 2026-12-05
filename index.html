@@ -311,9 +311,6 @@
   .cl-it.brk .cl-t{color:#63000e;font-weight:900}
   .cl-meta{display:flex;align-items:center;gap:5px;margin-top:3px;font-size:12.5px;color:var(--dim2);min-width:0}
   .cl-meta .src{color:var(--dim);font-weight:700;white-space:nowrap}
-  .cl-org{font-size:11.5px;font-weight:800;color:#1d5ea8;background:#e7f0fc;border:1px solid #b9d3f4;
-    border-radius:999px;padding:1px 6px;white-space:nowrap}
-  html[data-theme="dark"] .cl-org{color:#bcd8ff;background:rgba(31,70,122,0.45);border-color:rgba(120,170,240,0.5)}
   .cl-meta .sep{color:#524a41}
   .lead{display:inline-flex;align-items:center;gap:3px;font-size:12.5px;font-weight:700;color:#332c26;
     min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -1942,9 +1939,9 @@ function issueHtml(a, i){
   const related = (a.related||[]);
   
   const mc = String(a.mc || `${pressN}-1`);
-  const pressBadge = a.src ? '' : (related.length
+  const pressBadge = related.length
     ? `<button class="presses" type="button" aria-label="다른 기사 펼치기">${esc(mc)}</button>`
-    : `<span class="presses flat">${esc(mc)}</span>${a.main_rank ? `<span class="rankp">메인 ${a.main_rank}위</span>` : ''}`);
+    : `<span class="presses flat">${esc(mc)}</span>${a.main_rank ? `<span class="rankp">메인 ${a.main_rank}위</span>` : ''}`;
   const relHtml = related.length
     ? `<div class="cl-rel">` + related.map(r =>
         `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)} <span class="rp">· ${esc(r.press||'')}</span></a>`).join('') + `</div>`
@@ -1954,13 +1951,12 @@ function issueHtml(a, i){
   
   const seed = (!(a.db_themes && a.db_themes.length) && pressN >= 3 && a.theme !== 'macro')
     ? `<span class="newseed" title="우리 테마 DB에 아직 없는 새 이슈">새 이슈</span>` : '';
-  const org = a.src ? `<span class="cl-org" title="해외·정부 공식 발표 — ${esc(a.press || '')}">🌐 원천</span>` : '';
   return `<article class="cl-it icard${a.lv === 2 ? ' t2' : (a.lv === 1 ? ' t1' : '')}${open?' open':''}" data-id="${esc(a.id)}">
     ${rank !== '' ? `<span class="cl-t">${rank}</span>` : ''}
     <div class="cl-b">
       <a class="cl-tt" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a>
       <div class="cl-meta">
-        <span class="src">${hm(a.time)||relTime(a.time)} · ${esc(a.press||'')}</span>${themeChip(a)}${org}${seed}${leadBadge(a.leaders)}${pressBadge}
+        <span class="src">${hm(a.time)||relTime(a.time)} · ${esc(a.press||'')}</span>${themeChip(a)}${seed}${leadBadge(a.leaders)}${pressBadge}
         ${det ? `<button class="cl-exp exp" type="button" aria-label="요약과 다른 매체 기사 펼치기">${open?'▴':'▾'}</button>` : ''}
       </div>
       ${det}

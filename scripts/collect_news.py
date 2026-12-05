@@ -42,7 +42,6 @@ CIVIC_SECTIONS = [
 ]
 
 MAX_ARTICLES = 50          
-ORIGIN_MAX = 6             # 해외·정부 원천 카드 — 화면 맨 위에 붙는 수
 ARTICLE_LIMIT = 35         
 ARTICLE_FETCH_WORKERS = 3  
 
@@ -2684,19 +2683,6 @@ def build_market_mood(now: datetime) -> dict:
     return {"generated_at": now.isoformat(), "kr": kr, "us": us,
             "futures": {"kr": kr_fut, "us": us_fut}}
 
-def interleave_origin(kept: list, origin: list, every: int = 3) -> list:
-    """원천 카드를 한국 뉴스 세 장마다 한 장씩 끼워 넣는다 — 한 덩어리로 화면을 덮지 않게."""
-    if not origin:
-        return list(kept)
-    out, oi = [], 0
-    for i, c in enumerate(kept):
-        out.append(c)
-        if (i + 1) % every == 0 and oi < len(origin):
-            out.append(origin[oi]); oi += 1
-    out.extend(origin[oi:])
-    return out
-
-
 def build(out_path: str):
     now = datetime.now(KST)
     print(f"[info] settings: ARTICLE_LIMIT={ARTICLE_LIMIT} ARTICLE_FETCH_WORKERS={ARTICLE_FETCH_WORKERS} "
@@ -2776,15 +2762,6 @@ def build(out_path: str):
     kept = issues[:MAX_ARTICLES]
     flash = collect_flash_news(now, extra=candidates, popular=main_items)
 
-    # 해외·정부 원천(공식 보도자료) — 실패해도 한국 뉴스 수집은 그대로 간다.
-    origin_cards = []
-    try:
-        from origin_news import collect_origin
-        origin_cards = collect_origin(now, limit=ORIGIN_MAX) or []
-    except Exception as e:
-        print(f"[warn] origin news skipped: {type(e).__name__}: {e}", file=sys.stderr)
-        origin_cards = []
-
     history = update_history(load_history(out_path), kept, now)
     flow = update_flow(seed_flow(load_flow(out_path), history, now), kept, now)
     for c in kept:
@@ -2794,7 +2771,7 @@ def build(out_path: str):
         else:
             c["mc"] = flow_mark(flow, tid, now) or f"{c.get('presses') or 1}-1"
     counts = {}
-    for a in kept + origin_cards:
+    for a in kept:
         counts[a["theme"]] = counts.get(a["theme"], 0) + 1
     order = [t[0] for t in THEMES]
     themes = [{"id": tid, "label": THEME_LABEL[tid], "color": THEME_COLOR[tid], "count": counts.get(tid, 0)}
@@ -2803,8 +2780,6 @@ def build(out_path: str):
     etc = counts.get("etc")
     if etc:
         themes.append({"id": "etc", "label": "기타", "color": "#9aa4b2", "count": etc})
-
-    issues_out = interleave_origin(kept, origin_cards)
 
     upper_limits = build_upper_limits(now, kept)
 
@@ -2817,11 +2792,8 @@ def build(out_path: str):
         "flash_fresh_min": FLASH_FRESH_MIN,
         "flash_fresh_count": sum(1 for f in flash if f.get("fresh")),
         "flash_updated": flash[0]["time"] if flash else None,
-        "count": len(kept) + len(origin_cards),
-        "article_count": sum(c.get("article_count", 1) for c in kept) + len(origin_cards),
-        "origin_source": {"cards": len(origin_cards),
-                          "presses": sorted({c.get("press") for c in origin_cards if c.get("press")}),
-                          "themes": sorted({c.get("theme_label") for c in origin_cards if c.get("theme_label")})},
+        "count": len(kept),
+        "article_count": sum(c.get("article_count", 1) for c in kept),
         "main_source": {
             "presses": len({a.get("press") for a in main_items if a.get("press")}),
             "collected": len(main_items),
@@ -2841,11 +2813,11 @@ def build(out_path: str):
         "history": history,
         "flow": flow,
         "flash": flash,
-        "issues": [{k: v for k, v in c.items() if not k.startswith("_")} for c in issues_out],
+        "issues": [{k: v for k, v in c.items() if not k.startswith("_")} for c in kept],
         "articles": [{k: c.get(k) for k in ("id", "title", "summary", "press", "time", "url",
                                             "theme", "theme_label", "tags", "section", "relevance",
-                                            "source", "src", "leaders", "issue_rank")
-                      if c.get(k) is not None} for c in issues_out],
+                                            "source", "leaders", "issue_rank")
+                      if c.get(k) is not None} for c in kept],
     }
 
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
