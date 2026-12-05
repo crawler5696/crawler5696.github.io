@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-05T22:57:03.959580+09:00",
- "generated_at_kst": "2026.12.05 22:57",
+ "generated_at": "2026-12-06T01:38:17.943490+09:00",
+ "generated_at_kst": "2026.12.06 01:38",
  "flash_count": 2,
  "flash_fresh_min": 60,
- "flash_fresh_count": 1,
- "flash_updated": "2026-12-05T22:41:09+09:00",
+ "flash_fresh_count": 0,
+ "flash_updated": "2026-12-06T00:11:10+09:00",
  "count": 30,
- "article_count": 106,
+ "article_count": 90,
  "main_source": {
   "presses": 82,
-  "collected": 407,
-  "dropped": 336,
-  "cards": 12,
+  "collected": 406,
+  "dropped": 329,
+  "cards": 16,
   "sections": 180,
   "civic": 72,
   "ytn": 72,
-  "tv": 120,
+  "tv": 104,
   "tv_cards": 1,
-  "civic_cards": 2
+  "civic_cards": 3
  },
  "themes": [
   {
@@ -93,28 +93,30 @@
    "label": "반도체·AI",
    "color": "#5b8cff",
    "count": 3,
-   "recent_6h": 1,
+   "recent_6h": 2,
    "recent_6h_ratio": 33,
-   "day_count": 3,
-   "hot": 2,
-   "presses": 3,
-   "span_hours": 6.6,
+   "day_count": 6,
+   "hot": 4,
+   "presses": 5,
+   "span_hours": 9.6,
    "keywords": [
-    "엔비디아",
-    "AI"
+    "AI",
+    "낸드",
+    "삼성전자",
+    "SK하이닉스"
    ],
    "headlines": [
     {
-     "title": "비트코인은 폭락했는데…‘AI 암호 공포’에 오히려 웃는 종목 있다?",
-     "url": "https://n.news.naver.com/article/024/0000110119",
-     "press": "매경이코노미",
-     "time": "2026-12-05T17:01:05+09:00"
+     "title": "삼성전자, 10조원 넘는 '역대 최대 빅딜' 눈앞…이번엔 '열' 잡는 기업",
+     "url": "https://n.news.naver.com/mnews/article/053/0000063616",
+     "press": "주간조선",
+     "time": "2026-12-05T22:39:08+09:00"
     },
     {
-     "title": "젠슨 황 \"내가 먼저 접근\"…중국 호텔서도 앨리스 황과 만나 엔비디아 정보 노출 가능성",
-     "url": "https://n.news.naver.com/article/437/0000524114",
-     "press": "JTBC",
-     "time": "2026-12-05T15:24:18+09:00"
+     "title": "한국형 AI 비서 ‘피클’ 2주간 써보니",
+     "url": "https://n.news.naver.com/article/024/0000110122",
+     "press": "매경이코노미",
+     "time": "2026-12-05T21:01:11+09:00"
     }
    ],
    "leaders": [
@@ -125,7 +127,7 @@
    "hint": {
     "type": "medium",
     "label": "중기 흐름",
-    "reason": "보도 폭 7.0시간 · 3개 시간대 · 매체 3곳 · 24시간 3건 · 최근 6시간 1건(33%)"
+    "reason": "보도 폭 12.0시간 · 6개 시간대 · 매체 5곳 · 24시간 6건 · 최근 6시간 2건(33%) · 업황·정책 표현 2건"
    },
    "rank": 1
   },
@@ -135,27 +137,27 @@
    "color": "#6fd0ff",
    "count": 3,
    "recent_6h": 1,
-   "recent_6h_ratio": 33,
-   "day_count": 3,
-   "hot": 2,
-   "presses": 2,
-   "span_hours": 27.7,
+   "recent_6h_ratio": 25,
+   "day_count": 4,
+   "hot": 4,
+   "presses": 3,
+   "span_hours": 25.7,
    "keywords": [
     "개인정보",
     "해킹"
    ],
    "headlines": [
     {
-     "title": "자녀 이름·생년월일 싹 털렸다…웅진씽크빅 또 개인정보 유출",
-     "url": "https://n.news.naver.com/mnews/article/417/0001166851",
-     "press": "시대신문",
-     "time": "2026-12-05T20:07:23+09:00"
+     "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+     "url": "https://www.ytn.co.kr/_ln/0102_20261205181300",
+     "press": "YTN",
+     "time": "2026-12-05T18:13:00+09:00"
     },
     {
-     "title": "산업은행도 고객정보 유출 가능성...일상화된 해킹",
-     "url": "https://www.ytn.co.kr/_ln/0102_20261205130930",
-     "press": "YTN",
-     "time": "2026-12-05T13:09:30+09:00"
+     "title": "비트코인 4만5000달러도 붕괴…\"AI 해킹 공포\"에 전 세계가 던졌다",
+     "url": "https://n.news.naver.com/article/586/0000143702",
+     "press": "시사저널",
+     "time": "2026-12-05T13:07:10+09:00"
     }
    ],
    "leaders": [
@@ -164,9 +166,9 @@
     "샌즈랩"
    ],
    "hint": {
-    "type": "medium",
-    "label": "중기 흐름",
-    "reason": "보도 폭 27.7시간 · 3개 시간대 · 매체 2곳 · 24시간 3건 · 최근 6시간 1건(33%) · 업황·정책 표현 2건"
+    "type": "short",
+    "label": "단기 흐름",
+    "reason": "최근 3시간 0건 · 최근 6시간 1건(25%) · 보도 폭 7.0시간 · 매체 3곳 · 속보성 표현 1건"
    },
    "rank": 2
   },
@@ -175,17 +177,17 @@
    "label": "거시·환율·금리",
    "color": "#7fd3e8",
    "count": 3,
-   "recent_6h": 1,
-   "recent_6h_ratio": 33,
-   "day_count": 3,
-   "hot": 2,
-   "presses": 3,
-   "span_hours": 9.9,
+   "recent_6h": 0,
+   "recent_6h_ratio": 0,
+   "day_count": 4,
+   "hot": 3,
+   "presses": 4,
+   "span_hours": 26.6,
    "keywords": [
-    "증시",
-    "지수",
     "외국인",
-    "코스닥"
+    "코스피",
+    "증시",
+    "다우"
    ],
    "headlines": [
     {
@@ -195,10 +197,10 @@
      "time": "2026-12-05T19:49:11+09:00"
     },
     {
-     "title": "[취재수첩] 김용범이 남긴 증시 숙제, 또 다른 김용범이 풀까",
-     "url": "https://n.news.naver.com/mnews/article/138/0002251115",
-     "press": "디지털데일리",
-     "time": "2026-12-05T16:00:12+09:00"
+     "title": "코스피 괜찮을까?....美증시, 하루 23시간 거래 시대 열린다",
+     "url": "https://n.news.naver.com/article/050/0000114186",
+     "press": "한경비즈니스",
+     "time": "2026-12-05T13:36:11+09:00"
     }
    ],
    "leaders": [
@@ -210,82 +212,38 @@
    "hint": {
     "type": "short",
     "label": "단기 흐름",
-    "reason": "최근 3시간 0건 · 최근 6시간 1건(33%) · 보도 폭 10.0시간 · 매체 3곳 · 속보성 표현 2건"
+    "reason": "최근 3시간 0건 · 최근 6시간 0건(0%) · 보도 폭 10.0시간 · 매체 4곳 · 속보성 표현 2건"
    },
    "rank": 3
-  },
-  {
-   "id": "battery",
-   "label": "2차전지·에너지",
-   "color": "#8bd450",
-   "count": 3,
-   "recent_6h": 0,
-   "recent_6h_ratio": 0,
-   "day_count": 3,
-   "hot": 2,
-   "presses": 3,
-   "span_hours": 44.7,
-   "keywords": [
-    "배터리",
-    "전력",
-    "ESS",
-    "리튬"
-   ],
-   "headlines": [
-    {
-     "title": "주차된 차량에서 불.. \"배터리모튤 열폭주 추정\"",
-     "url": "https://n.news.naver.com/article/659/0000049315",
-     "press": "전주MBC",
-     "time": "2026-12-05T15:09:10+09:00"
-    },
-    {
-     "title": "트럼프도 2200조 투자 빗장 풀었다…다시 뛰는 K-전력기기",
-     "url": "https://n.news.naver.com/article/215/0001275080",
-     "press": "한국경제TV",
-     "time": "2026-12-04T21:00:00+09:00"
-    }
-   ],
-   "leaders": [
-    "에코프로비엠",
-    "리튬포어스",
-    "하이드로리튬"
-   ],
-   "hint": {
-    "type": "medium",
-    "label": "중기 흐름",
-    "reason": "보도 폭 44.7시간 · 3개 시간대 · 매체 3곳 · 24시간 3건 · 최근 6시간 0건(0%) · 업황·정책 표현 1건"
-   },
-   "rank": 4
   },
   {
    "id": "geopolitics",
    "label": "남북·지정학",
    "color": "#ff8b8b",
    "count": 3,
-   "recent_6h": 2,
-   "recent_6h_ratio": 67,
-   "day_count": 3,
-   "hot": 1,
-   "presses": 3,
-   "span_hours": 5.7,
+   "recent_6h": 3,
+   "recent_6h_ratio": 60,
+   "day_count": 5,
+   "hot": 2,
+   "presses": 4,
+   "span_hours": 6.5,
    "keywords": [
-    "관세",
-    "중국",
     "트럼프",
-    "북한"
+    "관세",
+    "미중"
    ],
    "headlines": [
     {
-     "title": "미국에 공장 지으라면서…하이닉스 구상엔 제동",
-     "url": "https://n.news.naver.com/mnews/article/055/0001408339",
-     "press": "SBS",
-     "time": "2026-12-05T20:16:42+09:00"
+     "title": "달러 약세에 \"훌륭하다\"던 트럼프…지금은 사정이 달라졌다, 왜",
+     "url": "https://n.news.naver.com/mnews/article/215/0001275131",
+     "press": "한국경제TV",
+     "time": "2026-12-06T01:10:00+09:00"
     },
     {
-     "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
-     "url": "https://n.news.naver.com/article/437/0000524122",
-     "press": "JTBC",
-     "time": "2026-12-05T18:40:21+09:00"
+     "title": "또 마음 바꾼 트럼프 \"젠슨 황 물러나면 엔비디아도 없어\"...미중러 2차 회담 무산",
+     "url": "https://n.news.naver.com/article/052/0002442616",
+     "press": "YTN",
+     "time": "2026-12-05T22:58:19+09:00"
     }
    ],
    "leaders": [
@@ -296,75 +254,38 @@
    "hint": {
     "type": "short",
     "label": "단기 흐름",
-    "reason": "최근 3시간 1건 · 최근 6시간 2건(67%) · 보도 폭 6.0시간 · 매체 3곳"
+    "reason": "최근 3시간 1건 · 최근 6시간 3건(60%) · 보도 폭 11.0시간 · 매체 4곳"
    },
-   "rank": 5
-  },
-  {
-   "id": "earnings",
-   "label": "실적·공시·수급",
-   "color": "#f5d06b",
-   "count": 3,
-   "recent_6h": 0,
-   "recent_6h_ratio": 0,
-   "day_count": 3,
-   "hot": 1,
-   "presses": 3,
-   "span_hours": 1.3,
-   "keywords": [
-    "매출",
-    "수주"
-   ],
-   "headlines": [
-    {
-     "title": "HD현대, 릴레이 가스운반선 수주",
-     "url": "https://n.news.naver.com/article/648/0000053296",
-     "press": "비즈워치",
-     "time": "2026-12-05T15:00:12+09:00"
-    },
-    {
-     "title": "비트코인 흔든 양자 공포…빅테크 경고에 부테린 반발 [도예리의 디지털자산 노트]",
-     "url": "https://n.news.naver.com/mnews/article/011/0004689720",
-     "press": "서울경제",
-     "time": "2026-12-05T14:30:14+09:00"
-    }
-   ],
-   "leaders": [],
-   "hint": {
-    "type": "short",
-    "label": "단기 흐름",
-    "reason": "최근 3시간 0건 · 최근 6시간 0건(0%) · 보도 폭 2.0시간 · 매체 3곳 · 속보성 표현 1건"
-   },
-   "rank": 6
+   "rank": 4
   },
   {
    "id": "disaster",
    "label": "재난·안전",
    "color": "#ffb27a",
    "count": 3,
-   "recent_6h": 2,
-   "recent_6h_ratio": 67,
-   "day_count": 3,
-   "hot": 0,
-   "presses": 3,
-   "span_hours": 4.6,
+   "recent_6h": 3,
+   "recent_6h_ratio": 50,
+   "day_count": 6,
+   "hot": 1,
+   "presses": 5,
+   "span_hours": 2.4,
    "keywords": [
-    "폭설",
     "호우",
-    "홍수"
+    "기상청",
+    "재난안전"
    ],
    "headlines": [
     {
-     "title": "'눈 온다더니' 웬 장대비…12월 요란한 겨울 호우, 왜",
-     "url": "https://n.news.naver.com/article/437/0000524121",
-     "press": "JTBC",
-     "time": "2026-12-05T18:36:42+09:00"
+     "title": "기상청 울릉도·독도 호우경보…군 재난안전대책본부 운영(종합)",
+     "url": "https://n.news.naver.com/article/003/0014365536",
+     "press": "뉴시스",
+     "time": "2026-12-05T23:33:44+09:00"
     },
     {
-     "title": "최강 엘니뇨 덮칠 올해 겨울…폭우·폭설 대비해야",
-     "url": "https://www.ytn.co.kr/_ln/0104_20261205170155",
+     "title": "겨울 호우에 '어리둥절'...12월 최고 일강우 기록도",
+     "url": "https://n.news.naver.com/article/052/0002442605",
      "press": "YTN",
-     "time": "2026-12-05T17:01:55+09:00"
+     "time": "2026-12-05T21:52:59+09:00"
     }
    ],
    "leaders": [
@@ -373,9 +294,88 @@
     "포메탈"
    ],
    "hint": {
+    "type": "medium",
+    "label": "중기 흐름",
+    "reason": "보도 폭 9.0시간 · 5개 시간대 · 매체 5곳 · 24시간 6건 · 최근 6시간 3건(50%)"
+   },
+   "rank": 5
+  },
+  {
+   "id": "earnings",
+   "label": "실적·공시·수급",
+   "color": "#f5d06b",
+   "count": 3,
+   "recent_6h": 1,
+   "recent_6h_ratio": 20,
+   "day_count": 5,
+   "hot": 1,
+   "presses": 5,
+   "span_hours": 6.5,
+   "keywords": [
+    "매출"
+   ],
+   "headlines": [
+    {
+     "title": "AI 성장세 둔화 우려에 시장 폭락‥급등락 반복하는 이유는?",
+     "url": "https://n.news.naver.com/article/214/0001540226",
+     "press": "MBC",
+     "time": "2026-12-05T20:13:15+09:00"
+    },
+    {
+     "title": "유독 한국서 잘나가네…매출 2000억원 돌파한 ‘요가복계 샤넬’ 뭐길래 [현장]",
+     "url": "https://n.news.naver.com/article/009/0005773758",
+     "press": "매일경제",
+     "time": "2026-12-05T17:13:06+09:00"
+    }
+   ],
+   "leaders": [],
+   "hint": {
     "type": "short",
     "label": "단기 흐름",
-    "reason": "최근 3시간 0건 · 최근 6시간 2건(67%) · 보도 폭 4.0시간 · 매체 3곳"
+    "reason": "최근 3시간 0건 · 최근 6시간 1건(20%) · 보도 폭 7.0시간 · 매체 5곳 · 속보성 표현 3건"
+   },
+   "rank": 6
+  },
+  {
+   "id": "battery",
+   "label": "2차전지·에너지",
+   "color": "#8bd450",
+   "count": 3,
+   "recent_6h": 1,
+   "recent_6h_ratio": 33,
+   "day_count": 3,
+   "hot": 1,
+   "presses": 3,
+   "span_hours": 53.6,
+   "keywords": [
+    "배터리",
+    "ESS",
+    "리튬",
+    "LNG"
+   ],
+   "headlines": [
+    {
+     "title": "커진 선박 발주 시장, 물량 쓸어담은 중국…K-조선 고부가 전략 '시험대'",
+     "url": "https://n.news.naver.com/mnews/article/629/0000558719",
+     "press": "더팩트",
+     "time": "2026-12-06T00:01:39+09:00"
+    },
+    {
+     "title": "주차된 차량에서 불.. \"배터리모튤 열폭주 추정\"",
+     "url": "https://n.news.naver.com/article/659/0000049315",
+     "press": "전주MBC",
+     "time": "2026-12-05T15:09:10+09:00"
+    }
+   ],
+   "leaders": [
+    "에코프로비엠",
+    "리튬포어스",
+    "하이드로리튬"
+   ],
+   "hint": {
+    "type": "medium",
+    "label": "중기 흐름",
+    "reason": "보도 폭 53.6시간 · 3개 시간대 · 매체 3곳 · 24시간 3건 · 최근 6시간 1건(33%) · 업황·정책 표현 1건"
    },
    "rank": 7
   },
@@ -385,11 +385,11 @@
    "color": "#c9a2ff",
    "count": 3,
    "recent_6h": 2,
-   "recent_6h_ratio": 67,
-   "day_count": 3,
+   "recent_6h_ratio": 50,
+   "day_count": 4,
    "hot": 0,
    "presses": 1,
-   "span_hours": 7.1,
+   "span_hours": 8.7,
    "keywords": [
     "대통령",
     "예산"
@@ -397,9 +397,9 @@
    "headlines": [
     {
      "title": "'주 7일' 속 강원도 일정까지…이 대통령 잇단 지방 방문 왜?",
-     "url": "https://www.ytn.co.kr/_ln/0103_20261205211632",
+     "url": "https://www.ytn.co.kr/_ln/0102_20261205225735",
      "press": "YTN",
-     "time": "2026-12-05T21:16:32+09:00"
+     "time": "2026-12-05T22:57:35+09:00"
     },
     {
      "title": "이 대통령 \"사욕을 가치로 포장...극좌·극우선동 사익 연합 심각\"",
@@ -413,9 +413,9 @@
     "대우건설"
    ],
    "hint": {
-    "type": "short",
-    "label": "단기 흐름",
-    "reason": "최근 3시간 1건 · 최근 6시간 2건(67%) · 보도 폭 7.0시간 · 매체 1곳"
+    "type": "medium",
+    "label": "중기 흐름",
+    "reason": "보도 폭 8.0시간 · 4개 시간대 · 매체 1곳 · 24시간 4건 · 최근 6시간 2건(50%) · 업황·정책 표현 1건"
    },
    "rank": 8
   },
@@ -465,8 +465,8 @@
    "label": "바이오·헬스케어",
    "color": "#e564b8",
    "count": 1,
-   "recent_6h": 1,
-   "recent_6h_ratio": 100,
+   "recent_6h": 0,
+   "recent_6h_ratio": 0,
    "day_count": 1,
    "hot": 0,
    "presses": 1,
@@ -491,7 +491,7 @@
    "hint": {
     "type": "short",
     "label": "단기 흐름",
-    "reason": "최근 3시간 0건 · 최근 6시간 1건(100%) · 보도 폭 0.0시간 · 매체 1곳"
+    "reason": "최근 3시간 0건 · 최근 6시간 0건(0%) · 보도 폭 0.0시간 · 매체 1곳"
    },
    "rank": 10
   }
@@ -681,22 +681,19 @@
     "session": "AFTER_MARKET",
     "price_text": "439",
     "trading_value_text": "4억",
-    "theme": "AI·데이터센터",
-    "theme_keywords": [
-     "인공지능",
-     "AI"
-    ],
-    "issue_summary": "3줄 요약 ㆍ라닉스 29.99%·퀀텀레일 29.88% 등 보안주 폭등 ㆍ앤스로픽 AI 모델 클로드의 암호 해독 ㆍ미 NSA 양자 내성 암호 전환 촉구 AI(인공지능) 기술의 발전으로 기존 암호 체계를 무력화할 수 있다는 경고가…",
-    "summary_from": "본문",
-    "article_title": "AI 암호체계 무력화 위협에 국내 보안株 줄줄이 폭등",
-    "article_url": "https://n.news.naver.com/mnews/article/023/0004013444",
-    "article_press": "조선일보",
-    "article_time": "2026-12-04T09:52:00+09:00"
+    "theme": "",
+    "theme_keywords": [],
+    "issue_summary": "양자내성암호 적용 로드맵 공개'에 케이사인 상한가... 와이즈버즈, 퀀텀레일, 케이씨에스, 엑스게이트 등 급등",
+    "summary_from": "제목",
+    "article_title": "[주식마감] '양자내성암호 적용 로드맵 공개'에 케이사인 상한가... 와이즈버즈, 퀀텀레일, 케이씨에스, 엑스게이트 등 급등",
+    "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pckFOS0dJSlBIZkZRdDEzcWI3RkRwUDF4amxPVnZYRm5pSnhoSzI5dGZuV3g1cHNxX0t2UzBRQ096NzRua3hfTVZvTExTek5zbTNtMzExd2dKcnF0UV9iaTZVak5rQnN4MkE?oc=5",
+    "article_press": "금강일보",
+    "article_time": "2026-12-04T05:05:13+09:00"
    }
   ]
  },
  "market_mood": {
-  "generated_at": "2026-12-05T22:57:03.959580+09:00",
+  "generated_at": "2026-12-06T01:38:17.943490+09:00",
   "kr": {
    "key": "bad",
    "label": "악재",
@@ -844,6 +841,22 @@
     0,
     0,
     0
+   ],
+   [
+    "215/0001275131",
+    "2026-12-06T01",
+    "한국경제TV",
+    0,
+    1,
+    0
+   ],
+   [
+    "052/0002442616",
+    "2026-12-05T22",
+    "YTN",
+    1,
+    0,
+    0
    ]
   ],
   "semiconductor": [
@@ -870,6 +883,30 @@
     0,
     0,
     0
+   ],
+   [
+    "053/0000063616",
+    "2026-12-05T22",
+    "주간조선",
+    1,
+    1,
+    0
+   ],
+   [
+    "293/0000094327",
+    "2026-12-05T13",
+    "블로터",
+    1,
+    1,
+    0
+   ],
+   [
+    "024/0000110122",
+    "2026-12-05T21",
+    "매경이코노미",
+    0,
+    0,
+    0
    ]
   ],
   "aisec": [
@@ -888,6 +925,22 @@
     1,
     1,
     0
+   ],
+   [
+    "ytn/0102_20261205181300",
+    "2026-12-05T18",
+    "YTN",
+    1,
+    0,
+    0
+   ],
+   [
+    "586/0000143702",
+    "2026-12-05T13",
+    "시사저널",
+    1,
+    0,
+    1
    ]
   ],
   "earnings": [
@@ -914,6 +967,22 @@
     0,
     1,
     0
+   ],
+   [
+    "214/0001540226",
+    "2026-12-05T20",
+    "MBC",
+    0,
+    0,
+    1
+   ],
+   [
+    "009/0005773758",
+    "2026-12-05T17",
+    "매일경제",
+    0,
+    0,
+    1
    ]
   ],
   "macro": [
@@ -940,6 +1009,14 @@
     0,
     0,
     1
+   ],
+   [
+    "050/0000114186",
+    "2026-12-05T13",
+    "한경비즈니스",
+    1,
+    1,
+    0
    ]
   ],
   "disaster": [
@@ -963,6 +1040,30 @@
     "032/0003487155",
     "2026-12-05T14",
     "경향신문",
+    0,
+    0,
+    0
+   ],
+   [
+    "052/0002442605",
+    "2026-12-05T21",
+    "YTN",
+    0,
+    0,
+    0
+   ],
+   [
+    "003/0014365536",
+    "2026-12-05T23",
+    "뉴시스",
+    1,
+    0,
+    0
+   ],
+   [
+    "056/0012307543",
+    "2026-12-05T21",
+    "KBS",
     0,
     0,
     0
@@ -1002,6 +1103,14 @@
     0,
     1,
     0
+   ],
+   [
+    "ytn/0102_20261205225735",
+    "2026-12-05T22",
+    "YTN",
+    0,
+    0,
+    0
    ]
   ],
   "battery": [
@@ -1014,10 +1123,10 @@
     0
    ],
    [
-    "215/0001275080",
-    "2026-12-04T21",
-    "한국경제TV",
-    1,
+    "629/0000558719",
+    "2026-12-06T00",
+    "더팩트",
+    0,
     1,
     0
    ]
@@ -1035,265 +1144,213 @@
  },
  "flow": {
   "geopolitics": {
-   "2026-12-05": 3
+   "2026-12-05": 3,
+   "2026-12-06": 3
   },
   "semiconductor": {
-   "2026-12-05": 3
+   "2026-12-05": 5,
+   "2026-12-06": 3
   },
   "aisec": {
-   "2026-12-05": 2
+   "2026-12-05": 3,
+   "2026-12-06": 2
   },
   "earnings": {
-   "2026-12-05": 3
+   "2026-12-05": 5,
+   "2026-12-06": 3
   },
   "macro": {
-   "2026-12-05": 3
+   "2026-12-05": 4,
+   "2026-12-06": 3
   },
   "disaster": {
-   "2026-12-05": 3
+   "2026-12-05": 5,
+   "2026-12-06": 3
   },
   "bio": {
-   "2026-12-05": 1
+   "2026-12-05": 1,
+   "2026-12-06": 1
   },
   "policy": {
-   "2026-12-05": 1
+   "2026-12-05": 1,
+   "2026-12-06": 1
   },
   "battery": {
    "2026-12-05": 3,
-   "2026-12-04": 1
+   "2026-12-04": 1,
+   "2026-12-06": 3
   },
   "robot": {
-   "2026-12-05": 1
+   "2026-12-05": 1,
+   "2026-12-06": 1
   }
  },
  "flash": [
   {
-   "id": "016/0002733017",
-   "title": "1조원 더 커진 지역화폐 예산…수혜주로 떠오른 ‘코나아이’ [종목Pick]",
-   "press": "헤럴드경제",
-   "time": "2026-12-05T22:41:09+09:00",
-   "url": "https://n.news.naver.com/article/016/0002733017",
-   "summary": "내년도 지역화폐 발행을 지원하는 정부 예산이 당초 계획보다 1조원 넘게 늘어나면서 관련 수혜주에 관심이 쏠리고 있다. 지역화폐 발행 규모 확대가 실제 소비와 결제로 이어질 경우 플랫폼 운영업체의 수익성 개선으로 이어질 수 있다는 분석이다.",
-   "theme": "policy",
-   "theme_label": "정책·건설",
-   "theme_color": "#c9a2ff",
+   "id": "119/0003163006",
+   "title": "FOMC·물가지표, 외인 탈출 명분될까…코스피 5000~5900 [주간 증시 전망]",
+   "press": "데일리안",
+   "time": "2026-12-06T00:11:10+09:00",
+   "url": "https://n.news.naver.com/article/119/0003163006",
+   "summary": "지난주 국내증시가 외국인 수급 영향으로 크게 출렁인 가운데 이번주 역시 외국인 투심이 증시 방향성을 결정지을 전망이다. 미국발 긴축 우려와 연동된 외국인 수급 흐름을 주목해야 한다는 분석이다.",
+   "theme": "macro",
+   "theme_label": "거시·환율·금리",
+   "theme_color": "#7fd3e8",
    "leaders": [],
-   "hot": 2.0,
-   "fresh": true,
+   "hot": 12.5,
+   "fresh": false,
    "breaking": false
   },
   {
-   "id": "009/0005773786",
-   "title": "맘스터치·케이조선·BKR…올해 ‘빅 딜’ 해 넘길까 [M&A복덕방]",
-   "press": "매일경제",
-   "time": "2026-12-05T21:30:06+09:00",
-   "url": "https://n.news.naver.com/article/009/0005773786",
-   "summary": "올해 인수·합병(M&A) 시장을 달군 대형 딜 일부가 해를 넘겨야 마무리될 전망이다. 맘스터치와 BKR(버거킹), 노랑통닭 등 식음료(F&B) 딜이 대표적이다.",
-   "theme": "earnings",
-   "theme_label": "실적·공시·수급",
-   "theme_color": "#f5d06b",
-   "leaders": [
-    "HD한국조선해양",
-    "한화오션"
-   ],
-   "hot": 0.0,
+   "id": "138/0002251115",
+   "title": "[취재수첩] 김용범이 남긴 증시 숙제, 또 다른 김용범이 풀까",
+   "press": "디지털데일리",
+   "time": "2026-12-05T16:00:12+09:00",
+   "url": "https://n.news.naver.com/article/138/0002251115",
+   "summary": "레버리지 ETF 논란에 떠난 정책실장…메리츠 김용범은 개혁 수장으로 주주환원 성과 인정받았지만…개별 금융그룹 성공과 시장 개혁은 별개 김용범이 떠나고 김용범이 돌아왔다.",
+   "theme": "macro",
+   "theme_label": "거시·환율·금리",
+   "theme_color": "#7fd3e8",
+   "leaders": [],
+   "hot": 12.5,
    "fresh": false,
    "breaking": false
   }
  ],
  "issues": [
   {
-   "id": "437/0000524122",
-   "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
-   "url": "https://n.news.naver.com/article/437/0000524122",
-   "press": "JTBC",
-   "time": "2026-12-05T18:40:21+09:00",
+   "id": "053/0000063616",
+   "title": "삼성전자, 10조원 넘는 '역대 최대 빅딜' 눈앞…이번엔 '열' 잡는 기업",
+   "url": "https://n.news.naver.com/mnews/article/053/0000063616",
+   "press": "주간조선",
+   "time": "2026-12-05T22:39:08+09:00",
    "section": "네이버 메인",
    "source": "main",
    "main_rank": 1,
-   "theme": "geopolitics",
-   "theme_label": "남북·지정학",
+   "theme": "semiconductor",
+   "theme_label": "반도체·AI",
    "tags": [
-    "관세",
-    "트럼프"
+    "삼성전자",
+    "데이터센터"
    ],
-   "presses": 21,
+   "presses": 9,
    "press_list": [
-    "JTBC",
+    "주간조선",
     "머니투데이",
-    "블로터",
-    "조선비즈",
-    "데일리안",
-    "국민일보"
+    "지디넷코리아",
+    "전자신문",
+    "조세일보",
+    "조선비즈"
    ],
    "related": [
     {
      "title": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수",
      "press": "머니투데이",
      "url": "https://n.news.naver.com/article/008/0005451100",
-     "time": "2026-12-05T08:57:03.959580+09:00"
+     "time": "2026-12-05T08:38:17.943490+09:00"
     },
     {
-     "title": "SK하이닉스, 美 대중 수출규제에 뉴욕 낸드공장 계획 철회",
-     "press": "블로터",
-     "url": "https://n.news.naver.com/mnews/article/293/0000094327",
-     "time": ""
+     "title": "\"삼성전자, 美냉각업체 모덱서스 20조 인수 임박\"…역대 최대 M&A",
+     "press": "지디넷코리아",
+     "url": "https://n.news.naver.com/article/092/0002448414",
+     "time": "2026-12-05T21:38:17.943490+09:00"
     },
     {
-     "title": "삼성전자, 美 데이터센터 냉각업체 인수 막바지 협상… 역대 최대 ‘빅딜’",
-     "press": "조선비즈",
-     "url": "https://n.news.naver.com/article/366/0001209603",
-     "time": "2026-12-05T11:57:03.959580+09:00"
+     "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
+     "press": "전자신문",
+     "url": "https://n.news.naver.com/article/030/0003493549",
+     "time": "2026-12-05T14:38:17.943490+09:00"
     }
    ],
-   "article_count": 28,
+   "article_count": 10,
    "breaking": false,
-   "relevance": 40,
+   "relevance": 35,
    "civic": false,
-   "summary": "SK하이닉스의 미국 자회사 솔리다임이 뉴욕주에 추진하던 450억달러(약 59조3000억원) 규모의 낸드플래시 공장 건설 계획을 철회했다고 4일(현지시간) 로이터통신이 보도했다.",
-   "leaders": [],
+   "summary": "삼성전자가 미국 데이터센터 냉각시스템 전문업체 모덱서스 솔루션스(Modexus Solutions) 인수를 위한 막바지 협상을 벌이고 있는 것으로 전해졌다. 거래가 성사되면 2017년 미국 전장기업 하만 인수를 넘어",
+   "leaders": [
+    "삼성전자",
+    "한미반도체",
+    "이수페타시스",
+    "가온칩스"
+   ],
    "issue_rank": 1,
-   "db_themes": [
-    "관세·트럼프 통상",
-    "반도체·HBM 메모리 대표주 (삼전·하이닉스·HBM 장비)",
-    "반도체 장비 (삼성 P5·SK 용인 증설·CAPEX 확대)"
-   ],
-   "lv": 1,
-   "mc": "3-1"
-  },
-  {
-   "id": "024/0000110119",
-   "title": "비트코인은 폭락했는데…‘AI 암호 공포’에 오히려 웃는 종목 있다?",
-   "url": "https://n.news.naver.com/article/024/0000110119",
-   "press": "매경이코노미",
-   "time": "2026-12-05T17:01:05+09:00",
-   "section": "네이버 메인",
-   "source": "main",
-   "main_rank": 2,
-   "theme": "semiconductor",
-   "theme_label": "반도체·AI",
-   "tags": [
-    "AI"
-   ],
-   "presses": 12,
-   "press_list": [
-    "매경이코노미",
-    "한경비즈니스",
-    "조세일보",
-    "시사저널",
-    "MBC",
-    "서울경제"
-   ],
-   "related": [
-    {
-     "title": "[속보]비트코인, 급락 '충격'",
-     "press": "한경비즈니스",
-     "url": "https://n.news.naver.com/article/050/0000114173",
-     "time": "2026-12-05T09:57:03.959580+09:00"
-    },
-    {
-     "title": "'AI 암호 해독' 공포에 떠는 비트코인, '가상자산 종말론' 재점화",
-     "press": "조세일보",
-     "url": "https://n.news.naver.com/article/123/0002395529",
-     "time": "2026-12-05T06:57:03.959580+09:00"
-    },
-    {
-     "title": "비트코인 4만5000달러도 붕괴…\"AI 해킹 공포\"에 전 세계가 던졌다",
-     "press": "시사저널",
-     "url": "https://n.news.naver.com/article/586/0000143702",
-     "time": "2026-12-05T13:57:03.959580+09:00"
-    }
-   ],
-   "article_count": 14,
-   "breaking": false,
-   "relevance": 28,
-   "civic": false,
-   "summary": "인공지능(AI)과 양자컴퓨터가 비트코인의 암호체계를 무력화할 수 있다는 공포가 확산하면서 비트코인 가격이 개당 4만 3000달러대까지 폭락했다. 시장에서는 지금까지 안전하다고 여겨졌던 비트코인에 역프리미엄이 붙고 있",
-   "leaders": [],
-   "issue_rank": 2,
    "db_themes": [],
-   "lv": 0,
-   "mc": "3-1"
+   "lv": 1,
+   "mc": "8-2"
   },
   {
-   "id": "374/0000547777",
-   "title": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"중대한 결함 발견\"",
-   "url": "https://n.news.naver.com/article/374/0000547777",
-   "press": "SBS Biz",
-   "time": "2026-12-05T10:24:07+09:00",
+   "id": "050/0000114186",
+   "title": "코스피 괜찮을까?....美증시, 하루 23시간 거래 시대 열린다",
+   "url": "https://n.news.naver.com/article/050/0000114186",
+   "press": "한경비즈니스",
+   "time": "2026-12-05T13:36:11+09:00",
    "section": "네이버 메인",
    "source": "main",
    "main_rank": 1,
-   "theme": "semiconductor",
-   "theme_label": "반도체·AI",
+   "theme": "macro",
+   "theme_label": "거시·환율·금리",
    "tags": [
-    "엔비디아"
+    "코스피",
+    "증시"
    ],
-   "presses": 14,
+   "presses": 11,
    "press_list": [
-    "SBS Biz",
-    "조세일보",
     "한경비즈니스",
-    "여성신문",
-    "헤럴드경제",
-    "YTN"
+    "조세일보",
+    "YTN",
+    "연합뉴스TV",
+    "한국경제TV",
+    "이코노미스트"
    ],
    "related": [
     {
      "title": "美 증시 ‘하루 23시간’ 열리는데…월가가 마냥 웃지 못하는 이유",
      "press": "조세일보",
      "url": "https://n.news.naver.com/article/123/0002395541",
-     "time": "2026-12-05T16:57:03.959580+09:00"
+     "time": "2026-12-05T16:38:17.943490+09:00"
     },
     {
-     "title": "코스피 괜찮을까?....美증시, 하루 23시간 거래 시대 열린다",
-     "press": "한경비즈니스",
-     "url": "https://n.news.naver.com/article/050/0000114186",
-     "time": "2026-12-05T13:57:03.959580+09:00"
+     "title": "뉴욕 증시 일제히 하락…트럼프 \"연준 금리 인하해야\"",
+     "press": "YTN",
+     "url": "https://www.ytn.co.kr/_ln/0102_20261205072247",
+     "time": "2026-12-05T07:22:47+09:00"
     },
     {
-     "title": "뉴욕증시, 엔비디아·오픈AI 악재에 하락…나스닥 2.4%↓",
-     "press": "여성신문",
-     "url": "https://n.news.naver.com/article/310/0000142379",
-     "time": "2026-12-05T06:57:03.959580+09:00"
+     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락",
+     "press": "연합뉴스TV",
+     "url": "https://n.news.naver.com/mnews/article/422/0000933199",
+     "time": ""
     }
    ],
-   "article_count": 16,
+   "article_count": 12,
    "breaking": false,
-   "relevance": 34,
+   "relevance": 43,
    "civic": true,
-   "summary": "오는 7일부터 애플과 엔비디아 등 미국 대표 주식을 한국 낮 시간대에도 미국 정규 거래소를 통해 직접 사고팔 수 있게 된다. 나스닥 등 미국 주요 정규 거래소들이 하루 23시간 거래 체제로 전환하면서 ‘서학개미’(해",
-   "leaders": [
-    "한미반도체",
-    "이수페타시스",
-    "가온칩스",
-    "티엘비"
-   ],
-   "issue_rank": 3,
+   "summary": "엔비디아의 분기보고서 제출 지연 전망과 오픈AI 매출 부진 보도 등 AI 관련 악재가 잇따르면서, 뉴욕증시 3대 주가지수가 일제히 하락했습니다. 현지시간 4일 뉴욕증권거래소에서 다우존스30 산업평균지수는 전장보다 0",
+   "leaders": [],
+   "issue_rank": 2,
    "db_themes": [
-    "AI 팩토리·휴머노이드 로봇 랠리 (엔비디아 GPU 26만장·현대차 AI 팩토리)",
-    "로봇·피지컬 AI (엔비디아·현대차그룹)"
+    "증권·보험 (3차 상법개정·코스피 5,600 돌파)"
    ],
-   "lv": 1,
-   "mc": "3-1"
+   "lv": 0,
+   "mc": "7-2"
   },
   {
-   "id": "417/0001166851",
-   "title": "자녀 이름·생년월일 싹 털렸다…웅진씽크빅 또 개인정보 유출",
-   "url": "https://n.news.naver.com/mnews/article/417/0001166851",
-   "press": "시대신문",
-   "time": "2026-12-05T20:07:23+09:00",
-   "section": "사회",
-   "source": "civic",
+   "id": "ytn/0102_20261205181300",
+   "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+   "url": "https://www.ytn.co.kr/_ln/0102_20261205181300",
+   "press": "YTN",
+   "time": "2026-12-05T18:13:00+09:00",
+   "section": "YTN 경제",
+   "source": "press",
    "main_rank": null,
    "theme": "aisec",
    "theme_label": "AI·보안",
    "tags": [
     "개인정보"
    ],
-   "presses": 6,
+   "presses": 5,
    "press_list": [
-    "시대신문",
     "YTN",
     "SBS Biz",
     "연합뉴스TV",
@@ -1301,12 +1358,6 @@
     "MBC"
    ],
    "related": [
-    {
-     "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
-     "press": "YTN",
-     "url": "https://www.ytn.co.kr/_ln/0102_20261205181300",
-     "time": "2026-12-05T18:13:00+09:00"
-    },
     {
      "title": "11번가 외부 시스템 침입으로 7485명 개인정보 유출",
      "press": "SBS Biz",
@@ -1318,13 +1369,80 @@
      "press": "연합뉴스TV",
      "url": "https://n.news.naver.com/article/422/0000933362",
      "time": "2026-12-05T18:00:08+09:00"
+    },
+    {
+     "title": "11번가 '7천 명' 넘게 개인정보 유출…외부 시스템 침입에 이름·번호 털려",
+     "press": "SBS",
+     "url": "https://n.news.naver.com/article/055/0001408325",
+     "time": "2026-12-05T18:17:01+09:00"
     }
    ],
-   "article_count": 7,
+   "article_count": 6,
    "breaking": false,
-   "relevance": 22,
+   "relevance": 19,
    "civic": true,
-   "summary": "자녀의 이름과 생년월일은 물론 수학 진단평가 이력까지 외부에 노출됐다. 교육기업 웅진씽크빅에서 외부 공격으로 직원과 고객, 교사 개인정보 212건이 유출되는 사고가 발생했다.",
+   "summary": "11번가에서 외부의 비정상적인 시스템 접근에 의한 판매자와 고객의 개인정...",
+   "leaders": [
+    "라온시큐어",
+    "샌즈랩",
+    "한싹",
+    "아톤"
+   ],
+   "issue_rank": 3,
+   "db_themes": [
+    "정보보안 (쿠팡 3,400만명 개인정보 유출)"
+   ],
+   "lv": 0,
+   "mc": "5-2"
+  },
+  {
+   "id": "586/0000143702",
+   "title": "비트코인 4만5000달러도 붕괴…\"AI 해킹 공포\"에 전 세계가 던졌다",
+   "url": "https://n.news.naver.com/article/586/0000143702",
+   "press": "시사저널",
+   "time": "2026-12-05T13:07:10+09:00",
+   "section": "네이버 메인",
+   "source": "main",
+   "main_rank": 1,
+   "theme": "aisec",
+   "theme_label": "AI·보안",
+   "tags": [
+    "해킹"
+   ],
+   "presses": 9,
+   "press_list": [
+    "시사저널",
+    "매경이코노미",
+    "한경비즈니스",
+    "MBC",
+    "서울경제",
+    "SBS Biz"
+   ],
+   "related": [
+    {
+     "title": "비트코인은 폭락했는데…‘AI 암호 공포’에 오히려 웃는 종목 있다?",
+     "press": "매경이코노미",
+     "url": "https://n.news.naver.com/article/024/0000110119",
+     "time": "2026-12-05T17:38:17.943490+09:00"
+    },
+    {
+     "title": "[속보]비트코인, 급락 '충격'",
+     "press": "한경비즈니스",
+     "url": "https://n.news.naver.com/article/050/0000114173",
+     "time": "2026-12-05T09:38:17.943490+09:00"
+    },
+    {
+     "title": "나스닥 2% 넘게 급락‥비트코인 5만 달러 붕괴",
+     "press": "MBC",
+     "url": "https://n.news.naver.com/article/214/0001540193",
+     "time": "2026-12-05T11:52:39+09:00"
+    }
+   ],
+   "article_count": 10,
+   "breaking": false,
+   "relevance": 34,
+   "civic": false,
+   "summary": "인공지능(AI)과 양자컴퓨터가 비트코인의 암호체계를 무력화할 수 있다는 공포가 확산하면서 비트코인 가격이 개당 4만 3000달러대까지 폭락했다. 시장에서는 지금까지 안전하다고 여겨졌던 비트코인에 역프리미엄이 붙고 있",
    "leaders": [
     "라온시큐어",
     "샌즈랩",
@@ -1332,11 +1450,66 @@
     "아톤"
    ],
    "issue_rank": 4,
+   "db_themes": [],
+   "lv": 0,
+   "mc": "5-2"
+  },
+  {
+   "id": "437/0000524122",
+   "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
+   "url": "https://n.news.naver.com/article/437/0000524122",
+   "press": "JTBC",
+   "time": "2026-12-05T18:40:21+09:00",
+   "section": "네이버 메인",
+   "source": "main",
+   "main_rank": 2,
+   "theme": "geopolitics",
+   "theme_label": "남북·지정학",
+   "tags": [
+    "관세",
+    "트럼프"
+   ],
+   "presses": 6,
+   "press_list": [
+    "JTBC",
+    "국민일보",
+    "조선비즈",
+    "매경이코노미",
+    "조세일보",
+    "CJB청주방송"
+   ],
+   "related": [
+    {
+     "title": "트럼프, 한국 콕 집어 경고…“美에 공장 안 지으면 300% 관세”",
+     "press": "국민일보",
+     "url": "https://n.news.naver.com/article/005/0001889418",
+     "time": "2026-12-05T14:38:17.943490+09:00"
+    },
+    {
+     "title": "트럼프 “美 공장 안 지으면 300% 관세”… ‘힘 통한 평화·트럼프 혁명’ 역설",
+     "press": "조선비즈",
+     "url": "https://n.news.naver.com/article/366/0001209605",
+     "time": "2026-12-05T13:38:17.943490+09:00"
+    },
+    {
+     "title": "[속보] 트럼프 “美에 공장 안지으면 300% 관세”",
+     "press": "매경이코노미",
+     "url": "https://n.news.naver.com/mnews/article/024/0000110121",
+     "time": ""
+    }
+   ],
+   "article_count": 6,
+   "breaking": false,
+   "relevance": 31,
+   "civic": false,
+   "summary": "트럼프 “美에 공장 안지으면 300% 관세”",
+   "leaders": [],
+   "issue_rank": 5,
    "db_themes": [
-    "정보보안 (쿠팡 3,400만명 개인정보 유출)"
+    "관세·트럼프 통상"
    ],
    "lv": 0,
-   "mc": "2-1"
+   "mc": "6-2"
   },
   {
    "id": "018/0006420684",
@@ -1352,98 +1525,249 @@
    "tags": [
     "매출"
    ],
-   "presses": 4,
+   "presses": 5,
    "press_list": [
     "이데일리",
     "MBN",
-    "한국경제",
-    "아시아경제"
+    "아시아경제",
+    "주간조선",
+    "한국경제"
    ],
    "related": [
     {
      "title": "AI가 내놓은 아이디어로 사업 시작…10개월 만에 4억 벌었다",
      "press": "MBN",
      "url": "https://n.news.naver.com/article/057/0001981341",
-     "time": "2026-12-05T17:57:03.959580+09:00"
-    },
-    {
-     "title": "\"나 대신 돈 좀 벌어봐\"…AI에 13만원 맡겼더니 '4억 잭팟'",
-     "press": "한국경제",
-     "url": "https://n.news.naver.com/article/015/0005362329",
-     "time": "2026-12-05T17:57:03.959580+09:00"
+     "time": "2026-12-05T18:38:17.943490+09:00"
     },
     {
      "title": "\"사업해봐\" 13만원 쥐여 줬더니…AI가 10개월 만에 4억 벌어왔다",
      "press": "아시아경제",
      "url": "https://n.news.naver.com/article/277/0005852420",
-     "time": "2026-12-05T19:57:03.959580+09:00"
+     "time": "2026-12-05T19:38:17.943490+09:00"
+    },
+    {
+     "title": "퇴사하고 싶어 AI에 13만원 주고 돈 벌라 했더니…10개월 만에 매출 4억",
+     "press": "주간조선",
+     "url": "https://n.news.naver.com/article/053/0000063614",
+     "time": "2026-12-05T22:38:17.943490+09:00"
+    }
+   ],
+   "article_count": 5,
+   "breaking": false,
+   "relevance": 19,
+   "civic": false,
+   "summary": "[이데일리 김혜선 기자] 인공지능(AI)에 100달러(약 13만원)의 예산을 주고 사업을 해보라고 지시한 직장인이 약 10개월 만에 4억원대 매출을 올려 화제다. 전문 개발자가 아닌 이 직장인은 AI를 공동창업자 삼아 사업 아이디어 발굴부터 시장 분석, 서비스 구축까지 진행했다.",
+   "leaders": [],
+   "issue_rank": 6,
+   "db_themes": [],
+   "lv": 0,
+   "mc": "8-2"
+  },
+  {
+   "id": "293/0000094327",
+   "title": "SK하이닉스, 美 대중 수출규제에 뉴욕 낸드공장 계획 철회",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094327",
+   "press": "블로터",
+   "time": "2026-12-05T13:00:17+09:00",
+   "section": "네이버 메인",
+   "source": "main",
+   "main_rank": 1,
+   "theme": "semiconductor",
+   "theme_label": "반도체·AI",
+   "tags": [
+    "낸드",
+    "SK하이닉스",
+    "반도체 장비"
+   ],
+   "presses": 7,
+   "press_list": [
+    "블로터",
+    "SBS Biz",
+    "국민일보",
+    "이코노미스트",
+    "아이뉴스24",
+    "한국경제TV"
+   ],
+   "related": [
+    {
+     "title": "로이터 \"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"",
+     "press": "SBS Biz",
+     "url": "https://n.news.naver.com/article/374/0000547750",
+     "time": "2026-12-05T06:38:17.943490+09:00"
+    },
+    {
+     "title": "로이터 “SK하이닉스, 美 60조원 규모 낸드 공장 계획 철회”",
+     "press": "국민일보",
+     "url": "https://n.news.naver.com/article/005/0001889409",
+     "time": "2026-12-05T10:38:17.943490+09:00"
+    },
+    {
+     "title": "로이터 \"SK하이닉스, '60조원 규모' 美 뉴욕 공장 계획 철회\"",
+     "press": "이코노미스트",
+     "url": "https://n.news.naver.com/article/243/0000106754",
+     "time": "2026-12-05T17:38:17.943490+09:00"
+    }
+   ],
+   "article_count": 8,
+   "breaking": false,
+   "relevance": 43,
+   "civic": false,
+   "summary": "SK하이닉스의 미국 자회사 솔리다임이 뉴욕주에 추진하던 450억달러(약 59조3000억원) 규모의 낸드플래시 공장 건설 계획을 철회했다고 4일(현지시간) 로이터통신이 보도했다.",
+   "leaders": [
+    "SK하이닉스",
+    "한미반도체",
+    "이수페타시스",
+    "가온칩스"
+   ],
+   "issue_rank": 7,
+   "db_themes": [
+    "반도체·HBM 메모리 대표주 (삼전·하이닉스·HBM 장비)",
+    "반도체 장비 (삼성 P5·SK 용인 증설·CAPEX 확대)"
+   ],
+   "lv": 1,
+   "mc": "8-2"
+  },
+  {
+   "id": "629/0000558719",
+   "title": "커진 선박 발주 시장, 물량 쓸어담은 중국…K-조선 고부가 전략 '시험대'",
+   "url": "https://n.news.naver.com/mnews/article/629/0000558719",
+   "press": "더팩트",
+   "time": "2026-12-06T00:01:39+09:00",
+   "section": "네이버 메인",
+   "source": "main",
+   "main_rank": 4,
+   "theme": "battery",
+   "theme_label": "2차전지·에너지",
+   "tags": [
+    "LNG"
+   ],
+   "presses": 1,
+   "press_list": [
+    "더팩트"
+   ],
+   "related": [],
+   "article_count": 1,
+   "breaking": false,
+   "relevance": 7,
+   "civic": false,
+   "summary": "1~11월 글로벌 선박 발주량 58% 증가…중국 수주량 94%↑ 대형 LNG선도 중국 점유율 40% 돌파…K-조선 위기감 올해 글로벌 선박 발주 시장이 큰 폭으로 성장한 가운데 중국 조선업계가 수주 물량을 대거 확보",
+   "leaders": [
+    "HD한국조선해양",
+    "한화오션",
+    "세진중공업"
+   ],
+   "issue_rank": 8,
+   "db_themes": [
+    "조선·조선기자재 (한미 핵잠 건조 합의·LNG선 발주)",
+    "조선·조선기자재 (친환경 선박·슈퍼사이클)"
+   ],
+   "lv": 1,
+   "mc": "7-3"
+  },
+  {
+   "id": "215/0001275131",
+   "title": "달러 약세에 \"훌륭하다\"던 트럼프…지금은 사정이 달라졌다, 왜",
+   "url": "https://n.news.naver.com/mnews/article/215/0001275131",
+   "press": "한국경제TV",
+   "time": "2026-12-06T01:10:00+09:00",
+   "section": "증권",
+   "source": "section",
+   "main_rank": null,
+   "theme": "geopolitics",
+   "theme_label": "남북·지정학",
+   "tags": [
+    "트럼프"
+   ],
+   "presses": 1,
+   "press_list": [
+    "한국경제TV"
+   ],
+   "related": [],
+   "article_count": 1,
+   "breaking": false,
+   "relevance": 8,
+   "civic": false,
+   "summary": "달러 가치가 20개월 만에 최고 수준으로 치솟았지만 도널드 트럼프 미국 대통령이 적극적으로 달러 약세를 유도할 가능성은 크지 않다는 증권가 분석이 나왔다. 미국의 경제구조와 통상전략이 달라지면서 약달러로 얻을 수 있",
+   "leaders": [],
+   "issue_rank": 9,
+   "db_themes": [
+    "관세·트럼프 통상"
+   ],
+   "lv": 0,
+   "mc": "6-2"
+  },
+  {
+   "id": "052/0002442605",
+   "title": "겨울 호우에 '어리둥절'...12월 최고 일강우 기록도",
+   "url": "https://n.news.naver.com/article/052/0002442605",
+   "press": "YTN",
+   "time": "2026-12-05T21:52:59+09:00",
+   "section": "네이버 메인",
+   "source": "main",
+   "main_rank": 1,
+   "theme": "disaster",
+   "theme_label": "재난·안전",
+   "tags": [
+    "호우"
+   ],
+   "presses": 2,
+   "press_list": [
+    "YTN",
+    "JTBC"
+   ],
+   "related": [
+    {
+     "title": "'눈 온다더니' 웬 장대비…12월 요란한 겨울 호우, 왜",
+     "press": "JTBC",
+     "url": "https://n.news.naver.com/article/437/0000524121",
+     "time": "2026-12-05T18:38:17.943490+09:00"
     }
    ],
    "article_count": 4,
    "breaking": false,
-   "relevance": 16,
-   "civic": false,
-   "summary": "[이데일리 김혜선 기자] 인공지능(AI)에 100달러(약 13만원)의 예산을 주고 사업을 해보라고 지시한 직장인이 약 10개월 만에 4억원대 매출을 올려 화제다. 전문 개발자가 아닌 이 직장인은 AI를 공동창업자 삼아 사업 아이디어 발굴부터 시장 분석, 서비스 구축까지 진행했다.",
-   "leaders": [],
-   "issue_rank": 5,
+   "relevance": 13,
+   "civic": true,
+   "summary": "[앵커] 12월 첫 주말, 전국에 겨울비답지 않은 많은 비가 내려 일부 지역에서는 12월 일 강수량 역대 최고 기록까지 갈아치웠습니다. 갑작스러운 겨울 호우에 시민들도 어리둥절한 반응입니다.",
+   "leaders": [
+    "삼영엠텍",
+    "파라텍",
+    "포메탈"
+   ],
+   "issue_rank": 10,
    "db_themes": [],
    "lv": 0,
-   "mc": "3-1"
+   "mc": "8-2"
   },
   {
-   "id": "665/0000008715",
-   "title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
-   "url": "https://n.news.naver.com/article/665/0000008715",
-   "press": "더스쿠프",
-   "time": "2026-12-05T09:55:07+09:00",
-   "section": "네이버 메인",
-   "source": "main",
-   "main_rank": 3,
-   "theme": "macro",
-   "theme_label": "거시·환율·금리",
-   "tags": [
-    "증시"
-   ],
-   "presses": 5,
+   "id": "057/0001981363",
+   "title": "\"내신냥이 부정행위 인증한다\"…고교 내신까지 AI? 경찰 수사",
+   "url": "https://n.news.naver.com/mnews/article/057/0001981363",
+   "press": "MBN",
+   "time": "2026-12-05T20:13:07+09:00",
+   "section": "사회",
+   "source": "civic",
+   "main_rank": null,
+   "theme": "etc",
+   "theme_label": "기타",
+   "tags": [],
+   "presses": 1,
    "press_list": [
-    "더스쿠프",
-    "주간동아",
-    "MBC",
-    "MBN",
-    "SBS Biz"
+    "MBN"
    ],
-   "related": [
-    {
-     "title": "코스피 상승세 발목 잡은 오픈AI 쇼크… 외국인, 6거래일 만에 순매도 전환",
-     "press": "주간동아",
-     "url": "https://n.news.naver.com/article/037/0000039262",
-     "time": "2026-12-04T22:57:03.959580+09:00"
-    },
-    {
-     "title": "'AI 수익성' 우려에‥코스피·코스닥 5%대 급락",
-     "press": "MBC",
-     "url": "https://n.news.naver.com/article/214/0001540072",
-     "time": "2026-12-04T17:00:42+09:00"
-    },
-    {
-     "title": "코스피·코스닥 나란히 5%대 급락…동반 매도 사이드카 발동",
-     "press": "MBN",
-     "url": "https://n.news.naver.com/article/057/0001981273",
-     "time": "2026-12-04T19:59:09+09:00"
-    }
-   ],
-   "article_count": 7,
+   "related": [],
+   "article_count": 1,
    "breaking": false,
-   "relevance": 22,
-   "civic": false,
-   "summary": "더스쿠프 주간 증시해설서 한눈에 본 12월 첫째주 시황 상승세에 찬물 끼얹은 검은 금요일 하루 만에 5500선 내준 코스피지수 5% 넘게 폭락한 코스피와 코스닥 오픈AI 부진한 실적에 흔들린 증시 # 반등의 기쁨을 누리던 국내 증시가 갑작스럽게 폭락했다.",
-   "leaders": [
-    "삼성전자"
+   "relevance": 0,
+   "civic": true,
+   "summary": "AI 부정행위가 고등학교 내신 시험까지 퍼진 걸까요? 중간고사에서 AI를 활용해 1등급을 받았다는 글이 올라와 경찰이 수사에 나섰습니다. 구체적인 방법까지 적혀 있었습니다.",
+   "leaders": [],
+   "issue_rank": 11,
+   "db_themes": [
+    "AI 시험 부정행위 대응·전파탐지/물리보안"
    ],
-   "issue_rank": 6,
-   "db_themes": [],
    "lv": 0,
-   "mc": "3-1"
+   "mc": "1-1"
   },
   {
    "id": "052/0002442611",
@@ -1468,7 +1792,7 @@
    "civic": true,
    "summary": "인공지능을 활용한 부정행위 우려에 시험 관리 감독은 그 어느 때보다 엄격해졌지만, 수능에 이어 대학 논술고사에서도 부정행위가 잇따라 적발됐습니다. 당장 기말고사 기간에 접어든 중·고등학교 역시 비상이 걸렸습니다.",
    "leaders": [],
-   "issue_rank": 7,
+   "issue_rank": 12,
    "db_themes": [
     "AI 시험 부정행위 대응·전파탐지/물리보안"
    ],
@@ -1476,81 +1800,231 @@
    "mc": "1-1"
   },
   {
-   "id": "055/0001408339",
-   "title": "미국에 공장 지으라면서…하이닉스 구상엔 제동",
-   "url": "https://n.news.naver.com/mnews/article/055/0001408339",
-   "press": "SBS",
-   "time": "2026-12-05T20:16:42+09:00",
+   "id": "003/0014365536",
+   "title": "기상청 울릉도·독도 호우경보…군 재난안전대책본부 운영(종합)",
+   "url": "https://n.news.naver.com/article/003/0014365536",
+   "press": "뉴시스",
+   "time": "2026-12-05T23:33:44+09:00",
    "section": "네이버 메인",
    "source": "main",
-   "main_rank": 5,
-   "theme": "geopolitics",
-   "theme_label": "남북·지정학",
-   "tags": [
-    "관세",
-    "트럼프",
-    "중국"
-   ],
-   "presses": 1,
-   "press_list": [
-    "SBS"
-   ],
-   "related": [],
-   "article_count": 1,
-   "breaking": false,
-   "relevance": 13,
-   "civic": false,
-   "summary": "트럼프 미국 대통령이 관세를 가지고 또 엄포를 놨습니다. 미국에 공장을 짓지 않으면 관세를 300%까지 물리겠단 겁니다. 그러면서 SK하이닉스가 중국에 먼저 추가 투자를 하고 그 이익으로 미국에 공장을 세우겠다고 제",
-   "leaders": [],
-   "issue_rank": 8,
-   "db_themes": [
-    "관세·트럼프 통상",
-    "반도체·HBM 메모리 대표주 (삼전·하이닉스·HBM 장비)"
-   ],
-   "lv": 0,
-   "mc": "3-1"
-  },
-  {
-   "id": "437/0000524121",
-   "title": "'눈 온다더니' 웬 장대비…12월 요란한 겨울 호우, 왜",
-   "url": "https://n.news.naver.com/article/437/0000524121",
-   "press": "JTBC",
-   "time": "2026-12-05T18:36:42+09:00",
-   "section": "네이버 메인",
-   "source": "main",
-   "main_rank": 2,
+   "main_rank": 3,
    "theme": "disaster",
    "theme_label": "재난·안전",
    "tags": [
-    "호우"
+    "호우",
+    "재난안전",
+    "기상청"
    ],
    "presses": 2,
    "press_list": [
-    "JTBC",
-    "YTN"
+    "뉴시스",
+    "연합뉴스TV"
    ],
    "related": [
     {
-     "title": "겨울 호우에 '어리둥절'…12월 최고 일강우 기록도",
-     "press": "YTN",
-     "url": "https://www.ytn.co.kr/_ln/0115_20261205215259",
-     "time": "2026-12-05T21:52:59+09:00"
+     "title": "독도 시간당 89㎜?…관측 오류인데 기상청 호우특보·재난문자 발송",
+     "press": "연합뉴스TV",
+     "url": "https://n.news.naver.com/article/422/0000933389",
+     "time": "2026-12-05T23:38:17.943490+09:00"
     }
    ],
    "article_count": 2,
    "breaking": false,
-   "relevance": 13,
-   "civic": true,
-   "summary": "[앵커] 12월 첫 주말에 장대비가 쏟아졌습니다. 주말 사이 많은 곳은 120㎜가 넘는 비가 예보됐습니다.",
+   "relevance": 31,
+   "civic": false,
+   "summary": "집중 호우와 강풍 피해 대비 군 재난안전본부 가동 [울릉=뉴시스] 2024년 집중 호우로 피해를 본 울릉도. 호우 경보 발령으로 울릉군은 재난안전대책본부를 가동하고, 집중 호우와 강풍 피해에 대비하고 있다.",
    "leaders": [
     "삼영엠텍",
     "파라텍",
     "포메탈"
    ],
-   "issue_rank": 9,
+   "issue_rank": 13,
    "db_themes": [],
    "lv": 0,
-   "mc": "3-1"
+   "mc": "8-2"
+  },
+  {
+   "id": "021/0002837883",
+   "title": "“절대못찾음”…머리칼에 카메라숨긴 ‘내신냥이’ 인증글에 발칵, 경찰수사",
+   "url": "https://n.news.naver.com/mnews/article/021/0002837883",
+   "press": "문화일보",
+   "time": "2026-12-05T22:02:16+09:00",
+   "section": "사회",
+   "source": "civic",
+   "main_rank": null,
+   "theme": "etc",
+   "theme_label": "기타",
+   "tags": [],
+   "presses": 1,
+   "press_list": [
+    "문화일보"
+   ],
+   "related": [],
+   "article_count": 1,
+   "breaking": false,
+   "relevance": 0,
+   "civic": true,
+   "summary": "충남의 한 고등학교에서 인공지능(AI)을 활용해 부정행위를 했다는 인증글이 온라인커뮤니티에 올라와 경찰이 수사에 나섰다. 5일 충남경찰청 사이버수사대에 따르면 현재 학교측과 상담 후 관련 수사가 진행되고 있지만 실제",
+   "leaders": [],
+   "issue_rank": 14,
+   "db_themes": [
+    "AI 시험 부정행위 대응·전파탐지/물리보안",
+    "AI 스마트안경 광학·카메라 부품"
+   ],
+   "lv": 0,
+   "mc": "1-1"
+  },
+  {
+   "id": "052/0002442616",
+   "title": "또 마음 바꾼 트럼프 \"젠슨 황 물러나면 엔비디아도 없어\"...미중러 2차 회담 무산",
+   "url": "https://n.news.naver.com/article/052/0002442616",
+   "press": "YTN",
+   "time": "2026-12-05T22:58:19+09:00",
+   "section": "네이버 메인",
+   "source": "main",
+   "main_rank": 2,
+   "theme": "geopolitics",
+   "theme_label": "남북·지정학",
+   "tags": [
+    "미중",
+    "트럼프"
+   ],
+   "presses": 1,
+   "press_list": [
+    "YTN"
+   ],
+   "related": [],
+   "article_count": 3,
+   "breaking": false,
+   "relevance": 16,
+   "civic": true,
+   "summary": "[앵커] 젠슨 황 엔비디아 최고 경영자에 대한 지지 입장을 쉽게 바꿀 수 있다던 도널드 트럼프 미국 대통령이 이번엔 황 CEO가 자리를 지켜야 한다고 말했습니다.",
+   "leaders": [
+    "한미반도체",
+    "이수페타시스",
+    "가온칩스",
+    "티엘비"
+   ],
+   "issue_rank": 15,
+   "db_themes": [],
+   "lv": 0,
+   "mc": "6-2"
+  },
+  {
+   "id": "ytn/0102_20261205225735",
+   "title": "'주 7일' 속 강원도 일정까지…이 대통령 잇단 지방 방문 왜?",
+   "url": "https://www.ytn.co.kr/_ln/0102_20261205225735",
+   "press": "YTN",
+   "time": "2026-12-05T22:57:35+09:00",
+   "section": "YTN 경제",
+   "source": "press",
+   "main_rank": null,
+   "theme": "policy",
+   "theme_label": "정책·건설",
+   "tags": [
+    "대통령"
+   ],
+   "presses": 1,
+   "press_list": [
+    "YTN"
+   ],
+   "related": [],
+   "article_count": 1,
+   "breaking": false,
+   "relevance": 4,
+   "civic": true,
+   "summary": "",
+   "leaders": [],
+   "issue_rank": 16,
+   "db_themes": [],
+   "lv": 0,
+   "mc": "2-2"
+  },
+  {
+   "id": "030/0003493595",
+   "title": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
+   "url": "https://n.news.naver.com/article/030/0003493595",
+   "press": "전자신문",
+   "time": "2026-12-05T19:49:11+09:00",
+   "section": "네이버 메인",
+   "source": "main",
+   "main_rank": 2,
+   "theme": "macro",
+   "theme_label": "거시·환율·금리",
+   "tags": [
+    "외국인"
+   ],
+   "presses": 2,
+   "press_list": [
+    "전자신문",
+    "서울경제"
+   ],
+   "related": [
+    {
+     "title": "주가 ‘50%’ 폭등했는데 “잘 먹고 갑니다”…외국인들 TSMC서 줄줄이 발 빼는 이유는",
+     "press": "서울경제",
+     "url": "https://n.news.naver.com/mnews/article/011/0004689729",
+     "time": ""
+    }
+   ],
+   "article_count": 2,
+   "breaking": false,
+   "relevance": 10,
+   "civic": false,
+   "summary": "세계 최대 파운드리 업체인 대만 TSMC의 주가가 올해 들어 50%가량 뛰고 실적 전망까지 밝아졌지만, 외국인 보유 지분율은 20여년 만에 가장 낮은 수준으로 내려간 것으로 나타났다.",
+   "leaders": [
+    "삼성전자"
+   ],
+   "issue_rank": 17,
+   "db_themes": [],
+   "lv": 0,
+   "mc": "7-2"
+  },
+  {
+   "id": "037/0000039262",
+   "title": "코스피 상승세 발목 잡은 오픈AI 쇼크… 외국인, 6거래일 만에 순매도 전환",
+   "url": "https://n.news.naver.com/article/037/0000039262",
+   "press": "주간동아",
+   "time": "2026-12-04T17:13:11+09:00",
+   "section": "네이버 메인",
+   "source": "main",
+   "main_rank": 4,
+   "theme": "macro",
+   "theme_label": "거시·환율·금리",
+   "tags": [
+    "코스피",
+    "외국인"
+   ],
+   "presses": 3,
+   "press_list": [
+    "주간동아",
+    "더스쿠프",
+    "뉴시스"
+   ],
+   "related": [
+    {
+     "title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
+     "press": "더스쿠프",
+     "url": "https://n.news.naver.com/article/665/0000008715",
+     "time": "2026-12-05T10:38:17.943490+09:00"
+    },
+    {
+     "title": "외국인 돌아왔다고 안심 못 한다…코스피 반등 떠받치는 '한시적 자금'",
+     "press": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014365544",
+     "time": ""
+    }
+   ],
+   "article_count": 3,
+   "breaking": false,
+   "relevance": 22,
+   "civic": false,
+   "summary": "김드보라 인턴 기자 = 최근 코스피가 상승세를 보이는 가운데 외국인의 순매수를 본격적인 증시 회복 신호로 보기 어렵다는 분석이 나왔다. 증시 반등을 떠받치는 한시적 매수 자금의 영향력이 약해질 것으로 예상되는 12월",
+   "leaders": [],
+   "issue_rank": 18,
+   "db_themes": [],
+   "lv": 0,
+   "mc": "7-2"
   },
   {
    "id": "050/0000114188",
@@ -1582,188 +2056,111 @@
     "HLB",
     "삼성바이오로직스"
    ],
-   "issue_rank": 10,
+   "issue_rank": 19,
    "db_themes": [
     "HLB 담관암 신약 리픽투 FDA 승인"
    ],
    "lv": 1,
-   "mc": "1-1"
+   "mc": "2-2"
   },
   {
-   "id": "138/0002251115",
-   "title": "[취재수첩] 김용범이 남긴 증시 숙제, 또 다른 김용범이 풀까",
-   "url": "https://n.news.naver.com/mnews/article/138/0002251115",
-   "press": "디지털데일리",
-   "time": "2026-12-05T16:00:12+09:00",
-   "section": "증권",
-   "source": "section",
-   "main_rank": null,
-   "theme": "macro",
-   "theme_label": "거시·환율·금리",
+   "id": "056/0012307543",
+   "title": "강풍에 집중호우까지…때아닌 겨울비, 안전 유의해야",
+   "url": "https://n.news.naver.com/article/056/0012307543",
+   "press": "KBS",
+   "time": "2026-12-05T21:09:03+09:00",
+   "section": "네이버 메인",
+   "source": "main",
+   "main_rank": 5,
+   "theme": "disaster",
+   "theme_label": "재난·안전",
    "tags": [
-    "증시",
-    "지수"
+    "호우"
    ],
    "presses": 1,
    "press_list": [
-    "디지털데일리"
+    "KBS"
    ],
    "related": [],
    "article_count": 1,
    "breaking": false,
-   "relevance": 15,
+   "relevance": 10,
    "civic": false,
-   "summary": "레버리지 ETF 논란에 떠난 정책실장…메리츠 김용범은 개혁 수장으로 주주환원 성과 인정받았지만…개별 금융그룹 성공과 시장 개혁은 별개 김용범이 떠나고 김용범이 돌아왔다.",
-   "leaders": [],
-   "issue_rank": 11,
-   "db_themes": [
-    "금융·밸류업 대표주 (방어·주주환원)",
-    "저PBR 자산주 재평가 (주주환원·자산가치 부각)"
+   "summary": "[앵커] 12월의 첫 주말에 눈이 아닌 비가 내렸습니다. 우리가 흔히 보던 겨울 풍경이 아니었습니다.",
+   "leaders": [
+    "삼영엠텍",
+    "파라텍",
+    "포메탈"
    ],
+   "issue_rank": 20,
+   "db_themes": [],
    "lv": 0,
-   "mc": "3-1"
+   "mc": "8-2"
   },
   {
-   "id": "ytn/0103_20261205211632",
-   "title": "'주 7일' 속 강원도 일정까지…이 대통령 잇단 지방 방문 왜?",
-   "url": "https://www.ytn.co.kr/_ln/0103_20261205211632",
-   "press": "YTN",
-   "time": "2026-12-05T21:16:32+09:00",
-   "section": "YTN 사회",
-   "source": "press",
-   "main_rank": null,
-   "theme": "policy",
-   "theme_label": "정책·건설",
+   "id": "024/0000110122",
+   "title": "한국형 AI 비서 ‘피클’ 2주간 써보니",
+   "url": "https://n.news.naver.com/article/024/0000110122",
+   "press": "매경이코노미",
+   "time": "2026-12-05T21:01:11+09:00",
+   "section": "네이버 메인",
+   "source": "main",
+   "main_rank": 1,
+   "theme": "semiconductor",
+   "theme_label": "반도체·AI",
    "tags": [
-    "대통령"
+    "AI"
    ],
    "presses": 1,
    "press_list": [
-    "YTN"
+    "매경이코노미"
    ],
    "related": [],
    "article_count": 1,
    "breaking": false,
    "relevance": 4,
-   "civic": true,
-   "summary": "",
-   "leaders": [],
-   "issue_rank": 12,
-   "db_themes": [],
-   "lv": 0,
-   "mc": "1-1"
-  },
-  {
-   "id": "030/0003493595",
-   "title": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
-   "url": "https://n.news.naver.com/article/030/0003493595",
-   "press": "전자신문",
-   "time": "2026-12-05T19:49:11+09:00",
-   "section": "네이버 메인",
-   "source": "main",
-   "main_rank": 1,
-   "theme": "macro",
-   "theme_label": "거시·환율·금리",
-   "tags": [
-    "외국인"
-   ],
-   "presses": 2,
-   "press_list": [
-    "전자신문",
-    "서울경제"
-   ],
-   "related": [
-    {
-     "title": "주가 ‘50%’ 폭등했는데 “잘 먹고 갑니다”…외국인들 TSMC서 줄줄이 발 빼는 이유는",
-     "press": "서울경제",
-     "url": "https://n.news.naver.com/mnews/article/011/0004689729",
-     "time": ""
-    }
-   ],
-   "article_count": 2,
-   "breaking": false,
-   "relevance": 10,
    "civic": false,
-   "summary": "세계 최대 파운드리 업체인 대만 TSMC의 주가가 올해 들어 50%가량 뛰고 실적 전망까지 밝아졌지만, 외국인 보유 지분율은 20여년 만에 가장 낮은 수준으로 내려간 것으로 나타났다.",
-   "leaders": [
-    "삼성전자"
-   ],
-   "issue_rank": 13,
+   "summary": "내 분신처럼 예약·쇼핑 척척, 하지만… 요청에 따라 헤어 에센스를 쿠팡에서 구매하는 피클 모습. (피클 갈무리) “친구랑 18일 오후 6시에 지난번에 갔던 참치집에서 보기로 했는데, 일정 잡고 예약해줄래?” 말 한마디에 당장 비서가 움직인다.",
+   "leaders": [],
+   "issue_rank": 21,
    "db_themes": [],
    "lv": 0,
-   "mc": "3-1"
+   "mc": "8-2"
   },
   {
-   "id": "011/0004689720",
-   "title": "비트코인 흔든 양자 공포…빅테크 경고에 부테린 반발 [도예리의 디지털자산 노트]",
-   "url": "https://n.news.naver.com/mnews/article/011/0004689720",
-   "press": "서울경제",
-   "time": "2026-12-05T14:30:14+09:00",
-   "section": "금융",
-   "source": "section",
+   "id": "214/0001540226",
+   "title": "AI 성장세 둔화 우려에 시장 폭락‥급등락 반복하는 이유는?",
+   "url": "https://n.news.naver.com/article/214/0001540226",
+   "press": "MBC",
+   "time": "2026-12-05T20:13:15+09:00",
+   "section": "MBC 경제",
+   "source": "tv",
    "main_rank": null,
    "theme": "earnings",
    "theme_label": "실적·공시·수급",
    "tags": [
-    "급락",
-    "주가"
+    "급등"
    ],
    "presses": 1,
    "press_list": [
-    "서울경제"
-   ],
-   "related": [],
-   "article_count": 1,
-   "breaking": false,
-   "relevance": 11,
-   "civic": false,
-   "summary": "양자컴퓨터가 기존 암호체계를 무력화할 수 있다는 우려에 비트코인 가격이 4일 하루 새 10% 넘게 급락했다. 반면 암호 기술의 위험성을 경고한 미국 사이버보안 기업 클라우드플레어의 주가는 두 자릿수 상승률을 기록했다",
-   "leaders": [],
-   "issue_rank": 14,
-   "db_themes": [
-    "AI 사이버보안 (젠슨 황 'AI 다음은 보안')",
-    "디지털자산·스테이블코인 (3차 상법개정·코인 법제화)"
-   ],
-   "lv": 0,
-   "mc": "3-1"
-  },
-  {
-   "id": "437/0000524114",
-   "title": "젠슨 황 \"내가 먼저 접근\"…중국 호텔서도 앨리스 황과 만나 엔비디아 정보 노출 가능성",
-   "url": "https://n.news.naver.com/article/437/0000524114",
-   "press": "JTBC",
-   "time": "2026-12-05T15:24:18+09:00",
-   "section": "네이버 메인",
-   "source": "main",
-   "main_rank": 3,
-   "theme": "semiconductor",
-   "theme_label": "반도체·AI",
-   "tags": [
-    "엔비디아"
-   ],
-   "presses": 1,
-   "press_list": [
-    "JTBC"
+    "MBC"
    ],
    "related": [],
    "article_count": 1,
    "breaking": false,
    "relevance": 10,
    "civic": false,
-   "summary": "젠슨 황 엔비디아 최고경영자(CEO)와, 중국 정부 스파이 의심을 받는 앨리스 황이 지난 2024년 타이베이의 한 바에서 나란히 앉아 있다. 중국 베이징과 상하이의 호텔에서도 성적 관계를 맺었다고 인정했습니다.",
+   "summary": "[뉴스데스크] ◀ 앵커 ▶ 이렇게 미국 증시에서 인공지능 관련 주가의 하락을 이끈 건, 엔비디아와 오픈AI입니다. 투자자들이 궁금한 건 이 위기가 일시적인 건가, 아니면 근본적인 건가 하는 건데요.",
    "leaders": [
     "한미반도체",
     "이수페타시스",
     "가온칩스",
     "티엘비"
    ],
-   "issue_rank": 15,
-   "db_themes": [
-    "AI 팩토리·휴머노이드 로봇 랠리 (엔비디아 GPU 26만장·현대차 AI 팩토리)",
-    "로봇·피지컬 AI (엔비디아·현대차그룹)"
-   ],
-   "lv": 1,
-   "mc": "3-1"
+   "issue_rank": 22,
+   "db_themes": [],
+   "lv": 0,
+   "mc": "8-2"
   },
   {
    "id": "ytn/0101_20261205175923",
@@ -1790,246 +2187,44 @@
    "civic": true,
    "summary": "이재명 대통령은 사욕을 좌파 또는 우파의 가치로 포장하고 극좌적 선동이 ...",
    "leaders": [],
-   "issue_rank": 16,
+   "issue_rank": 23,
    "db_themes": [],
    "lv": 0,
-   "mc": "1-1"
+   "mc": "2-2"
   },
   {
-   "id": "ytn/0104_20261205170155",
-   "title": "최강 엘니뇨 덮칠 올해 겨울…폭우·폭설 대비해야",
-   "url": "https://www.ytn.co.kr/_ln/0104_20261205170155",
-   "press": "YTN",
-   "time": "2026-12-05T17:01:55+09:00",
-   "section": "YTN 국제",
-   "source": "press",
-   "main_rank": null,
-   "theme": "disaster",
-   "theme_label": "재난·안전",
-   "tags": [
-    "폭설"
-   ],
-   "presses": 1,
-   "press_list": [
-    "YTN"
-   ],
-   "related": [],
-   "article_count": 2,
-   "breaking": false,
-   "relevance": 10,
-   "civic": true,
-   "summary": "[앵커] 마치 여름 장맛비처럼 내리는 이번 겨울비의 원인 가운데 하나는 ...",
-   "leaders": [
-    "삼영엠텍",
-    "파라텍",
-    "포메탈"
-   ],
-   "issue_rank": 17,
-   "db_themes": [],
-   "lv": 0,
-   "mc": "3-1"
-  },
-  {
-   "id": "ytn/0102_20261205130930",
-   "title": "산업은행도 고객정보 유출 가능성...일상화된 해킹",
-   "url": "https://www.ytn.co.kr/_ln/0102_20261205130930",
-   "press": "YTN",
-   "time": "2026-12-05T13:09:30+09:00",
-   "section": "YTN 경제",
-   "source": "press",
-   "main_rank": null,
-   "theme": "aisec",
-   "theme_label": "AI·보안",
-   "tags": [
-    "해킹",
-    "개인정보"
-   ],
-   "presses": 1,
-   "press_list": [
-    "YTN"
-   ],
-   "related": [],
-   "article_count": 3,
-   "breaking": false,
-   "relevance": 14,
-   "civic": true,
-   "summary": "[앵커] 대표적인 국책은행인 산업은행에서도 일부 고객의 개인정보가 외...",
-   "leaders": [
-    "라온시큐어",
-    "샌즈랩",
-    "한싹",
-    "아톤"
-   ],
-   "issue_rank": 18,
-   "db_themes": [
-    "정보보안 (쿠팡 3,400만명 개인정보 유출)"
-   ],
-   "lv": 0,
-   "mc": "2-1"
-  },
-  {
-   "id": "659/0000049315",
-   "title": "주차된 차량에서 불.. \"배터리모튤 열폭주 추정\"",
-   "url": "https://n.news.naver.com/article/659/0000049315",
-   "press": "전주MBC",
-   "time": "2026-12-05T15:09:10+09:00",
+   "id": "009/0005773758",
+   "title": "유독 한국서 잘나가네…매출 2000억원 돌파한 ‘요가복계 샤넬’ 뭐길래 [현장]",
+   "url": "https://n.news.naver.com/article/009/0005773758",
+   "press": "매일경제",
+   "time": "2026-12-05T17:13:06+09:00",
    "section": "네이버 메인",
    "source": "main",
-   "main_rank": 4,
-   "theme": "battery",
-   "theme_label": "2차전지·에너지",
-   "tags": [
-    "배터리"
-   ],
-   "presses": 1,
-   "press_list": [
-    "전주MBC"
-   ],
-   "related": [],
-   "article_count": 1,
-   "breaking": false,
-   "relevance": 10,
-   "civic": false,
-   "summary": "[전북자치도 소방본부 제공] 어제(4일) 밤 11시 반쯤 익산시 신동의 한 주택가에 주차된 차량에서 불이 나 차량 일부가 소실되는 등 2,000만 원 상당의 재산 피해를 낸 뒤 10시간 반 만에 꺼졌습니다.",
-   "leaders": [
-    "에코프로비엠",
-    "리튬포어스",
-    "하이드로리튬"
-   ],
-   "issue_rank": 19,
-   "db_themes": [],
-   "lv": 0,
-   "mc": "4-2"
-  },
-  {
-   "id": "648/0000053296",
-   "title": "HD현대, 릴레이 가스운반선 수주",
-   "url": "https://n.news.naver.com/article/648/0000053296",
-   "press": "비즈워치",
-   "time": "2026-12-05T15:00:12+09:00",
-   "section": "네이버 메인",
-   "source": "main",
-   "main_rank": 4,
+   "main_rank": 5,
    "theme": "earnings",
    "theme_label": "실적·공시·수급",
    "tags": [
-    "수주"
+    "매출"
    ],
    "presses": 1,
    "press_list": [
-    "비즈워치"
-   ],
-   "related": [],
-   "article_count": 1,
-   "breaking": false,
-   "relevance": 10,
-   "civic": false,
-   "summary": "현대차, 베스트셀러 '싼타페' 부분변경 출시 예고 한진, 인도네시아서 할랄 물류 보관·운송 인증 HD현대, 연말에도 수주 낭보 HD현대가 LNG운반선과 LPG운반선을 잇따라 수주하며 친환경 선박 시장에서 경쟁력을 입증.",
-   "leaders": [
-    "HD한국조선해양",
-    "한화오션",
-    "세진중공업"
-   ],
-   "issue_rank": 20,
-   "db_themes": [],
-   "lv": 0,
-   "mc": "3-1"
-  },
-  {
-   "id": "ytn/0101_20261205143522",
-   "title": "김정은, 중국 국빈방문 종료...북중 간 협력 더 강화",
-   "url": "https://www.ytn.co.kr/_ln/0101_20261205143522",
-   "press": "YTN",
-   "time": "2026-12-05T14:35:22+09:00",
-   "section": "YTN 정치",
-   "source": "press",
-   "main_rank": null,
-   "theme": "geopolitics",
-   "theme_label": "남북·지정학",
-   "tags": [
-    "북한",
-    "중국"
-   ],
-   "presses": 1,
-   "press_list": [
-    "YTN"
-   ],
-   "related": [],
-   "article_count": 1,
-   "breaking": false,
-   "relevance": 10,
-   "civic": true,
-   "summary": "■ 진행 : 윤보리 앵커 ■ 출연 : 박원곤 이화여자대학교 북한학과 교수 ...",
-   "leaders": [
-    "인디에프",
-    "좋은사람들",
-    "코데즈컴바인",
-    "아난티"
-   ],
-   "issue_rank": 21,
-   "db_themes": [],
-   "lv": 0,
-   "mc": "3-1"
-  },
-  {
-   "id": "ytn/0104_20261205141321",
-   "title": "예산정국 마친 여야, 본격 '내부 갈등' 점화?",
-   "url": "https://www.ytn.co.kr/_ln/0104_20261205141321",
-   "press": "YTN",
-   "time": "2026-12-05T14:13:21+09:00",
-   "section": "YTN 국제",
-   "source": "press",
-   "main_rank": null,
-   "theme": "policy",
-   "theme_label": "정책·건설",
-   "tags": [
-    "예산"
-   ],
-   "presses": 1,
-   "press_list": [
-    "YTN"
+    "매일경제"
    ],
    "related": [],
    "article_count": 1,
    "breaking": false,
    "relevance": 7,
-   "civic": true,
-   "summary": "",
-   "leaders": [],
-   "issue_rank": 22,
-   "db_themes": [],
-   "lv": 0,
-   "mc": "1-1"
-  },
-  {
-   "id": "032/0003487155",
-   "title": "4개월 기다림 끝에···네팔 대홍수 희생자 DNA로 신원 확인, 가족 품으로",
-   "url": "https://n.news.naver.com/article/032/0003487155",
-   "press": "경향신문",
-   "time": "2026-12-05T14:03:00+09:00",
-   "section": "네이버 메인",
-   "source": "main",
-   "main_rank": 3,
-   "theme": "disaster",
-   "theme_label": "재난·안전",
-   "tags": [
-    "홍수"
-   ],
-   "presses": 1,
-   "press_list": [
-    "경향신문"
-   ],
-   "related": [],
-   "article_count": 1,
-   "breaking": false,
-   "relevance": 10,
    "civic": false,
-   "summary": "첫 DNA 대조, 1451구 중 네팔인 13구 확인 시신 훼손 심해 그동안 신원 확인 어려워 DNA 검사 이전 인도된 시신은 112구뿐 지난 8월 대홍수 이후 도로 복구 작업에 한창이던 네팔 누와코트의 한 마을.",
-   "leaders": [],
-   "issue_rank": 23,
+   "summary": "룰루레몬, 청담 스토어에 첫 요가 스튜디오 작년 11월 강남에 열며 전국매장 27곳 운영 한국 진출 10년 만에 국내법인 매출 2천억 물류 인프라 구축…운동복 넘어 일상복까지 서울 강남구 룰루레몬 청담스토어 3층 요가 스튜디오.",
+   "leaders": [
+    "현대건설",
+    "대우건설",
+    "DL이앤씨"
+   ],
+   "issue_rank": 24,
    "db_themes": [],
    "lv": 0,
-   "mc": "3-1"
+   "mc": "8-2"
   },
   {
    "id": "ytn/0102_20261205070348",
@@ -2061,26 +2256,62 @@
     "클로봇",
     "유일로보틱스"
    ],
-   "issue_rank": 24,
+   "issue_rank": 25,
    "db_themes": [
     "CES·로봇·자율주행 (보스턴다이내믹스·테슬라 로보택시)",
     "로봇·피지컬 AI (엔비디아·현대차그룹)"
    ],
    "lv": 1,
-   "mc": "1-1"
+   "mc": "2-2"
   },
   {
-   "id": "ytn/0134_20261205110752",
-   "title": "김정은, 리설주와 요구르트 먹고 파안대소 [앵커리포트]",
-   "url": "https://www.ytn.co.kr/_ln/0134_20261205110752",
+   "id": "659/0000049315",
+   "title": "주차된 차량에서 불.. \"배터리모튤 열폭주 추정\"",
+   "url": "https://n.news.naver.com/article/659/0000049315",
+   "press": "전주MBC",
+   "time": "2026-12-05T15:09:10+09:00",
+   "section": "네이버 메인",
+   "source": "main",
+   "main_rank": 3,
+   "theme": "battery",
+   "theme_label": "2차전지·에너지",
+   "tags": [
+    "배터리"
+   ],
+   "presses": 1,
+   "press_list": [
+    "전주MBC"
+   ],
+   "related": [],
+   "article_count": 1,
+   "breaking": false,
+   "relevance": 10,
+   "civic": false,
+   "summary": "[전북자치도 소방본부 제공] 어제(4일) 밤 11시 반쯤 익산시 신동의 한 주택가에 주차된 차량에서 불이 나 차량 일부가 소실되는 등 2,000만 원 상당의 재산 피해를 낸 뒤 10시간 반 만에 꺼졌습니다.",
+   "leaders": [
+    "에코프로비엠",
+    "리튬포어스",
+    "하이드로리튬"
+   ],
+   "issue_rank": 26,
+   "db_themes": [],
+   "lv": 0,
+   "mc": "7-3"
+  },
+  {
+   "id": "ytn/0104_20261205141321",
+   "title": "예산정국 마친 여야, 본격 '내부 갈등' 점화?",
+   "url": "https://www.ytn.co.kr/_ln/0104_20261205141321",
    "press": "YTN",
-   "time": "2026-12-05T11:07:52+09:00",
-   "section": "YTN 최신",
+   "time": "2026-12-05T14:13:21+09:00",
+   "section": "YTN 국제",
    "source": "press",
    "main_rank": null,
-   "theme": "etc",
-   "theme_label": "기타",
-   "tags": [],
+   "theme": "policy",
+   "theme_label": "정책·건설",
+   "tags": [
+    "예산"
+   ],
    "presses": 1,
    "press_list": [
     "YTN"
@@ -2088,19 +2319,14 @@
    "related": [],
    "article_count": 1,
    "breaking": false,
-   "relevance": 0,
+   "relevance": 7,
    "civic": true,
    "summary": "",
-   "leaders": [
-    "인디에프",
-    "좋은사람들",
-    "코데즈컴바인",
-    "아난티"
-   ],
-   "issue_rank": 25,
+   "leaders": [],
+   "issue_rank": 27,
    "db_themes": [],
    "lv": 0,
-   "mc": "1-1"
+   "mc": "2-2"
   },
   {
    "id": "ytn/0102_20261204162822",
@@ -2132,13 +2358,13 @@
     "한싹",
     "아톤"
    ],
-   "issue_rank": 26,
+   "issue_rank": 28,
    "db_themes": [
     "증권·보험 (3차 상법개정·코스피 5,600 돌파)",
     "정보보안 (쿠팡 3,400만명 개인정보 유출)"
    ],
    "lv": 1,
-   "mc": "2-1"
+   "mc": "5-2"
   },
   {
    "id": "ytn/0102_20261203182521",
@@ -2172,52 +2398,12 @@
     "좋은사람들",
     "코데즈컴바인"
    ],
-   "issue_rank": 27,
+   "issue_rank": 29,
    "db_themes": [
     "2차전지·리튬 (美 중국산 ESS 제재·LFP 증설)"
    ],
    "lv": 1,
-   "mc": "4-2"
-  },
-  {
-   "id": "215/0001275080",
-   "title": "트럼프도 2200조 투자 빗장 풀었다…다시 뛰는 K-전력기기",
-   "url": "https://n.news.naver.com/article/215/0001275080",
-   "press": "한국경제TV",
-   "time": "2026-12-04T21:00:00+09:00",
-   "section": "한국경제TV 경제",
-   "source": "tv",
-   "main_rank": null,
-   "theme": "battery",
-   "theme_label": "2차전지·에너지",
-   "tags": [
-    "전력기기",
-    "전력"
-   ],
-   "presses": 1,
-   "press_list": [
-    "한국경제TV"
-   ],
-   "related": [],
-   "article_count": 1,
-   "breaking": false,
-   "relevance": 16,
-   "civic": false,
-   "summary": "4일 에너지 인프라 인허가 간소화법 서명 AI 데이터센터 넘어 발전소·송전망 건설 붐 HD현대일렉·효성중공업 등 수혜 후보 거론 K-전력기기 수주 잔고 43조...확대 기대감 (제작=생성형 AI) 미국이 발전소와 송전망 등 에너지 인프라 건설을 가로막았던 인허가 규제에 빗장을 풀었다.",
-   "leaders": [
-    "HD현대일렉트릭",
-    "LS일렉트릭",
-    "산일전기",
-    "제룡전기"
-   ],
-   "issue_rank": 28,
-   "db_themes": [
-    "5G SA·글로벌 통신 인프라 투자 (MWC·AT&T 366조)",
-    "AI 데이터센터 인프라·광모듈 장비 (성호전자·카티스)",
-    "원전·SMR·전력기기 (美 원전 건설 기대·전력기기 쇼티지)"
-   ],
-   "lv": 1,
-   "mc": "4-2"
+   "mc": "7-3"
   },
   {
    "id": "ytn/0102_20261203182528",
@@ -2249,51 +2435,108 @@
     "클로봇",
     "유일로보틱스"
    ],
-   "issue_rank": 29,
+   "issue_rank": 30,
    "db_themes": [
     "AI 팩토리·휴머노이드 로봇 랠리 (엔비디아 GPU 26만장·현대차 AI 팩토리)"
    ],
    "lv": 0,
-   "mc": "1-1"
-  },
-  {
-   "id": "ytn/0102_20261202173928",
-   "title": "[기업] 현대차그룹, 한미 비즈니스 얼라이언스 어워드 수상",
-   "url": "https://www.ytn.co.kr/_ln/0102_20261202173928",
-   "press": "YTN",
-   "time": "2026-12-02T17:39:28+09:00",
-   "section": "YTN 산업",
-   "source": "press",
-   "main_rank": null,
-   "theme": "etc",
-   "theme_label": "기타",
-   "tags": [],
-   "presses": 1,
-   "press_list": [
-    "YTN"
-   ],
-   "related": [],
-   "article_count": 1,
-   "breaking": false,
-   "relevance": 0,
-   "civic": true,
-   "summary": "현대차그룹이 한미 양국의 경제 협력과 발전에 기여한 공로로 한미 비즈니...",
-   "leaders": [
-    "현대차"
-   ],
-   "issue_rank": 30,
-   "db_themes": [
-    "로봇·피지컬 AI (엔비디아·현대차그룹)"
-   ],
-   "lv": 0,
-   "mc": "1-1"
+   "mc": "2-2"
   }
  ],
  "articles": [
   {
+   "id": "053/0000063616",
+   "title": "삼성전자, 10조원 넘는 '역대 최대 빅딜' 눈앞…이번엔 '열' 잡는 기업",
+   "summary": "삼성전자가 미국 데이터센터 냉각시스템 전문업체 모덱서스 솔루션스(Modexus Solutions) 인수를 위한 막바지 협상을 벌이고 있는 것으로 전해졌다. 거래가 성사되면 2017년 미국 전장기업 하만 인수를 넘어",
+   "press": "주간조선",
+   "time": "2026-12-05T22:39:08+09:00",
+   "url": "https://n.news.naver.com/mnews/article/053/0000063616",
+   "theme": "semiconductor",
+   "theme_label": "반도체·AI",
+   "tags": [
+    "삼성전자",
+    "데이터센터"
+   ],
+   "section": "네이버 메인",
+   "relevance": 35,
+   "source": "main",
+   "leaders": [
+    "삼성전자",
+    "한미반도체",
+    "이수페타시스",
+    "가온칩스"
+   ],
+   "issue_rank": 1
+  },
+  {
+   "id": "050/0000114186",
+   "title": "코스피 괜찮을까?....美증시, 하루 23시간 거래 시대 열린다",
+   "summary": "엔비디아의 분기보고서 제출 지연 전망과 오픈AI 매출 부진 보도 등 AI 관련 악재가 잇따르면서, 뉴욕증시 3대 주가지수가 일제히 하락했습니다. 현지시간 4일 뉴욕증권거래소에서 다우존스30 산업평균지수는 전장보다 0",
+   "press": "한경비즈니스",
+   "time": "2026-12-05T13:36:11+09:00",
+   "url": "https://n.news.naver.com/article/050/0000114186",
+   "theme": "macro",
+   "theme_label": "거시·환율·금리",
+   "tags": [
+    "코스피",
+    "증시"
+   ],
+   "section": "네이버 메인",
+   "relevance": 43,
+   "source": "main",
+   "leaders": [],
+   "issue_rank": 2
+  },
+  {
+   "id": "ytn/0102_20261205181300",
+   "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+   "summary": "11번가에서 외부의 비정상적인 시스템 접근에 의한 판매자와 고객의 개인정...",
+   "press": "YTN",
+   "time": "2026-12-05T18:13:00+09:00",
+   "url": "https://www.ytn.co.kr/_ln/0102_20261205181300",
+   "theme": "aisec",
+   "theme_label": "AI·보안",
+   "tags": [
+    "개인정보"
+   ],
+   "section": "YTN 경제",
+   "relevance": 19,
+   "source": "press",
+   "leaders": [
+    "라온시큐어",
+    "샌즈랩",
+    "한싹",
+    "아톤"
+   ],
+   "issue_rank": 3
+  },
+  {
+   "id": "586/0000143702",
+   "title": "비트코인 4만5000달러도 붕괴…\"AI 해킹 공포\"에 전 세계가 던졌다",
+   "summary": "인공지능(AI)과 양자컴퓨터가 비트코인의 암호체계를 무력화할 수 있다는 공포가 확산하면서 비트코인 가격이 개당 4만 3000달러대까지 폭락했다. 시장에서는 지금까지 안전하다고 여겨졌던 비트코인에 역프리미엄이 붙고 있",
+   "press": "시사저널",
+   "time": "2026-12-05T13:07:10+09:00",
+   "url": "https://n.news.naver.com/article/586/0000143702",
+   "theme": "aisec",
+   "theme_label": "AI·보안",
+   "tags": [
+    "해킹"
+   ],
+   "section": "네이버 메인",
+   "relevance": 34,
+   "source": "main",
+   "leaders": [
+    "라온시큐어",
+    "샌즈랩",
+    "한싹",
+    "아톤"
+   ],
+   "issue_rank": 4
+  },
+  {
    "id": "437/0000524122",
    "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
-   "summary": "SK하이닉스의 미국 자회사 솔리다임이 뉴욕주에 추진하던 450억달러(약 59조3000억원) 규모의 낸드플래시 공장 건설 계획을 철회했다고 4일(현지시간) 로이터통신이 보도했다.",
+   "summary": "트럼프 “美에 공장 안지으면 300% 관세”",
    "press": "JTBC",
    "time": "2026-12-05T18:40:21+09:00",
    "url": "https://n.news.naver.com/article/437/0000524122",
@@ -2304,74 +2547,10 @@
     "트럼프"
    ],
    "section": "네이버 메인",
-   "relevance": 40,
+   "relevance": 31,
    "source": "main",
    "leaders": [],
-   "issue_rank": 1
-  },
-  {
-   "id": "024/0000110119",
-   "title": "비트코인은 폭락했는데…‘AI 암호 공포’에 오히려 웃는 종목 있다?",
-   "summary": "인공지능(AI)과 양자컴퓨터가 비트코인의 암호체계를 무력화할 수 있다는 공포가 확산하면서 비트코인 가격이 개당 4만 3000달러대까지 폭락했다. 시장에서는 지금까지 안전하다고 여겨졌던 비트코인에 역프리미엄이 붙고 있",
-   "press": "매경이코노미",
-   "time": "2026-12-05T17:01:05+09:00",
-   "url": "https://n.news.naver.com/article/024/0000110119",
-   "theme": "semiconductor",
-   "theme_label": "반도체·AI",
-   "tags": [
-    "AI"
-   ],
-   "section": "네이버 메인",
-   "relevance": 28,
-   "source": "main",
-   "leaders": [],
-   "issue_rank": 2
-  },
-  {
-   "id": "374/0000547777",
-   "title": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"중대한 결함 발견\"",
-   "summary": "오는 7일부터 애플과 엔비디아 등 미국 대표 주식을 한국 낮 시간대에도 미국 정규 거래소를 통해 직접 사고팔 수 있게 된다. 나스닥 등 미국 주요 정규 거래소들이 하루 23시간 거래 체제로 전환하면서 ‘서학개미’(해",
-   "press": "SBS Biz",
-   "time": "2026-12-05T10:24:07+09:00",
-   "url": "https://n.news.naver.com/article/374/0000547777",
-   "theme": "semiconductor",
-   "theme_label": "반도체·AI",
-   "tags": [
-    "엔비디아"
-   ],
-   "section": "네이버 메인",
-   "relevance": 34,
-   "source": "main",
-   "leaders": [
-    "한미반도체",
-    "이수페타시스",
-    "가온칩스",
-    "티엘비"
-   ],
-   "issue_rank": 3
-  },
-  {
-   "id": "417/0001166851",
-   "title": "자녀 이름·생년월일 싹 털렸다…웅진씽크빅 또 개인정보 유출",
-   "summary": "자녀의 이름과 생년월일은 물론 수학 진단평가 이력까지 외부에 노출됐다. 교육기업 웅진씽크빅에서 외부 공격으로 직원과 고객, 교사 개인정보 212건이 유출되는 사고가 발생했다.",
-   "press": "시대신문",
-   "time": "2026-12-05T20:07:23+09:00",
-   "url": "https://n.news.naver.com/mnews/article/417/0001166851",
-   "theme": "aisec",
-   "theme_label": "AI·보안",
-   "tags": [
-    "개인정보"
-   ],
-   "section": "사회",
-   "relevance": 22,
-   "source": "civic",
-   "leaders": [
-    "라온시큐어",
-    "샌즈랩",
-    "한싹",
-    "아톤"
-   ],
-   "issue_rank": 4
+   "issue_rank": 5
   },
   {
    "id": "018/0006420684",
@@ -2386,30 +2565,113 @@
     "매출"
    ],
    "section": "네이버 메인",
-   "relevance": 16,
+   "relevance": 19,
    "source": "main",
    "leaders": [],
-   "issue_rank": 5
+   "issue_rank": 6
   },
   {
-   "id": "665/0000008715",
-   "title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증시해설서]",
-   "summary": "더스쿠프 주간 증시해설서 한눈에 본 12월 첫째주 시황 상승세에 찬물 끼얹은 검은 금요일 하루 만에 5500선 내준 코스피지수 5% 넘게 폭락한 코스피와 코스닥 오픈AI 부진한 실적에 흔들린 증시 # 반등의 기쁨을 누리던 국내 증시가 갑작스럽게 폭락했다.",
-   "press": "더스쿠프",
-   "time": "2026-12-05T09:55:07+09:00",
-   "url": "https://n.news.naver.com/article/665/0000008715",
-   "theme": "macro",
-   "theme_label": "거시·환율·금리",
+   "id": "293/0000094327",
+   "title": "SK하이닉스, 美 대중 수출규제에 뉴욕 낸드공장 계획 철회",
+   "summary": "SK하이닉스의 미국 자회사 솔리다임이 뉴욕주에 추진하던 450억달러(약 59조3000억원) 규모의 낸드플래시 공장 건설 계획을 철회했다고 4일(현지시간) 로이터통신이 보도했다.",
+   "press": "블로터",
+   "time": "2026-12-05T13:00:17+09:00",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094327",
+   "theme": "semiconductor",
+   "theme_label": "반도체·AI",
    "tags": [
-    "증시"
+    "낸드",
+    "SK하이닉스",
+    "반도체 장비"
    ],
    "section": "네이버 메인",
-   "relevance": 22,
+   "relevance": 43,
    "source": "main",
    "leaders": [
-    "삼성전자"
+    "SK하이닉스",
+    "한미반도체",
+    "이수페타시스",
+    "가온칩스"
    ],
-   "issue_rank": 6
+   "issue_rank": 7
+  },
+  {
+   "id": "629/0000558719",
+   "title": "커진 선박 발주 시장, 물량 쓸어담은 중국…K-조선 고부가 전략 '시험대'",
+   "summary": "1~11월 글로벌 선박 발주량 58% 증가…중국 수주량 94%↑ 대형 LNG선도 중국 점유율 40% 돌파…K-조선 위기감 올해 글로벌 선박 발주 시장이 큰 폭으로 성장한 가운데 중국 조선업계가 수주 물량을 대거 확보",
+   "press": "더팩트",
+   "time": "2026-12-06T00:01:39+09:00",
+   "url": "https://n.news.naver.com/mnews/article/629/0000558719",
+   "theme": "battery",
+   "theme_label": "2차전지·에너지",
+   "tags": [
+    "LNG"
+   ],
+   "section": "네이버 메인",
+   "relevance": 7,
+   "source": "main",
+   "leaders": [
+    "HD한국조선해양",
+    "한화오션",
+    "세진중공업"
+   ],
+   "issue_rank": 8
+  },
+  {
+   "id": "215/0001275131",
+   "title": "달러 약세에 \"훌륭하다\"던 트럼프…지금은 사정이 달라졌다, 왜",
+   "summary": "달러 가치가 20개월 만에 최고 수준으로 치솟았지만 도널드 트럼프 미국 대통령이 적극적으로 달러 약세를 유도할 가능성은 크지 않다는 증권가 분석이 나왔다. 미국의 경제구조와 통상전략이 달라지면서 약달러로 얻을 수 있",
+   "press": "한국경제TV",
+   "time": "2026-12-06T01:10:00+09:00",
+   "url": "https://n.news.naver.com/mnews/article/215/0001275131",
+   "theme": "geopolitics",
+   "theme_label": "남북·지정학",
+   "tags": [
+    "트럼프"
+   ],
+   "section": "증권",
+   "relevance": 8,
+   "source": "section",
+   "leaders": [],
+   "issue_rank": 9
+  },
+  {
+   "id": "052/0002442605",
+   "title": "겨울 호우에 '어리둥절'...12월 최고 일강우 기록도",
+   "summary": "[앵커] 12월 첫 주말, 전국에 겨울비답지 않은 많은 비가 내려 일부 지역에서는 12월 일 강수량 역대 최고 기록까지 갈아치웠습니다. 갑작스러운 겨울 호우에 시민들도 어리둥절한 반응입니다.",
+   "press": "YTN",
+   "time": "2026-12-05T21:52:59+09:00",
+   "url": "https://n.news.naver.com/article/052/0002442605",
+   "theme": "disaster",
+   "theme_label": "재난·안전",
+   "tags": [
+    "호우"
+   ],
+   "section": "네이버 메인",
+   "relevance": 13,
+   "source": "main",
+   "leaders": [
+    "삼영엠텍",
+    "파라텍",
+    "포메탈"
+   ],
+   "issue_rank": 10
+  },
+  {
+   "id": "057/0001981363",
+   "title": "\"내신냥이 부정행위 인증한다\"…고교 내신까지 AI? 경찰 수사",
+   "summary": "AI 부정행위가 고등학교 내신 시험까지 퍼진 걸까요? 중간고사에서 AI를 활용해 1등급을 받았다는 글이 올라와 경찰이 수사에 나섰습니다. 구체적인 방법까지 적혀 있었습니다.",
+   "press": "MBN",
+   "time": "2026-12-05T20:13:07+09:00",
+   "url": "https://n.news.naver.com/mnews/article/057/0001981363",
+   "theme": "etc",
+   "theme_label": "기타",
+   "tags": [],
+   "section": "사회",
+   "relevance": 0,
+   "source": "civic",
+   "leaders": [],
+   "issue_rank": 11
   },
   {
    "id": "052/0002442611",
@@ -2425,49 +2687,128 @@
    "relevance": 0,
    "source": "civic",
    "leaders": [],
-   "issue_rank": 7
+   "issue_rank": 12
   },
   {
-   "id": "055/0001408339",
-   "title": "미국에 공장 지으라면서…하이닉스 구상엔 제동",
-   "summary": "트럼프 미국 대통령이 관세를 가지고 또 엄포를 놨습니다. 미국에 공장을 짓지 않으면 관세를 300%까지 물리겠단 겁니다. 그러면서 SK하이닉스가 중국에 먼저 추가 투자를 하고 그 이익으로 미국에 공장을 세우겠다고 제",
-   "press": "SBS",
-   "time": "2026-12-05T20:16:42+09:00",
-   "url": "https://n.news.naver.com/mnews/article/055/0001408339",
-   "theme": "geopolitics",
-   "theme_label": "남북·지정학",
-   "tags": [
-    "관세",
-    "트럼프",
-    "중국"
-   ],
-   "section": "네이버 메인",
-   "relevance": 13,
-   "source": "main",
-   "leaders": [],
-   "issue_rank": 8
-  },
-  {
-   "id": "437/0000524121",
-   "title": "'눈 온다더니' 웬 장대비…12월 요란한 겨울 호우, 왜",
-   "summary": "[앵커] 12월 첫 주말에 장대비가 쏟아졌습니다. 주말 사이 많은 곳은 120㎜가 넘는 비가 예보됐습니다.",
-   "press": "JTBC",
-   "time": "2026-12-05T18:36:42+09:00",
-   "url": "https://n.news.naver.com/article/437/0000524121",
+   "id": "003/0014365536",
+   "title": "기상청 울릉도·독도 호우경보…군 재난안전대책본부 운영(종합)",
+   "summary": "집중 호우와 강풍 피해 대비 군 재난안전본부 가동 [울릉=뉴시스] 2024년 집중 호우로 피해를 본 울릉도. 호우 경보 발령으로 울릉군은 재난안전대책본부를 가동하고, 집중 호우와 강풍 피해에 대비하고 있다.",
+   "press": "뉴시스",
+   "time": "2026-12-05T23:33:44+09:00",
+   "url": "https://n.news.naver.com/article/003/0014365536",
    "theme": "disaster",
    "theme_label": "재난·안전",
    "tags": [
-    "호우"
+    "호우",
+    "재난안전",
+    "기상청"
    ],
    "section": "네이버 메인",
-   "relevance": 13,
+   "relevance": 31,
    "source": "main",
    "leaders": [
     "삼영엠텍",
     "파라텍",
     "포메탈"
    ],
-   "issue_rank": 9
+   "issue_rank": 13
+  },
+  {
+   "id": "021/0002837883",
+   "title": "“절대못찾음”…머리칼에 카메라숨긴 ‘내신냥이’ 인증글에 발칵, 경찰수사",
+   "summary": "충남의 한 고등학교에서 인공지능(AI)을 활용해 부정행위를 했다는 인증글이 온라인커뮤니티에 올라와 경찰이 수사에 나섰다. 5일 충남경찰청 사이버수사대에 따르면 현재 학교측과 상담 후 관련 수사가 진행되고 있지만 실제",
+   "press": "문화일보",
+   "time": "2026-12-05T22:02:16+09:00",
+   "url": "https://n.news.naver.com/mnews/article/021/0002837883",
+   "theme": "etc",
+   "theme_label": "기타",
+   "tags": [],
+   "section": "사회",
+   "relevance": 0,
+   "source": "civic",
+   "leaders": [],
+   "issue_rank": 14
+  },
+  {
+   "id": "052/0002442616",
+   "title": "또 마음 바꾼 트럼프 \"젠슨 황 물러나면 엔비디아도 없어\"...미중러 2차 회담 무산",
+   "summary": "[앵커] 젠슨 황 엔비디아 최고 경영자에 대한 지지 입장을 쉽게 바꿀 수 있다던 도널드 트럼프 미국 대통령이 이번엔 황 CEO가 자리를 지켜야 한다고 말했습니다.",
+   "press": "YTN",
+   "time": "2026-12-05T22:58:19+09:00",
+   "url": "https://n.news.naver.com/article/052/0002442616",
+   "theme": "geopolitics",
+   "theme_label": "남북·지정학",
+   "tags": [
+    "미중",
+    "트럼프"
+   ],
+   "section": "네이버 메인",
+   "relevance": 16,
+   "source": "main",
+   "leaders": [
+    "한미반도체",
+    "이수페타시스",
+    "가온칩스",
+    "티엘비"
+   ],
+   "issue_rank": 15
+  },
+  {
+   "id": "ytn/0102_20261205225735",
+   "title": "'주 7일' 속 강원도 일정까지…이 대통령 잇단 지방 방문 왜?",
+   "summary": "",
+   "press": "YTN",
+   "time": "2026-12-05T22:57:35+09:00",
+   "url": "https://www.ytn.co.kr/_ln/0102_20261205225735",
+   "theme": "policy",
+   "theme_label": "정책·건설",
+   "tags": [
+    "대통령"
+   ],
+   "section": "YTN 경제",
+   "relevance": 4,
+   "source": "press",
+   "leaders": [],
+   "issue_rank": 16
+  },
+  {
+   "id": "030/0003493595",
+   "title": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
+   "summary": "세계 최대 파운드리 업체인 대만 TSMC의 주가가 올해 들어 50%가량 뛰고 실적 전망까지 밝아졌지만, 외국인 보유 지분율은 20여년 만에 가장 낮은 수준으로 내려간 것으로 나타났다.",
+   "press": "전자신문",
+   "time": "2026-12-05T19:49:11+09:00",
+   "url": "https://n.news.naver.com/article/030/0003493595",
+   "theme": "macro",
+   "theme_label": "거시·환율·금리",
+   "tags": [
+    "외국인"
+   ],
+   "section": "네이버 메인",
+   "relevance": 10,
+   "source": "main",
+   "leaders": [
+    "삼성전자"
+   ],
+   "issue_rank": 17
+  },
+  {
+   "id": "037/0000039262",
+   "title": "코스피 상승세 발목 잡은 오픈AI 쇼크… 외국인, 6거래일 만에 순매도 전환",
+   "summary": "김드보라 인턴 기자 = 최근 코스피가 상승세를 보이는 가운데 외국인의 순매수를 본격적인 증시 회복 신호로 보기 어렵다는 분석이 나왔다. 증시 반등을 떠받치는 한시적 매수 자금의 영향력이 약해질 것으로 예상되는 12월",
+   "press": "주간동아",
+   "time": "2026-12-04T17:13:11+09:00",
+   "url": "https://n.news.naver.com/article/037/0000039262",
+   "theme": "macro",
+   "theme_label": "거시·환율·금리",
+   "tags": [
+    "코스피",
+    "외국인"
+   ],
+   "section": "네이버 메인",
+   "relevance": 22,
+   "source": "main",
+   "leaders": [],
+   "issue_rank": 18
   },
   {
    "id": "050/0000114188",
@@ -2490,106 +2831,70 @@
     "HLB",
     "삼성바이오로직스"
    ],
-   "issue_rank": 10
+   "issue_rank": 19
   },
   {
-   "id": "138/0002251115",
-   "title": "[취재수첩] 김용범이 남긴 증시 숙제, 또 다른 김용범이 풀까",
-   "summary": "레버리지 ETF 논란에 떠난 정책실장…메리츠 김용범은 개혁 수장으로 주주환원 성과 인정받았지만…개별 금융그룹 성공과 시장 개혁은 별개 김용범이 떠나고 김용범이 돌아왔다.",
-   "press": "디지털데일리",
-   "time": "2026-12-05T16:00:12+09:00",
-   "url": "https://n.news.naver.com/mnews/article/138/0002251115",
-   "theme": "macro",
-   "theme_label": "거시·환율·금리",
+   "id": "056/0012307543",
+   "title": "강풍에 집중호우까지…때아닌 겨울비, 안전 유의해야",
+   "summary": "[앵커] 12월의 첫 주말에 눈이 아닌 비가 내렸습니다. 우리가 흔히 보던 겨울 풍경이 아니었습니다.",
+   "press": "KBS",
+   "time": "2026-12-05T21:09:03+09:00",
+   "url": "https://n.news.naver.com/article/056/0012307543",
+   "theme": "disaster",
+   "theme_label": "재난·안전",
    "tags": [
-    "증시",
-    "지수"
-   ],
-   "section": "증권",
-   "relevance": 15,
-   "source": "section",
-   "leaders": [],
-   "issue_rank": 11
-  },
-  {
-   "id": "ytn/0103_20261205211632",
-   "title": "'주 7일' 속 강원도 일정까지…이 대통령 잇단 지방 방문 왜?",
-   "summary": "",
-   "press": "YTN",
-   "time": "2026-12-05T21:16:32+09:00",
-   "url": "https://www.ytn.co.kr/_ln/0103_20261205211632",
-   "theme": "policy",
-   "theme_label": "정책·건설",
-   "tags": [
-    "대통령"
-   ],
-   "section": "YTN 사회",
-   "relevance": 4,
-   "source": "press",
-   "leaders": [],
-   "issue_rank": 12
-  },
-  {
-   "id": "030/0003493595",
-   "title": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
-   "summary": "세계 최대 파운드리 업체인 대만 TSMC의 주가가 올해 들어 50%가량 뛰고 실적 전망까지 밝아졌지만, 외국인 보유 지분율은 20여년 만에 가장 낮은 수준으로 내려간 것으로 나타났다.",
-   "press": "전자신문",
-   "time": "2026-12-05T19:49:11+09:00",
-   "url": "https://n.news.naver.com/article/030/0003493595",
-   "theme": "macro",
-   "theme_label": "거시·환율·금리",
-   "tags": [
-    "외국인"
+    "호우"
    ],
    "section": "네이버 메인",
    "relevance": 10,
    "source": "main",
    "leaders": [
-    "삼성전자"
+    "삼영엠텍",
+    "파라텍",
+    "포메탈"
    ],
-   "issue_rank": 13
+   "issue_rank": 20
   },
   {
-   "id": "011/0004689720",
-   "title": "비트코인 흔든 양자 공포…빅테크 경고에 부테린 반발 [도예리의 디지털자산 노트]",
-   "summary": "양자컴퓨터가 기존 암호체계를 무력화할 수 있다는 우려에 비트코인 가격이 4일 하루 새 10% 넘게 급락했다. 반면 암호 기술의 위험성을 경고한 미국 사이버보안 기업 클라우드플레어의 주가는 두 자릿수 상승률을 기록했다",
-   "press": "서울경제",
-   "time": "2026-12-05T14:30:14+09:00",
-   "url": "https://n.news.naver.com/mnews/article/011/0004689720",
-   "theme": "earnings",
-   "theme_label": "실적·공시·수급",
-   "tags": [
-    "급락",
-    "주가"
-   ],
-   "section": "금융",
-   "relevance": 11,
-   "source": "section",
-   "leaders": [],
-   "issue_rank": 14
-  },
-  {
-   "id": "437/0000524114",
-   "title": "젠슨 황 \"내가 먼저 접근\"…중국 호텔서도 앨리스 황과 만나 엔비디아 정보 노출 가능성",
-   "summary": "젠슨 황 엔비디아 최고경영자(CEO)와, 중국 정부 스파이 의심을 받는 앨리스 황이 지난 2024년 타이베이의 한 바에서 나란히 앉아 있다. 중국 베이징과 상하이의 호텔에서도 성적 관계를 맺었다고 인정했습니다.",
-   "press": "JTBC",
-   "time": "2026-12-05T15:24:18+09:00",
-   "url": "https://n.news.naver.com/article/437/0000524114",
+   "id": "024/0000110122",
+   "title": "한국형 AI 비서 ‘피클’ 2주간 써보니",
+   "summary": "내 분신처럼 예약·쇼핑 척척, 하지만… 요청에 따라 헤어 에센스를 쿠팡에서 구매하는 피클 모습. (피클 갈무리) “친구랑 18일 오후 6시에 지난번에 갔던 참치집에서 보기로 했는데, 일정 잡고 예약해줄래?” 말 한마디에 당장 비서가 움직인다.",
+   "press": "매경이코노미",
+   "time": "2026-12-05T21:01:11+09:00",
+   "url": "https://n.news.naver.com/article/024/0000110122",
    "theme": "semiconductor",
    "theme_label": "반도체·AI",
    "tags": [
-    "엔비디아"
+    "AI"
    ],
    "section": "네이버 메인",
-   "relevance": 10,
+   "relevance": 4,
    "source": "main",
+   "leaders": [],
+   "issue_rank": 21
+  },
+  {
+   "id": "214/0001540226",
+   "title": "AI 성장세 둔화 우려에 시장 폭락‥급등락 반복하는 이유는?",
+   "summary": "[뉴스데스크] ◀ 앵커 ▶ 이렇게 미국 증시에서 인공지능 관련 주가의 하락을 이끈 건, 엔비디아와 오픈AI입니다. 투자자들이 궁금한 건 이 위기가 일시적인 건가, 아니면 근본적인 건가 하는 건데요.",
+   "press": "MBC",
+   "time": "2026-12-05T20:13:15+09:00",
+   "url": "https://n.news.naver.com/article/214/0001540226",
+   "theme": "earnings",
+   "theme_label": "실적·공시·수급",
+   "tags": [
+    "급등"
+   ],
+   "section": "MBC 경제",
+   "relevance": 10,
+   "source": "tv",
    "leaders": [
     "한미반도체",
     "이수페타시스",
     "가온칩스",
     "티엘비"
    ],
-   "issue_rank": 15
+   "issue_rank": 22
   },
   {
    "id": "ytn/0101_20261205175923",
@@ -2607,157 +2912,29 @@
    "relevance": 4,
    "source": "press",
    "leaders": [],
-   "issue_rank": 16
+   "issue_rank": 23
   },
   {
-   "id": "ytn/0104_20261205170155",
-   "title": "최강 엘니뇨 덮칠 올해 겨울…폭우·폭설 대비해야",
-   "summary": "[앵커] 마치 여름 장맛비처럼 내리는 이번 겨울비의 원인 가운데 하나는 ...",
-   "press": "YTN",
-   "time": "2026-12-05T17:01:55+09:00",
-   "url": "https://www.ytn.co.kr/_ln/0104_20261205170155",
-   "theme": "disaster",
-   "theme_label": "재난·안전",
-   "tags": [
-    "폭설"
-   ],
-   "section": "YTN 국제",
-   "relevance": 10,
-   "source": "press",
-   "leaders": [
-    "삼영엠텍",
-    "파라텍",
-    "포메탈"
-   ],
-   "issue_rank": 17
-  },
-  {
-   "id": "ytn/0102_20261205130930",
-   "title": "산업은행도 고객정보 유출 가능성...일상화된 해킹",
-   "summary": "[앵커] 대표적인 국책은행인 산업은행에서도 일부 고객의 개인정보가 외...",
-   "press": "YTN",
-   "time": "2026-12-05T13:09:30+09:00",
-   "url": "https://www.ytn.co.kr/_ln/0102_20261205130930",
-   "theme": "aisec",
-   "theme_label": "AI·보안",
-   "tags": [
-    "해킹",
-    "개인정보"
-   ],
-   "section": "YTN 경제",
-   "relevance": 14,
-   "source": "press",
-   "leaders": [
-    "라온시큐어",
-    "샌즈랩",
-    "한싹",
-    "아톤"
-   ],
-   "issue_rank": 18
-  },
-  {
-   "id": "659/0000049315",
-   "title": "주차된 차량에서 불.. \"배터리모튤 열폭주 추정\"",
-   "summary": "[전북자치도 소방본부 제공] 어제(4일) 밤 11시 반쯤 익산시 신동의 한 주택가에 주차된 차량에서 불이 나 차량 일부가 소실되는 등 2,000만 원 상당의 재산 피해를 낸 뒤 10시간 반 만에 꺼졌습니다.",
-   "press": "전주MBC",
-   "time": "2026-12-05T15:09:10+09:00",
-   "url": "https://n.news.naver.com/article/659/0000049315",
-   "theme": "battery",
-   "theme_label": "2차전지·에너지",
-   "tags": [
-    "배터리"
-   ],
-   "section": "네이버 메인",
-   "relevance": 10,
-   "source": "main",
-   "leaders": [
-    "에코프로비엠",
-    "리튬포어스",
-    "하이드로리튬"
-   ],
-   "issue_rank": 19
-  },
-  {
-   "id": "648/0000053296",
-   "title": "HD현대, 릴레이 가스운반선 수주",
-   "summary": "현대차, 베스트셀러 '싼타페' 부분변경 출시 예고 한진, 인도네시아서 할랄 물류 보관·운송 인증 HD현대, 연말에도 수주 낭보 HD현대가 LNG운반선과 LPG운반선을 잇따라 수주하며 친환경 선박 시장에서 경쟁력을 입증.",
-   "press": "비즈워치",
-   "time": "2026-12-05T15:00:12+09:00",
-   "url": "https://n.news.naver.com/article/648/0000053296",
+   "id": "009/0005773758",
+   "title": "유독 한국서 잘나가네…매출 2000억원 돌파한 ‘요가복계 샤넬’ 뭐길래 [현장]",
+   "summary": "룰루레몬, 청담 스토어에 첫 요가 스튜디오 작년 11월 강남에 열며 전국매장 27곳 운영 한국 진출 10년 만에 국내법인 매출 2천억 물류 인프라 구축…운동복 넘어 일상복까지 서울 강남구 룰루레몬 청담스토어 3층 요가 스튜디오.",
+   "press": "매일경제",
+   "time": "2026-12-05T17:13:06+09:00",
+   "url": "https://n.news.naver.com/article/009/0005773758",
    "theme": "earnings",
    "theme_label": "실적·공시·수급",
    "tags": [
-    "수주"
+    "매출"
    ],
    "section": "네이버 메인",
-   "relevance": 10,
-   "source": "main",
-   "leaders": [
-    "HD한국조선해양",
-    "한화오션",
-    "세진중공업"
-   ],
-   "issue_rank": 20
-  },
-  {
-   "id": "ytn/0101_20261205143522",
-   "title": "김정은, 중국 국빈방문 종료...북중 간 협력 더 강화",
-   "summary": "■ 진행 : 윤보리 앵커 ■ 출연 : 박원곤 이화여자대학교 북한학과 교수 ...",
-   "press": "YTN",
-   "time": "2026-12-05T14:35:22+09:00",
-   "url": "https://www.ytn.co.kr/_ln/0101_20261205143522",
-   "theme": "geopolitics",
-   "theme_label": "남북·지정학",
-   "tags": [
-    "북한",
-    "중국"
-   ],
-   "section": "YTN 정치",
-   "relevance": 10,
-   "source": "press",
-   "leaders": [
-    "인디에프",
-    "좋은사람들",
-    "코데즈컴바인",
-    "아난티"
-   ],
-   "issue_rank": 21
-  },
-  {
-   "id": "ytn/0104_20261205141321",
-   "title": "예산정국 마친 여야, 본격 '내부 갈등' 점화?",
-   "summary": "",
-   "press": "YTN",
-   "time": "2026-12-05T14:13:21+09:00",
-   "url": "https://www.ytn.co.kr/_ln/0104_20261205141321",
-   "theme": "policy",
-   "theme_label": "정책·건설",
-   "tags": [
-    "예산"
-   ],
-   "section": "YTN 국제",
    "relevance": 7,
-   "source": "press",
-   "leaders": [],
-   "issue_rank": 22
-  },
-  {
-   "id": "032/0003487155",
-   "title": "4개월 기다림 끝에···네팔 대홍수 희생자 DNA로 신원 확인, 가족 품으로",
-   "summary": "첫 DNA 대조, 1451구 중 네팔인 13구 확인 시신 훼손 심해 그동안 신원 확인 어려워 DNA 검사 이전 인도된 시신은 112구뿐 지난 8월 대홍수 이후 도로 복구 작업에 한창이던 네팔 누와코트의 한 마을.",
-   "press": "경향신문",
-   "time": "2026-12-05T14:03:00+09:00",
-   "url": "https://n.news.naver.com/article/032/0003487155",
-   "theme": "disaster",
-   "theme_label": "재난·안전",
-   "tags": [
-    "홍수"
-   ],
-   "section": "네이버 메인",
-   "relevance": 10,
    "source": "main",
-   "leaders": [],
-   "issue_rank": 23
+   "leaders": [
+    "현대건설",
+    "대우건설",
+    "DL이앤씨"
+   ],
+   "issue_rank": 24
   },
   {
    "id": "ytn/0102_20261205070348",
@@ -2780,28 +2957,47 @@
     "클로봇",
     "유일로보틱스"
    ],
-   "issue_rank": 24
+   "issue_rank": 25
   },
   {
-   "id": "ytn/0134_20261205110752",
-   "title": "김정은, 리설주와 요구르트 먹고 파안대소 [앵커리포트]",
+   "id": "659/0000049315",
+   "title": "주차된 차량에서 불.. \"배터리모튤 열폭주 추정\"",
+   "summary": "[전북자치도 소방본부 제공] 어제(4일) 밤 11시 반쯤 익산시 신동의 한 주택가에 주차된 차량에서 불이 나 차량 일부가 소실되는 등 2,000만 원 상당의 재산 피해를 낸 뒤 10시간 반 만에 꺼졌습니다.",
+   "press": "전주MBC",
+   "time": "2026-12-05T15:09:10+09:00",
+   "url": "https://n.news.naver.com/article/659/0000049315",
+   "theme": "battery",
+   "theme_label": "2차전지·에너지",
+   "tags": [
+    "배터리"
+   ],
+   "section": "네이버 메인",
+   "relevance": 10,
+   "source": "main",
+   "leaders": [
+    "에코프로비엠",
+    "리튬포어스",
+    "하이드로리튬"
+   ],
+   "issue_rank": 26
+  },
+  {
+   "id": "ytn/0104_20261205141321",
+   "title": "예산정국 마친 여야, 본격 '내부 갈등' 점화?",
    "summary": "",
    "press": "YTN",
-   "time": "2026-12-05T11:07:52+09:00",
-   "url": "https://www.ytn.co.kr/_ln/0134_20261205110752",
-   "theme": "etc",
-   "theme_label": "기타",
-   "tags": [],
-   "section": "YTN 최신",
-   "relevance": 0,
-   "source": "press",
-   "leaders": [
-    "인디에프",
-    "좋은사람들",
-    "코데즈컴바인",
-    "아난티"
+   "time": "2026-12-05T14:13:21+09:00",
+   "url": "https://www.ytn.co.kr/_ln/0104_20261205141321",
+   "theme": "policy",
+   "theme_label": "정책·건설",
+   "tags": [
+    "예산"
    ],
-   "issue_rank": 25
+   "section": "YTN 국제",
+   "relevance": 7,
+   "source": "press",
+   "leaders": [],
+   "issue_rank": 27
   },
   {
    "id": "ytn/0102_20261204162822",
@@ -2824,7 +3020,7 @@
     "한싹",
     "아톤"
    ],
-   "issue_rank": 26
+   "issue_rank": 28
   },
   {
    "id": "ytn/0102_20261203182521",
@@ -2849,31 +3045,7 @@
     "좋은사람들",
     "코데즈컴바인"
    ],
-   "issue_rank": 27
-  },
-  {
-   "id": "215/0001275080",
-   "title": "트럼프도 2200조 투자 빗장 풀었다…다시 뛰는 K-전력기기",
-   "summary": "4일 에너지 인프라 인허가 간소화법 서명 AI 데이터센터 넘어 발전소·송전망 건설 붐 HD현대일렉·효성중공업 등 수혜 후보 거론 K-전력기기 수주 잔고 43조...확대 기대감 (제작=생성형 AI) 미국이 발전소와 송전망 등 에너지 인프라 건설을 가로막았던 인허가 규제에 빗장을 풀었다.",
-   "press": "한국경제TV",
-   "time": "2026-12-04T21:00:00+09:00",
-   "url": "https://n.news.naver.com/article/215/0001275080",
-   "theme": "battery",
-   "theme_label": "2차전지·에너지",
-   "tags": [
-    "전력기기",
-    "전력"
-   ],
-   "section": "한국경제TV 경제",
-   "relevance": 16,
-   "source": "tv",
-   "leaders": [
-    "HD현대일렉트릭",
-    "LS일렉트릭",
-    "산일전기",
-    "제룡전기"
-   ],
-   "issue_rank": 28
+   "issue_rank": 29
   },
   {
    "id": "ytn/0102_20261203182528",
@@ -2895,24 +3067,6 @@
     "레인보우로보틱스",
     "클로봇",
     "유일로보틱스"
-   ],
-   "issue_rank": 29
-  },
-  {
-   "id": "ytn/0102_20261202173928",
-   "title": "[기업] 현대차그룹, 한미 비즈니스 얼라이언스 어워드 수상",
-   "summary": "현대차그룹이 한미 양국의 경제 협력과 발전에 기여한 공로로 한미 비즈니...",
-   "press": "YTN",
-   "time": "2026-12-02T17:39:28+09:00",
-   "url": "https://www.ytn.co.kr/_ln/0102_20261202173928",
-   "theme": "etc",
-   "theme_label": "기타",
-   "tags": [],
-   "section": "YTN 산업",
-   "relevance": 0,
-   "source": "press",
-   "leaders": [
-    "현대차"
    ],
    "issue_rank": 30
   }
