@@ -1343,7 +1343,7 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
 </style>
 <style id="nrTrack">
   /* 📈 포착 성적 (v215) — 우리가 짚은 자리가 어떻게 됐는지 보는 계측기.
-     게스트도 보는 화면이라 **추천일 · 진행/마감 · 누적%** 세 칸만 둔다(무리 이름·종목은 잠금 안). */
+     게스트도 보는 화면이라 **추천일 · 진행/마감 · 누적%** 세 칸만 둔다(테마 이름·종목은 잠금 안). */
   .tk-panel{margin:14px 0 4px;border:1px solid rgba(32,28,24,.10);background:rgba(32,28,24,.030);border-radius:12px;padding:0 11px}
   .tk-panel>summary{display:flex;align-items:center;gap:6px;cursor:pointer;list-style:none;font-size:13.5px;font-weight:800;
     color:#3e362f;padding:10px 0;letter-spacing:-.2px}
@@ -1367,7 +1367,7 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
   .tk-c{text-align:right;font-size:12.5px;font-weight:800;color:#4a423a;font-variant-numeric:tabular-nums;letter-spacing:-.2px}
   .tk-c.up{color:var(--up)}
   .tk-n{min-width:0;font-size:12.5px;font-weight:800;color:#2f2a24;letter-spacing:-.2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  /* v215 — 무리 한 줄에 **종목명 + 종목별 누적%**(최대 3개). 좁은 폰에서도 이름이 잘리지 않게 줄을 따로 쓴다. */
+  /* v215 — 한 줄에 **종목명 + 종목별 누적%**(최대 3개). 좁은 폰에서도 이름이 잘리지 않게 줄을 따로 쓴다. */
   .tk-st{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 0;
     margin-top:2px;font-size:11.5px;font-weight:700;color:#4a423a;letter-spacing:-.2px;line-height:1.45}
   .tk-st i{font-style:normal;white-space:nowrap}
@@ -2003,7 +2003,7 @@ function renderNews(force){
 
 /* 📈 포착 성적 (v215) — 우리가 짚은 자리가 어떻게 됐는지 보는 계측기.
    게스트도 보는 news 탭 패널이라 **추천일 · 진행/마감 · 누적%** 세 칸만 그린다.
-   무리 이름·종목명은 잠금 안(⚡ 발몽)에서만 — 자료도 따로다(data/track_public.json ↔ today_apply.json). */
+   테마 이름·종목명은 잠금 안(⚡ 발몽)에서만 — 자료도 따로다(data/track_public.json ↔ today_apply.json). */
 const TRACK_SRC = 'data/track_public.json';
 const TRACK_FIRST = 10;
 let trackDoc = null, trackWait = null, trackAll = false;
