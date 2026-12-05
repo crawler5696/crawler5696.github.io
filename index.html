@@ -2828,7 +2828,7 @@ const cycPct = v => (v == null || isNaN(Number(v))) ? '–' : ((Number(v) > 0 ? 
 
 function cycHistHtml(c){
   return (c.history || []).map(h =>
-    `<li><i>${h.n}번째</i><span>${cycMD(h.start_date)} → 고점 ${cycMD(h.peak_date)}</span>` +
+    `<li><i>${h.n}번째</i><span>${cycMD(h.start_date)} 시작</span>` +
     `<span>${h.duration_days}일</span>` +
     `<em class="${Number(h.return_pct) >= 0 ? 'up' : 'dn'}">${cycPct(h.return_pct)}</em></li>`).join('');
 }
@@ -2854,7 +2854,7 @@ function cycHtml(name){
       </button>
       <div class="cyc-body" hidden>
         <p class="cyc-sum">이 테마 전체 <b>${c.cycle_count}번</b> 중 <b>${cur.n}번째</b> · 최근 1년 <b>${c.count_1y}번</b>
-          · 이번 파동 ${cur.duration_days}일 · 최고 <b>${cycPct(cur.return_pct)}</b>${cur.leader_name ? ` (${esc(cur.leader_name)})` : ''}</p>
+          · 이번 파동 ${cur.duration_days}일${cur.peak_date ? ` (고점 ${cycMD(cur.peak_date)})` : ''} · 최고 <b>${cycPct(cur.return_pct)}</b>${cur.leader_name ? ` (${esc(cur.leader_name)})` : ''}</p>
         <ul class="cyc-list">${hist || '<li><i>–</i><span>지난 파동 기록이 없습니다</span></li>'}</ul>
       </div>
     </div>`;
