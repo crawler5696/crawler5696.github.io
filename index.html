@@ -885,6 +885,9 @@
    
    
   .chart-wrap{margin:4px 0 0;border-radius:10px;background:#ffffff;border:1px solid var(--line);overflow:hidden}
+  .chart-wrap-w[hidden]{display:none}
+  .chart-cv-w{cursor:default;touch-action:pan-y}
+  .chart-cv-w:active{cursor:default}
   .chart-cv{display:block;width:100%;touch-action:pan-y;cursor:grab;background:#ffffff}
   .chart-cv:active{cursor:grabbing}
   .chart-ctrl{display:flex;align-items:center;gap:5px;margin:5px 1px 0;flex-wrap:wrap}
@@ -1016,6 +1019,16 @@
     cursor:pointer;line-height:1.25;white-space:nowrap}
   .chart-th .th-news:active,.chart-th .th-news.on{background:rgba(255,193,7,.24)}
   .chart-th .th-news[hidden]{display:none}
+  .chart-th .th-news3{display:flex;flex-direction:column;gap:0;margin:2px 0 0;padding-top:3px;
+    border-top:1px dashed var(--line);min-width:0}
+  .chart-th .th-news3 .sn{display:flex;align-items:baseline;gap:6px;min-width:0;padding:1.5px 0;
+    text-decoration:none;color:inherit;line-height:1.32}
+  .chart-th .th-news3 .sn b{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+    font-size:11.5px;font-weight:800;letter-spacing:-.1px;color:var(--txt)}
+  .chart-th .th-news3 .sn span{flex:none;max-width:48%;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+    font-size:10.5px;font-weight:700;color:var(--dim2)}
+  .chart-th .th-news3 .sn em{font-style:normal;font-weight:900;color:#a32026}
+  .chart-th .th-news3 .none{font-size:11px;font-weight:700;color:var(--dim2);padding:1px 0}
    
   .chart-news{margin:4px 1px 0;border:1px solid var(--line);border-radius:9px;background:rgba(32,28,24,.035);
     max-height:190px;overflow:auto;-webkit-overflow-scrolling:touch}
@@ -1556,9 +1569,6 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
     <div class="chart-pg" id="chartPg" role="group" aria-label="차트 주기 전환"></div>
     <div class="chart-read" id="chartRead"></div>
     
-    <div class="chart-th" id="chartTh" hidden></div>
-    
-    <div class="chart-news" id="chartNews" hidden></div>
     <div class="chart-pos" id="chartPos" hidden></div>
     
     <div class="cv-bar">
@@ -1580,6 +1590,8 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
     </div>
     
     <div class="cv-nums" id="cvNums" role="group" aria-label="찍을 번호 고르기" hidden></div>
+    <div class="chart-th" id="chartTh" hidden></div>
+    <div class="chart-news" id="chartNews" hidden></div>
     <div class="chart-wrap" id="chartWrap">
       <canvas class="chart-cv" id="chartCv" role="img" aria-label="차트"></canvas>
     </div>
@@ -1589,6 +1601,9 @@ html[data-theme="dark"] .chart-wrap,html[data-theme="dark"] .chart-cv{background
       <button type="button" class="cv-b wide" id="cvDef" aria-label="최근 125봉">125봉</button>
       <button type="button" class="cv-b wide" id="cvAll" aria-label="전체 봉">전체</button>
       <span class="cv-hint" id="cvHint">손가락으로 줄이고 넓히기 · 좌우로 밀기</span>
+    </div>
+    <div class="chart-wrap chart-wrap-w" id="chartWrapW" hidden>
+      <canvas class="chart-cv chart-cv-w" id="chartCvW" role="img" aria-label="주봉 차트"></canvas>
     </div>
     <div class="chart-lg" id="chartLg"></div>
   
@@ -1894,7 +1909,7 @@ function leadBadge(leaders){
   const names = (leaders||[]).filter(Boolean).filter(nm => !ovHideStock('', nm)).slice(0,2);
   if(!names.length) return '';
   const html = names.map(nm => { const show = ovStockName('', nm);
-    return `<span class="lead-c" data-name="${esc(nm)}" role="button" tabindex="0" title="일봉 125봉 차트 보기">${esc(show)}</span>`; }).join(' · ');
+    return `<span class="lead-c" data-name="${esc(nm)}" role="button" tabindex="0" title="일봉·주봉 차트 보기">${esc(show)}</span>`; }).join(' · ');
   return `<span class="sep">·</span><span class="lead" title="${esc(names.join(' · '))}"><b>🏢</b>${html}</span>`;
 }
 
@@ -2545,7 +2560,7 @@ function upperCardHtml(it, i){
   return `<article class="up-card">
     <div class="up-top">
       <span class="up-no">${i + 1}</span>
-      <span class="up-name"${it.code ? ` data-code="${esc(it.code)}" data-name="${esc(it.name || '')}" role="button" tabindex="0" title="일봉 125봉 차트 보기"` : ''}>${esc(upNm)}</span>
+      <span class="up-name"${it.code ? ` data-code="${esc(it.code)}" data-name="${esc(it.name || '')}" role="button" tabindex="0" title="일봉·주봉 차트 보기"` : ''}>${esc(upNm)}</span>
       <span class="up-mk">${esc(it.market || '')}</span>
       <span class="up-price">${esc(it.price_text || '')}원</span>
       <span class="up-rate">+${rate}%</span>
@@ -2748,7 +2763,7 @@ function stkHtml(s, themeNm){
   const cls = 'stk ' + tier + (rk === 1 ? ' lead' : '');
   
   const tip = (rk === 1 ? '1등 대장주 · ' : (rk ? `${rk}등주 · ` : '')) + (s.first ? `잡은 날 ${String(s.first).replace(/-/g, '.')} · ` : '')
-    + stkName + (s.n ? ` 상한가 ${s.n}회` : '') + ' — 일봉 125봉 차트 보기';
+    + stkName + (s.n ? ` 상한가 ${s.n}회` : '') + ' — 일봉·주봉 차트 보기';
   return `<span class="${cls}"${s.code ? ` data-code="${esc(s.code)}" data-name="${esc(s.name)}" role="button" tabindex="0" title="${esc(tip)}"` : ''}>${rankB}<b>${esc(stkName)}</b>${pk}</span>`;
 }
 
@@ -3101,11 +3116,11 @@ function textW(t, fs){
 }
 
 const CV_MIN_BARS = 12;
-const CV_DEF_VIEW = {day: 125, week: 125, month: 120};
-let cvView = 125, cvRight = null, cvHover = null, cvG = null, cvDrag = null, cvPinch = null;
+const CV_DEF_VIEW = {day: 30, week: 125, month: 120};
+let cvView = 30, cvRight = null, cvHover = null, cvG = null, cvDrag = null, cvPinch = null;
 const cvPtrs = new Map();
 
-function cvDefView(p){ return CV_DEF_VIEW[p] || 125; }
+function cvDefView(p){ return CV_DEF_VIEW[p] || 30; }
 
 function cvReset(p){
   cvView = cvDefView(p || (chartCur ? periodOf(chartCur) : 'day'));
@@ -3555,7 +3570,8 @@ function drawChart(){
   const s = chartCur, all = (s && s.candles) || [];
   const wrapW = (cv.parentElement && cv.parentElement.clientWidth) || 320;
   const w = Math.max(240, Math.round(wrapW));
-  const h = Math.max(220, Math.min(380, Math.round(w * 0.8)));
+  const two = !!(s && periodOf(s) === 'day' && weekBarsOf());
+  const h = Math.max(200, Math.min(two ? 300 : 380, Math.round(w * (two ? 0.62 : 0.8))));
   const dpr = Math.min(2.5, window.devicePixelRatio || 1);
   if(cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)){
     cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
@@ -3682,6 +3698,142 @@ function drawChart(){
   cvG = {plotL, plotR, slot, n, start, volBot: vBot, pTop, pBot, lo, hi};
   cvPaintDraws(c);                      
   cvHiPaint(cs, n, hiRaw, px);          
+  drawWeekPane();
+}
+
+let cvGW = null, cvWSig = '';
+
+function weekBarsOf(){
+  const wk = chartSet && chartSet.week;
+  const a = (wk && wk.candles) || [];
+  return a.length > 1 ? a : null;
+}
+
+function drawWeekPane(){
+  const wrap = $('#chartWrapW'), cv = $('#chartCvW');
+  if(!wrap || !cv) return;
+  const on = !!(chartCur && periodOf(chartCur) === 'day');
+  wrap.hidden = !on;
+  if(!on){ cvGW = null; cvWSig = ''; return; }
+  const s = chartCur;
+  const allW = weekBarsOf();
+  let theme = '';
+  try{ theme = document.documentElement.getAttribute('data-theme') || ''; }catch(e){ theme = ''; }
+  const wrapW = (cv.parentElement && cv.parentElement.clientWidth) || 320;
+  const w = Math.max(240, Math.round(wrapW));
+  const h = Math.max(148, Math.min(224, Math.round(w * 0.52)));
+  const dpr = Math.min(2.5, window.devicePixelRatio || 1);
+  const lastW = allW ? allW[allW.length - 1] : null;
+  const sig = [String(s.code || s.name || ''), allW ? allW.length : 0,
+    lastW ? lastW[0] + ':' + lastW[4] : '', w, h, dpr, theme].join('|');
+  if(sig === cvWSig && cv.width === Math.round(w * dpr)) return;
+  cvWSig = sig;
+  if(cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)){
+    cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+  }
+  cv.style.height = h + 'px';
+  const c = cv.getContext('2d');
+  const P = cvPal();
+  c.setTransform(dpr, 0, 0, dpr, 0, 0);
+  c.clearRect(0, 0, w, h);
+  cvGW = null;
+  c.textBaseline = 'middle';
+  const plotL = 3, plotR = w - 47, axisH = 15;
+  if(!allW){
+    c.fillStyle = P.axis; c.textAlign = 'center';
+    c.font = '700 11.5px system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif';
+    c.fillText('주봉 자료가 아직 없습니다', w / 2, h / 2);
+    c.textAlign = 'left';
+    return;
+  }
+  const px = s.us ? fmtUsd : fmtWon;
+  const cs = allW, n = cs.length;
+  const volH = Math.max(18, Math.round((h - axisH) * 0.18));
+  const pTop = 16, pBot = h - axisH - volH - 7, vTop = pBot + 6, vBot = h - axisH;
+  const slot = (plotR - plotL) / n;
+  const bw = Math.max(1.1, Math.min(17, slot * 0.66));
+  let hi = -Infinity, lo = Infinity;
+  for(const b of cs){ if(b[2] > hi) hi = b[2]; if(b[3] < lo) lo = b[3]; }
+  if(!(hi > lo)){ hi = Math.max(hi, 1e-9); lo = Math.min(lo, 0); }
+  const pad = (hi - lo) * 0.07 || Math.max(hi, 1) * 0.02;
+  hi += pad; lo -= pad * 0.9;
+  if(lo < 0) lo = 0;
+  const Y = v => pBot - (v - lo) / (hi - lo) * (pBot - pTop);
+
+  c.font = '10px system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif';
+  [0, 0.5, 1].forEach(f => {
+    const v = lo + (hi - lo) * f, y = Math.round(Y(v)) + .5;
+    c.strokeStyle = P.grid; c.lineWidth = 1;
+    c.beginPath(); c.moveTo(plotL, y); c.lineTo(plotR, y); c.stroke();
+    c.fillStyle = P.axis; c.textAlign = 'left';
+    c.fillText(px(v), plotR + 5, Math.min(vBot, Math.max(pTop, y)));
+  });
+
+  for(let i = 0; i < n; i++){
+    const b = cs[i];
+    const up = b[4] >= b[1];
+    const col = up ? P.up : P.dn;
+    const x = plotL + slot * i + slot / 2;
+    c.strokeStyle = col; c.fillStyle = col;
+    c.lineWidth = slot >= 5 ? 1.2 : 1;
+    c.beginPath(); c.moveTo(x, Y(b[2])); c.lineTo(x, Y(b[3])); c.stroke();
+    const y1 = Y(Math.max(b[1], b[4])), y2 = Y(Math.min(b[1], b[4]));
+    c.fillRect(x - bw / 2, y1, Math.max(1, bw), Math.max(1, y2 - y1));
+  }
+
+  let vmax = 1;
+  for(const b of cs){ const v = Number(b[5]) || 0; if(v > vmax) vmax = v; }
+  for(let i = 0; i < n; i++){
+    const b = cs[i];
+    const x = plotL + slot * i + slot / 2;
+    const vh = Math.max(1, (Number(b[5]) || 0) / vmax * (vBot - vTop));
+    c.fillStyle = b[4] >= b[1] ? P.upVol : P.dnVol;
+    c.fillRect(x - bw / 2, vBot - vh, Math.max(1, bw), vh);
+  }
+
+  const daily = longDaily(s);
+  const luD = luDateSet((daily && daily.length) ? daily : cs, s.us ? 0.145 : 0.285);
+  if(s.us && Array.isArray(s.surge)){
+    s.surge.forEach(d => { const bd = barEndFor(cs, d); if(bd) luD.add(bd); });
+  }
+  const hit = new Set();
+  luD.forEach(d => { const bd = barEndFor(cs, d); if(bd) hit.add(bd); });
+  const wide = slot >= 9;
+  for(let i = 0; i < n; i++){
+    if(!hit.has(String(cs[i][0]))) continue;
+    const b = cs[i];
+    const x = plotL + slot * i + slot / 2;
+    const yTop = Y(b[2]);
+    if(wide){
+      const cw = 15, chh = 13, y = Math.max(1.5, Math.min(pBot - chh - 1, yTop - chh - 4));
+      c.fillStyle = P.up; cvRound(c, x - cw / 2, y, cw, chh, 3); c.fill();
+      c.strokeStyle = 'rgba(150,25,30,.75)'; c.lineWidth = 1; cvRound(c, x - cw / 2, y, cw, chh, 3); c.stroke();
+      c.fillStyle = '#ffffff'; c.textAlign = 'center';
+      c.font = '800 10px system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif';
+      c.fillText(s.us ? '급' : '상', x, y + chh / 2 + .5);
+      c.textAlign = 'left';
+    }else{
+      const w2 = Math.max(3, Math.min(5.5, slot * 0.75));
+      c.beginPath();
+      c.moveTo(x - w2, yTop - 9.5); c.lineTo(x + w2, yTop - 9.5); c.lineTo(x, yTop - 1.5);
+      c.closePath();
+      c.fillStyle = P.up; c.fill();
+      c.strokeStyle = P.mkEdge; c.lineWidth = .8; c.stroke();
+    }
+  }
+
+  c.fillStyle = P.axis;
+  c.font = '800 9.5px system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif';
+  c.textAlign = 'left';  c.fillText('주봉', plotL + 1, 8);
+  c.textAlign = 'right'; c.fillText(n + '주', plotR, 8);
+
+  c.font = '10px system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif';
+  c.fillStyle = P.axis; c.textAlign = 'left';
+  c.fillText(mmdd(cs[0][0]), plotL, vBot + 8);
+  c.textAlign = 'center'; c.fillText(mmdd(cs[Math.floor((n - 1) / 2)][0]), (plotL + plotR) / 2, vBot + 8);
+  c.textAlign = 'right';  c.fillText(mmdd(cs[n - 1][0]), plotR, vBot + 8);
+  c.textAlign = 'left';
+  cvGW = {plotL, plotR, slot, n, pTop, pBot, lo, hi};
 }
 
 function paintCvTools(){
@@ -4215,7 +4367,8 @@ function chartThemePaint(s){
   const info = chartThemeInfo(s);
   chartThemeCur = info;
   const list = (info.themesList || []).filter(t => t && t.full).slice(0, 6);
-  if(!list.length && !info.issue && !info.lu && !info.phase && info.batN == null){
+  const news3 = info.us ? [] : chartNewsList(info).slice(0, 3);
+  if(!list.length && !info.issue && !info.lu && !info.phase && info.batN == null && !news3.length){
     box.hidden = true; box.innerHTML = ''; return;
   }
   const bits = [];
@@ -4263,6 +4416,18 @@ function chartThemePaint(s){
     bits.push(`<div class="th-row"><span class="th-is" title="${esc(info.issueTip || info.issue)}">${d}${mk}${esc(info.issue)}</span></div>`);
   }else if(info.lu){
     bits.push(`<div class="th-row"><span class="th-is"><b>${esc(mmdd(info.lu))}</b> 상한가</span></div>`);
+  }
+  
+  if(news3.length){
+    const rows = news3.map(a => {
+      const meta = [a.press, a.time].filter(Boolean).join(' · ') || (a.url ? '원문 보기' : '테마 기록');
+      const inner = `<b>${esc(clipText(a.title, 72))}</b>`
+        + `<span>${a.tag ? `<em>${esc(a.tag)}</em> · ` : ''}${esc(meta)}</span>`;
+      return a.url
+        ? `<a class="sn" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer" title="${esc(a.title)}">${inner}</a>`
+        : `<div class="sn" title="${esc(a.title)}">${inner}</div>`;
+    });
+    bits.push(`<div class="th-news3">${rows.join('')}</div>`);
   }
   box.innerHTML = bits.join('');
   box.hidden = false;
@@ -5039,7 +5204,8 @@ document.querySelectorAll('.tab').forEach(b => b.onclick = () => switchTab(b.dat
     if(zout) zout.addEventListener('click', () => cvZoom(1.35, null));
     if(zdef) zdef.addEventListener('click', () => {
       if(!chartCur) return;
-      cvSetView(cvDefView(periodOf(chartCur)), null);
+      const all = chartCur.candles || [];
+      cvSetView(Math.min(125, Math.max(CV_MIN_BARS, all.length)), null);
     });
     if(zall) zall.addEventListener('click', () => {
       const all = (chartCur && chartCur.candles) || [];
