@@ -1,10 +1,10 @@
-const CACHE = 'newsradar-v211';
+const CACHE = 'newsradar-v212';
 
 const SHELL = ['./', './index.html', './manifest.json', './icons/icon-192.png', './data/calendar_shell.json', './data/radar.json'];
 const NEWS_KEY = './data/news.json';
 const UPPER_KEY = './data/upper_issues.json';
 
-/* 2026-12-04 v211 (#43536·#43578) — 🔥 진위 두 달 무리 반등. 이 아래 v210 (#42891) — 자료·화면은 **항상 네트워크 먼저**, 실패할 때만 캐시.
+/* 2026-12-05 v212 — 테마 카드에 🔄 파동(cycle) 요약·이력, 탭마다 접는 설명서(📖 이 탭 보는 법). 이 아래 v211 (#43536·#43578) — 🔥 진위 두 달 무리 반등. 이 아래 v210 (#42891) — 자료·화면은 **항상 네트워크 먼저**, 실패할 때만 캐시.
    구버전 캐시는 install·activate 두 번에 걸쳐 곧바로 지운다(폰에 옛 화면이 남지 않게). */
 async function purge(keep){
   try{
