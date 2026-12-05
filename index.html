@@ -2547,13 +2547,13 @@ async function loadCalendarPrivate(){
     let d = null;
     try{
       const res = await fetch(CAL_SRC + '?_=' + Date.now(), {cache:'no-store'});
-      if(!res.ok) return null;
+      if(!res.ok){ window.__caldbg = 'http:' + res.status; return null; }
       d = await res.json();
-    }catch(err){ return null; }
+    }catch(err){ window.__caldbg = 'fetch:' + (err && err.name) + ':' + (err && err.message); return null; }
     try{
       
       return (Number(d && d.enc) === 1) ? await hotDecrypt(d, code) : d;
-    }catch(err){ return null; }
+    }catch(err){ window.__caldbg = 'dec:' + (err && err.name) + ':' + (err && err.message); return null; }
   })().then(d => { if(d && visOn()) calPriv = d; calPrivLoading = null; return d; },
             () => { calPrivLoading = null; return null; });
   return calPrivLoading;
