@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T22:00:36.203334+09:00",
- "generated_at_kst": "2026.12.05 22:00",
+ "generated_at": "2026-12-05T22:03:11.296430+09:00",
+ "generated_at_kst": "2026.12.05 22:03",
  "flash_count": 3,
  "flash_fresh_min": 60,
  "flash_fresh_count": 2,
@@ -12,7 +12,6 @@
   "presses": [
    "MIT News",
    "NVIDIA",
-   "SK하이닉스",
    "World Nuclear News"
   ],
   "themes": [
@@ -28,7 +27,7 @@
   "cards": 13,
   "sections": 180,
   "civic": 72,
-  "ytn": 72,
+  "ytn": 71,
   "tv": 122,
   "tv_cards": 2,
   "civic_cards": 0
@@ -369,28 +368,28 @@
    "label": "정책·건설",
    "color": "#c9a2ff",
    "count": 3,
-   "recent_6h": 1,
-   "recent_6h_ratio": 33,
-   "day_count": 3,
+   "recent_6h": 2,
+   "recent_6h_ratio": 50,
+   "day_count": 4,
    "hot": 0,
    "presses": 1,
-   "span_hours": 3.8,
+   "span_hours": 7.1,
    "keywords": [
     "대통령",
     "예산"
    ],
    "headlines": [
     {
+     "title": "'주 7일' 속 강원도 일정까지…이 대통령 잇단 지방 방문 왜?",
+     "url": "https://www.ytn.co.kr/_ln/0103_20261205211632",
+     "press": "YTN",
+     "time": "2026-12-05T21:16:32+09:00"
+    },
+    {
      "title": "이 대통령 \"사욕을 가치로 포장...극좌·극우선동 사익 연합 심각\"",
      "url": "https://www.ytn.co.kr/_ln/0101_20261205175923",
      "press": "YTN",
      "time": "2026-12-05T17:59:23+09:00"
-    },
-    {
-     "title": "'주 7일' 속 강원도 일정까지…이 대통령 잇단 지방 방문 왜?",
-     "url": "https://www.ytn.co.kr/_ln/0103_20261205142650",
-     "press": "YTN",
-     "time": "2026-12-05T14:26:50+09:00"
     }
    ],
    "leaders": [
@@ -400,7 +399,7 @@
    "hint": {
     "type": "short",
     "label": "단기 흐름",
-    "reason": "최근 3시간 0건 · 최근 6시간 1건(33%) · 보도 폭 3.0시간 · 매체 1곳"
+    "reason": "최근 3시간 1건 · 최근 6시간 2건(50%) · 보도 폭 7.0시간 · 매체 1곳"
    },
    "rank": 7
   },
@@ -548,12 +547,12 @@
     "trading_value_text": "923억",
     "theme": "",
     "theme_keywords": [],
-    "issue_summary": "인터넷뱅킹과 전자정부 서비스에서 쓰는 공동인증서를 양자컴퓨터 공격에 대비할 수 있도록 하는 기술이 상용화됐다. 한국정보인증(대표 조태묵)은 공동인증서에 양자내성암호(PQC)를 적용하는 솔루션을 내놨다고 4일 밝혔다.",
-    "summary_from": "본문",
-    "article_title": "한국정보인증, 공동인증서용 ‘양자내성암호’ 솔루션 상용화",
-    "article_url": "https://n.news.naver.com/mnews/article/020/0003767470",
-    "article_press": "동아일보",
-    "article_time": "2026-12-04T14:56:00+09:00"
+    "issue_summary": "한국정보인증 주가 최근 5거래일 8,420원대 상한가 마감",
+    "summary_from": "제목",
+    "article_title": "한국정보인증 주가 최근 5거래일 8,420원대 상한가 마감",
+    "article_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wYUYtUGplQmg2UFA3c0xjUUtneUFZdUY2WTktejMyWnQ3VFNVd1dCNWZ2Uks1SlE5RkJfQ2k0X1E5LW1NeERtMDR1ZVZ4VEJFTU5ZQVBzVkJ5VzU0VXZKSWt3TE9aZmtRYVZYM1kxanJGUQ?oc=5",
+    "article_press": "중앙이코노미뉴스",
+    "article_time": "2026-12-05T11:20:07+09:00"
    },
    {
     "name": "신성델타테크",
@@ -726,7 +725,7 @@
   ]
  },
  "market_mood": {
-  "generated_at": "2026-12-05T22:00:36.203334+09:00",
+  "generated_at": "2026-12-05T22:03:11.296430+09:00",
   "kr": {
    "key": "bad",
    "label": "악재",
@@ -1014,6 +1013,14 @@
     0,
     1,
     0
+   ],
+   [
+    "ytn/0103_20261205211632",
+    "2026-12-05T21",
+    "YTN",
+    0,
+    0,
+    0
    ]
   ],
   "earnings": [
@@ -1119,7 +1126,7 @@
     "HD한국조선해양",
     "한화오션"
    ],
-   "hot": 2.0,
+   "hot": 1.0,
    "fresh": true,
    "breaking": false
   },
@@ -1187,7 +1194,7 @@
      "title": "트럼프 \"한국도 관세로 美 괴롭혀…공장 안 지으면 최대 300% 부과\"",
      "press": "조세일보",
      "url": "https://n.news.naver.com/article/123/0002395539",
-     "time": "2026-12-05T14:00:36.203334+09:00"
+     "time": "2026-12-05T14:03:11.296430+09:00"
     },
     {
      "title": "SK하이닉스, 美 대중 수출규제에 뉴욕 낸드공장 계획 철회",
@@ -1199,7 +1206,7 @@
      "title": "SK하이닉스, 美 60조 규모 반도체 공장 계획 철회",
      "press": "데일리안",
      "url": "https://n.news.naver.com/article/119/0003162963",
-     "time": "2026-12-05T09:00:36.203334+09:00"
+     "time": "2026-12-05T09:03:11.296430+09:00"
     }
    ],
    "article_count": 23,
@@ -1245,19 +1252,19 @@
      "title": "[속보]비트코인, 급락 '충격'",
      "press": "한경비즈니스",
      "url": "https://n.news.naver.com/article/050/0000114173",
-     "time": "2026-12-05T10:00:36.203334+09:00"
+     "time": "2026-12-05T10:03:11.296430+09:00"
     },
     {
      "title": "비트코인 급락...유통량 58% 손실권",
      "press": "kbc광주방송",
      "url": "https://n.news.naver.com/article/660/0000122939",
-     "time": "2026-12-05T10:00:36.203334+09:00"
+     "time": "2026-12-05T10:03:11.296430+09:00"
     },
     {
      "title": "비트코인 5만달러 방어선 붕괴…ETF 자금 이탈 직격탄",
      "press": "시대신문",
      "url": "https://n.news.naver.com/article/417/0001166829",
-     "time": "2026-12-05T10:00:36.203334+09:00"
+     "time": "2026-12-05T10:03:11.296430+09:00"
     }
    ],
    "article_count": 14,
@@ -1299,7 +1306,7 @@
      "title": "美 증시 ‘하루 23시간’ 열리는데…월가가 마냥 웃지 못하는 이유",
      "press": "조세일보",
      "url": "https://n.news.naver.com/article/123/0002395541",
-     "time": "2026-12-05T17:00:36.203334+09:00"
+     "time": "2026-12-05T17:03:11.296430+09:00"
     },
     {
      "title": "뉴욕 증시 일제히 하락…트럼프 \"연준 금리 인하해야\"",
@@ -1334,26 +1341,6 @@
    "mc": "3-1"
   },
   {
-   "id": "origin:newsskhynixcokrtradeday2026",
-   "title": "SK하이닉스 강진수 부사장, ‘무역의 날 기념식’서 금탑산업훈장 수훈… 해외 생산 기반 확보해 대한민국 수출 경쟁력 강화",
-   "summary": "▲ 제63회 무역의 날 기념식 현장 세계 최고 수준의 메모리 반도체 기술력을 바탕으로 글로벌 AI 산업 생태계를 주도하고 있는 SK하이닉스가 대한민국 수출 경쟁력 강화에 기여한 공로를 인정받았다. SK하이닉스는 지난 4일 서울 코엑스(COEX)에서 열린 ‘제63회 무역의 날’ 기념식에서 강진수 부사장(Product Planning 출처",
-   "url": "https://news.skhynix.co.kr/trade-day-2026/",
-   "press": "SK하이닉스",
-   "time": "2026-12-04T16:59:35+09:00",
-   "source": "origin",
-   "src": "원천",
-   "theme": "semiconductor",
-   "theme_label": "반도체·AI",
-   "tags": [
-    "반도체",
-    "AI",
-    "데이터센터"
-   ],
-   "relevance": 3,
-   "presses": 1,
-   "mc": ""
-  },
-  {
    "id": "origin:nvidiacombloggtcwashingtondcgiladshainer",
    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
    "summary": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -1380,6 +1367,26 @@
    "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
    "press": "NVIDIA",
    "time": "2026-12-04T08:41:53+09:00",
+   "source": "origin",
+   "src": "원천",
+   "theme": "semiconductor",
+   "theme_label": "반도체·AI",
+   "tags": [
+    "반도체",
+    "AI",
+    "데이터센터"
+   ],
+   "relevance": 3,
+   "presses": 1,
+   "mc": ""
+  },
+  {
+   "id": "origin:ibeusedpredictpregnancycomplications1203",
+   "title": "Could AI be used to predict pregnancy complications?",
+   "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+   "press": "MIT News",
+   "time": "2026-12-04T07:00:00+09:00",
    "source": "origin",
    "src": "원천",
    "theme": "semiconductor",
@@ -1542,7 +1549,7 @@
      "title": "삼성전자, 美 데이터센터 냉각업체 인수 막바지 협상… 역대 최대 ‘빅딜’",
      "press": "조선비즈",
      "url": "https://n.news.naver.com/article/366/0001209603",
-     "time": "2026-12-05T12:00:36.203334+09:00"
+     "time": "2026-12-05T12:03:11.296430+09:00"
     },
     {
      "title": "삼성, AI 데이터센터 '냉각' 승부수…모덱서스 인수 막바지",
@@ -1600,7 +1607,7 @@
      "title": "코스피 상승세 발목 잡은 오픈AI 쇼크… 외국인, 6거래일 만에 순매도 전환",
      "press": "주간동아",
      "url": "https://n.news.naver.com/article/037/0000039262",
-     "time": "2026-12-04T22:00:36.203334+09:00"
+     "time": "2026-12-04T22:03:11.296430+09:00"
     },
     {
      "title": "'AI 수익성' 우려에‥코스피·코스닥 5%대 급락",
@@ -1684,10 +1691,10 @@
    ],
    "related": [
     {
-     "title": "충청권 겨울 호우…서산·천안 12월 일 강우량 최대",
+     "title": "겨울 호우에 '어리둥절'…12월 최고 일강우 기록도",
      "press": "YTN",
-     "url": "https://www.ytn.co.kr/_ln/0103_20261205175638",
-     "time": "2026-12-05T17:56:38+09:00"
+     "url": "https://www.ytn.co.kr/_ln/0115_20261205215259",
+     "time": "2026-12-05T21:52:59+09:00"
     }
    ],
    "article_count": 2,
@@ -1830,6 +1837,36 @@
    "mc": "3-1"
   },
   {
+   "id": "ytn/0103_20261205211632",
+   "title": "'주 7일' 속 강원도 일정까지…이 대통령 잇단 지방 방문 왜?",
+   "url": "https://www.ytn.co.kr/_ln/0103_20261205211632",
+   "press": "YTN",
+   "time": "2026-12-05T21:16:32+09:00",
+   "section": "YTN 사회",
+   "source": "press",
+   "main_rank": null,
+   "theme": "policy",
+   "theme_label": "정책·건설",
+   "tags": [
+    "대통령"
+   ],
+   "presses": 1,
+   "press_list": [
+    "YTN"
+   ],
+   "related": [],
+   "article_count": 1,
+   "breaking": false,
+   "relevance": 4,
+   "civic": true,
+   "summary": "",
+   "leaders": [],
+   "issue_rank": 12,
+   "db_themes": [],
+   "lv": 0,
+   "mc": "1-1"
+  },
+  {
    "id": "ytn/0102_20261205130930",
    "title": "산업은행도 고객정보 유출 가능성...일상화된 해킹",
    "url": "https://www.ytn.co.kr/_ln/0102_20261205130930",
@@ -1860,7 +1897,7 @@
     "한싹",
     "아톤"
    ],
-   "issue_rank": 12,
+   "issue_rank": 13,
    "db_themes": [
     "정보보안 (쿠팡 3,400만명 개인정보 유출)"
    ],
@@ -1892,7 +1929,7 @@
    "civic": true,
    "summary": "이재명 대통령은 사욕을 좌파 또는 우파의 가치로 포장하고 극좌적 선동이 ...",
    "leaders": [],
-   "issue_rank": 13,
+   "issue_rank": 14,
    "db_themes": [],
    "lv": 0,
    "mc": "1-1"
@@ -1926,7 +1963,7 @@
     "대우건설",
     "DL이앤씨"
    ],
-   "issue_rank": 14,
+   "issue_rank": 15,
    "db_themes": [],
    "lv": 0,
    "mc": "3-1"
@@ -1960,7 +1997,7 @@
     "파라텍",
     "포메탈"
    ],
-   "issue_rank": 15,
+   "issue_rank": 16,
    "db_themes": [],
    "lv": 0,
    "mc": "3-1"
@@ -1994,7 +2031,7 @@
     "리튬포어스",
     "하이드로리튬"
    ],
-   "issue_rank": 16,
+   "issue_rank": 17,
    "db_themes": [],
    "lv": 0,
    "mc": "4-2"
@@ -2028,40 +2065,10 @@
     "한화오션",
     "세진중공업"
    ],
-   "issue_rank": 17,
-   "db_themes": [],
-   "lv": 0,
-   "mc": "3-1"
-  },
-  {
-   "id": "ytn/0103_20261205142650",
-   "title": "'주 7일' 속 강원도 일정까지…이 대통령 잇단 지방 방문 왜?",
-   "url": "https://www.ytn.co.kr/_ln/0103_20261205142650",
-   "press": "YTN",
-   "time": "2026-12-05T14:26:50+09:00",
-   "section": "YTN 사회",
-   "source": "press",
-   "main_rank": null,
-   "theme": "policy",
-   "theme_label": "정책·건설",
-   "tags": [
-    "대통령"
-   ],
-   "presses": 1,
-   "press_list": [
-    "YTN"
-   ],
-   "related": [],
-   "article_count": 1,
-   "breaking": false,
-   "relevance": 4,
-   "civic": true,
-   "summary": "",
-   "leaders": [],
    "issue_rank": 18,
    "db_themes": [],
    "lv": 0,
-   "mc": "1-1"
+   "mc": "3-1"
   },
   {
    "id": "ytn/0104_20261205141321",
@@ -2545,24 +2552,6 @@
    "issue_rank": 3
   },
   {
-   "id": "origin:newsskhynixcokrtradeday2026",
-   "title": "SK하이닉스 강진수 부사장, ‘무역의 날 기념식’서 금탑산업훈장 수훈… 해외 생산 기반 확보해 대한민국 수출 경쟁력 강화",
-   "summary": "▲ 제63회 무역의 날 기념식 현장 세계 최고 수준의 메모리 반도체 기술력을 바탕으로 글로벌 AI 산업 생태계를 주도하고 있는 SK하이닉스가 대한민국 수출 경쟁력 강화에 기여한 공로를 인정받았다. SK하이닉스는 지난 4일 서울 코엑스(COEX)에서 열린 ‘제63회 무역의 날’ 기념식에서 강진수 부사장(Product Planning 출처",
-   "press": "SK하이닉스",
-   "time": "2026-12-04T16:59:35+09:00",
-   "url": "https://news.skhynix.co.kr/trade-day-2026/",
-   "theme": "semiconductor",
-   "theme_label": "반도체·AI",
-   "tags": [
-    "반도체",
-    "AI",
-    "데이터센터"
-   ],
-   "relevance": 3,
-   "source": "origin",
-   "src": "원천"
-  },
-  {
    "id": "origin:nvidiacombloggtcwashingtondcgiladshainer",
    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
    "summary": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -2587,6 +2576,24 @@
    "press": "NVIDIA",
    "time": "2026-12-04T08:41:53+09:00",
    "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "theme": "semiconductor",
+   "theme_label": "반도체·AI",
+   "tags": [
+    "반도체",
+    "AI",
+    "데이터센터"
+   ],
+   "relevance": 3,
+   "source": "origin",
+   "src": "원천"
+  },
+  {
+   "id": "origin:ibeusedpredictpregnancycomplications1203",
+   "title": "Could AI be used to predict pregnancy complications?",
+   "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+   "press": "MIT News",
+   "time": "2026-12-04T07:00:00+09:00",
+   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
    "theme": "semiconductor",
    "theme_label": "반도체·AI",
    "tags": [
@@ -2823,6 +2830,24 @@
    "issue_rank": 11
   },
   {
+   "id": "ytn/0103_20261205211632",
+   "title": "'주 7일' 속 강원도 일정까지…이 대통령 잇단 지방 방문 왜?",
+   "summary": "",
+   "press": "YTN",
+   "time": "2026-12-05T21:16:32+09:00",
+   "url": "https://www.ytn.co.kr/_ln/0103_20261205211632",
+   "theme": "policy",
+   "theme_label": "정책·건설",
+   "tags": [
+    "대통령"
+   ],
+   "section": "YTN 사회",
+   "relevance": 4,
+   "source": "press",
+   "leaders": [],
+   "issue_rank": 12
+  },
+  {
    "id": "ytn/0102_20261205130930",
    "title": "산업은행도 고객정보 유출 가능성...일상화된 해킹",
    "summary": "[앵커] 대표적인 국책은행인 산업은행에서도 일부 고객의 개인정보가 외...",
@@ -2844,7 +2869,7 @@
     "한싹",
     "아톤"
    ],
-   "issue_rank": 12
+   "issue_rank": 13
   },
   {
    "id": "ytn/0101_20261205175923",
@@ -2862,7 +2887,7 @@
    "relevance": 4,
    "source": "press",
    "leaders": [],
-   "issue_rank": 13
+   "issue_rank": 14
   },
   {
    "id": "009/0005773758",
@@ -2884,7 +2909,7 @@
     "대우건설",
     "DL이앤씨"
    ],
-   "issue_rank": 14
+   "issue_rank": 15
   },
   {
    "id": "ytn/0104_20261205170155",
@@ -2906,7 +2931,7 @@
     "파라텍",
     "포메탈"
    ],
-   "issue_rank": 15
+   "issue_rank": 16
   },
   {
    "id": "659/0000049315",
@@ -2928,7 +2953,7 @@
     "리튬포어스",
     "하이드로리튬"
    ],
-   "issue_rank": 16
+   "issue_rank": 17
   },
   {
    "id": "648/0000053296",
@@ -2950,24 +2975,6 @@
     "한화오션",
     "세진중공업"
    ],
-   "issue_rank": 17
-  },
-  {
-   "id": "ytn/0103_20261205142650",
-   "title": "'주 7일' 속 강원도 일정까지…이 대통령 잇단 지방 방문 왜?",
-   "summary": "",
-   "press": "YTN",
-   "time": "2026-12-05T14:26:50+09:00",
-   "url": "https://www.ytn.co.kr/_ln/0103_20261205142650",
-   "theme": "policy",
-   "theme_label": "정책·건설",
-   "tags": [
-    "대통령"
-   ],
-   "section": "YTN 사회",
-   "relevance": 4,
-   "source": "press",
-   "leaders": [],
    "issue_rank": 18
   },
   {
