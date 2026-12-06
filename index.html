@@ -1966,8 +1966,8 @@ function newBadge(a){
   return '<span class="nnew" title="새로 들어온 뉴스">NEW</span>';
 }
 
-/* 2026-12-06 v225 — 뉴스 카드 바로 아래 관련주. 게스트는 종목명만(공개),
-   잠금을 풀면 비공개 코드가 상한가 이력·고점 대비 자리를 이 칩에 덧붙인다. */
+/* 2026-12-06 v225 — 뉴스 카드 바로 아래 관련주. 공개 화면은 종목명만,
+   잠금을 풀면 이 칩에 비공개 자료의 숫자가 함께 붙는다. */
 function relRow(a){
   const names = (a.rel || []).filter(Boolean).slice(0, 4);
   if(!names.length) return '';
