@@ -1,6 +1,6 @@
 {
- "v": 217,
- "generated_at": "2026-12-06T12:32:59+09:00",
+ "v": 225,
+ "generated_at": "2026-12-06T15:13:09+09:00",
  "as_of": "2026-12-04",
  "rows": [
   {
@@ -8,70 +8,80 @@
    "rec_price": 9680,
    "name": "*****",
    "state": "진행",
-   "cum": 0.0
+   "cum": 0.0,
+   "new": true
   },
   {
    "date": "2026-12-06",
    "rec_price": 1661,
    "name": "*****",
    "state": "진행",
-   "cum": 0.0
+   "cum": 0.0,
+   "new": true
   },
   {
    "date": "2026-12-06",
    "rec_price": 2815,
    "name": "*****",
    "state": "진행",
-   "cum": 0.0
+   "cum": 0.0,
+   "new": true
   },
   {
    "date": "2026-12-06",
    "rec_price": 21100,
    "name": "*****",
    "state": "진행",
-   "cum": 0.0
+   "cum": 0.0,
+   "new": true
   },
   {
    "date": "2026-12-06",
    "rec_price": 19600,
    "name": "*****",
    "state": "진행",
-   "cum": 0.0
+   "cum": 0.0,
+   "new": true
   },
   {
    "date": "2026-12-05",
    "rec_price": 4080,
    "name": "*****",
    "state": "진행",
-   "cum": 0.0
+   "cum": 0.0,
+   "new": false
   },
   {
    "date": "2026-12-05",
    "rec_price": 56500,
    "name": "*****",
    "state": "진행",
-   "cum": 0.0
+   "cum": 0.0,
+   "new": false
   },
   {
    "date": "2026-12-05",
    "rec_price": 17510,
    "name": "*****",
    "state": "진행",
-   "cum": 0.0
+   "cum": 0.0,
+   "new": false
   },
   {
    "date": "2026-12-05",
    "rec_price": 2240,
    "name": "*****",
    "state": "진행",
-   "cum": 0.0
+   "cum": 0.0,
+   "new": false
   },
   {
    "date": "2026-12-05",
    "rec_price": 33850,
    "name": "*****",
    "state": "진행",
-   "cum": 0.0
+   "cum": 0.0,
+   "new": false
   }
  ],
  "summary": {

@@ -43,6 +43,7 @@ CIVIC_SECTIONS = [
 
 MAX_ARTICLES = 50          
 ARTICLE_LIMIT = 35         
+NEW_MIN = 180              
 ARTICLE_FETCH_WORKERS = 3  
 
 SECTION_DELAY = 0.8        
@@ -57,6 +58,13 @@ FLASH_GRACE_MIN = 90
 FLASH_MIN_FRESH = 2        
 
 THEMES = [
+    ("cooling", "냉각·공조", "#8fd3ff", [
+        # 2026-12-06 v225 — 냉각·공조는 '열을 잡는' 기사에서 반도체·AI보다 앞서야 한다.
+        #   고유 이름(모덱서스·레녹스·플랙트)·장비 이름(칠러·CDU·액침·HVAC)에 무게를 더 둔다.
+        ("냉각", 3), ("공조", 4), ("HVAC", 4), ("모덱서스", 6), ("칠러", 5), ("CDU", 4),
+        ("액침", 5), ("냉동기", 3), ("열관리", 2), ("레녹스", 5), ("플랙트", 5),
+        ("냉각탑", 4), ("항온수", 4), ("데이터센터 냉각", 5), ("냉각시스템", 4),
+    ]),
     ("semiconductor", "반도체·AI", "#5b8cff", [
         ("반도체", 3), ("HBM", 3), ("D램", 3), ("DRAM", 3), ("낸드", 3), ("파운드리", 3),
         ("웨이퍼", 3), ("소부장", 3), ("반도체 장비", 3), ("인공지능", 3), ("AI", 1),
@@ -1366,6 +1374,15 @@ def flow_mark(flow: dict, tid: str, now: datetime) -> str:
     span = (now.date() - date.fromisoformat(run[-1])).days + 1
     return f"{total}-{max(1, span)}"
 
+def load_prev_doc(path: str) -> dict:
+    """직전 회차 자료(같은 경로에 남아 있던 news.json) — NEW 딱지를 붙일 때만 쓴다."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            d = json.load(f)
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
 def load_history(path: str):
     try:
         with open(path, encoding="utf-8") as f:
@@ -1486,6 +1503,11 @@ def _rule(name, themes, strong, kws, stocks):
             "kws": tuple(kws), "stocks": list(stocks)}
 
 LEADER_RULES = (
+    _rule("cooling", ("cooling", "semiconductor", "earnings", "battery"),
+          ("냉각", "공조", "HVAC", "모덱서스", "칠러", "CDU", "액침", "냉동기", "레녹스", "플랙트"),
+          ("냉각", "공조", "HVAC", "모덱서스", "칠러", "CDU", "액침", "냉동기", "열관리",
+           "레녹스", "플랙트", "냉각탑", "항온수", "공조기"),
+          ["워트", "씨케이솔루션", "오텍", "삼성공조", "한중엔시에스", "신성이엔지"]),
     _rule("ai_security", ("aisec", "semiconductor"),
           ("부정행위", "커닝", "스마트안경", "AI 보안", "보안", "해킹", "딥페이크", "피싱",
            "랜섬웨어", "개인정보", "유출", "침해", "정보보호", "악성코드"),
@@ -1673,6 +1695,24 @@ def leaders_for(text: str, theme_id: str | None = None, limit: int = 4, named_te
             return out[:limit]  
     return out
 
+def rel_stocks(text: str, theme_id: str | None = None, named_text: str | None = None, limit: int = 4):
+    """관련주 — 기사에 실제로 붙는 테마 규칙(LEADER_RULES)의 종목만, 제목에 이름이 보이면 앞에.
+
+    leaders_for 와 다르게 LISTED(대형주 이름)는 넣지 않는다. 뉴스 카드 아래 '관련주' 줄은
+    그 테마에서 실제로 상한가가 난 종목을 보여 주는 자리라, 인수자·고객사 이름만으로는 세우지 않는다.
+    """
+    src = mask_entities(text or "")
+    named = mask_entities(named_text if named_text is not None else (text or ""))
+    security = is_security_context(src)
+    for rule in LEADER_RULES:
+        if not _rule_matches(rule, src, named, theme_id, security):
+            continue
+        stocks = _order_stocks(rule, src)
+        hit = [s for s in stocks if s in named]
+        rest = [s for s in stocks if s not in hit]
+        return (hit + rest)[:limit]
+    return []
+
 def theme_leaders(theme_id: str, headlines: list, limit: int = 4):
     base = list(THEME_LEADERS.get(theme_id, []))
     if base:
@@ -1820,6 +1860,7 @@ def collect_flash_news(now: datetime, extra: list | None = None, popular: list |
             "age_min": int(max(0, age)),
             "leaders": leaders_for(title + " " + a.get("summary", ""), tid, limit=2,
                                    named_text=title),
+            "rel": rel_stocks(title + " " + a.get("summary", ""), tid, named_text=title, limit=3),
         })
 
     rows.sort(key=lambda r: r["time"], reverse=True)
@@ -2173,6 +2214,16 @@ def build_issues(cands: list, now: datetime):
 
     for i, c in enumerate(cards):
         c["issue_rank"] = i + 1
+        # 2026-12-06 v225 — 요약이 붙기 전에 분류된 기사가 냉각·공조 기사면 그 테마로 바로잡는다
+        #   (제목만 보고 '반도체·AI'로 가 있던 모덱서스 인수 기사가 대표 사례).
+        if c.get("theme") != "cooling" and c.get("summary"):
+            tid2, _tags2, _rel2 = classify({"title": c.get("title", ""),
+                                            "lede": c.get("summary", ""), "weight": 0.9})
+            if tid2 == "cooling":
+                c["theme"] = "cooling"
+                c["theme_label"] = THEME_LABEL.get("cooling", "냉각·공조")
+        c["rel"] = rel_stocks(c.get("title", "") + " " + (c.get("summary") or ""), c.get("theme"),
+                              named_text=c.get("title", "") + " " + " ".join(c.get("tags") or []), limit=4)
         c["db_themes"] = (c.get("_link") or {}).get("themes") or []
         c["lv"] = card_level(c, c.get("_link"))      
         c.pop("_members", None)
@@ -2762,6 +2813,25 @@ def build(out_path: str):
     kept = issues[:MAX_ARTICLES]
     flash = collect_flash_news(now, extra=candidates, popular=main_items)
 
+    # 2026-12-06 — NEW 딱지: 기사가 **처음 들어온 때**를 자료에 남겨 3시간 동안 NEW 로 보인다.
+    #   · 사이트는 20분마다 다시 만들므로, 이 파일 하나가 '직전 회차'와 '처음 본 때'를 그대로 기억한다.
+    #   · 첫 회차(이전 파일 없음)에는 아무것도 NEW 로 찍지 않는다 — 전부 새것으로 보이면 딱지가 못이 된다.
+    prev = load_prev_doc(out_path)
+    prev_seen = {str(k): str(v) for k, v in (prev.get("seen") or {}).items() if k and v}
+    seen = dict(prev_seen)
+    stamp = now.isoformat(timespec="seconds")
+    for a in list(kept) + list(flash):
+        aid = str(a.get("id") or "")
+        if aid and aid not in seen:
+            # 처음 본 기사 — 기사 시각을 처음 본 때로 적는다(예전 기사를 다시 주워 와도 NEW 가 되지 않게).
+            seen[aid] = str(a.get("time") or stamp)[:25]
+    new_cap = (now - timedelta(minutes=NEW_MIN)).isoformat()
+    for a in list(kept) + list(flash):
+        first = seen.get(str(a.get("id") or "")) or ""
+        a["new"] = bool(first) and first >= new_cap
+    cut_seen = (now - timedelta(days=3)).isoformat()
+    seen = {k: v for k, v in seen.items() if v >= cut_seen}
+
     history = update_history(load_history(out_path), kept, now)
     flow = update_flow(seed_flow(load_flow(out_path), history, now), kept, now)
     for c in kept:
@@ -2812,11 +2882,12 @@ def build(out_path: str):
         "market_mood": market_mood,
         "history": history,
         "flow": flow,
+        "seen": seen,
         "flash": flash,
         "issues": [{k: v for k, v in c.items() if not k.startswith("_")} for c in kept],
         "articles": [{k: c.get(k) for k in ("id", "title", "summary", "press", "time", "url",
                                             "theme", "theme_label", "tags", "section", "relevance",
-                                            "source", "leaders", "issue_rank")
+                                            "source", "leaders", "rel", "new", "issue_rank")
                       if c.get(k) is not None} for c in kept],
     }
 

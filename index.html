@@ -345,6 +345,29 @@
     background:linear-gradient(90deg,rgba(59,130,246,.14),rgba(59,130,246,.03) 66%,rgba(59,130,246,0))}
   .newseed{flex:none;font-size:11.5px;font-weight:900;color:#1a1206;background:linear-gradient(135deg,#8ef0c4,#3ddc97);
     padding:1px 5px;border-radius:5px;white-space:nowrap}
+  /* 2026-12-06 v225 — NEW 딱지: 새로 들어온 기사·새로 붙은 관련주를 한눈에. */
+  .nnew{flex:none;display:inline-flex;align-items:center;font-size:10.5px;font-weight:900;line-height:1;
+    letter-spacing:.2px;color:#fff;background:linear-gradient(135deg,#ff4d6d,#e0244a);
+    padding:3px 5px;border-radius:4px;box-shadow:0 1px 4px rgba(224,36,74,.35)}
+  .icard.isnew{border-left-color:#e0244a}
+  .nrel{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:6px}
+  .nrel>b{flex:none;font-size:11.5px;font-weight:900;color:#7b2500;letter-spacing:-.2px}
+  .nrel-c{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:800;color:#243b62;
+    background:rgba(79,140,255,.09);border:1px solid rgba(79,140,255,.32);border-radius:5px;
+    padding:1px 6px;letter-spacing:-.2px;cursor:pointer;white-space:nowrap}
+  .nrel-c i{font-style:normal;font-weight:800;font-size:10.5px;color:#5b3f8f;background:rgba(124,92,255,.12);
+    border-radius:3px;padding:0 3px}
+  .nrel-c.our{color:#7b2500;background:rgba(255,160,60,.13);border-color:rgba(255,150,40,.45)}
+  .nrel-c:active{opacity:.7}
+  html[data-theme="dark"] .nrel>b{color:#f9c39a}
+  html[data-theme="dark"] .nrel-c{color:#dfe9fb;background:rgba(88,143,246,.16);border-color:rgba(88,143,246,.45)}
+  html[data-theme="dark"] .nrel-c i{color:#e6dcff;background:rgba(124,92,255,.25)}
+  html[data-theme="dark"] .nrel-c.our{color:#ffe0bd;background:rgba(255,150,40,.18);border-color:rgba(255,170,80,.5)}
+  /* 📈 추천주 — 오늘 새로 담은 줄 */
+  .tk-d .nnew,.nnew.tk-nw{display:inline-block;font-style:normal;font-size:8.6px;font-weight:900;line-height:1;
+    color:#fff;background:linear-gradient(135deg,#ff4d6d,#e0244a);border-radius:3px;padding:2px 3px;
+    margin-left:3px;vertical-align:middle;letter-spacing:.2px}
+  .tk-r.isnew{background:rgba(224,36,74,.05)}
   .cl-sum{font-size:13.8px;color:#3e372f;line-height:1.5;margin:0}
   .cl-rel{display:block;margin-top:2px}
   .cl-rel a{display:block;font-size:13.5px;color:#433b32;padding:5px 0 4px;border-top:1px dashed var(--line);line-height:1.4}
@@ -1938,13 +1961,28 @@ function themeChip(a){
   return `<span class="sep">·</span><span class="cl-th"${st} title="${esc(t)}">${esc(t)}</span>`;
 }
 
+function newBadge(a){
+  if(!a || !a.new) return '';
+  return '<span class="nnew" title="새로 들어온 뉴스">NEW</span>';
+}
+
+/* 2026-12-06 v225 — 뉴스 카드 바로 아래 관련주. 게스트는 종목명만(공개),
+   잠금을 풀면 비공개 코드가 상한가 이력·고점 대비 자리를 이 칩에 덧붙인다. */
+function relRow(a){
+  const names = (a.rel || []).filter(Boolean).slice(0, 4);
+  if(!names.length) return '';
+  const chips = names.map(nm => `<span class="nrel-c" data-name="${esc(nm)}" role="button" tabindex="0"
+    title="${esc(ovStockName('', nm))} — 누르면 차트">${esc(ovStockName('', nm))}</span>`).join('');
+  return `<div class="nrel" data-rel="${esc(a.id || '')}"><b>🏢 관련주</b>${chips}</div>`;
+}
+
 function flashHtml(a){
-  const cls = `cl-it${a.breaking ? ' brk' : ''}`;
+  const cls = `cl-it${a.breaking ? ' brk' : ''}${a.new ? ' isnew' : ''}`;
   return `<a class="${cls}" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">
     <span class="cl-t">${hm(a.time)||relTime(a.time)}</span>
     <span class="cl-b">
       <span class="cl-tt">${esc(a.title)}</span>
-      <span class="cl-meta"><span class="src">${esc(a.press||'')}</span>${themeChip(a)}${leadBadge(a.leaders)}</span>
+      <span class="cl-meta"><span class="src">${esc(a.press||'')}</span>${newBadge(a)}${themeChip(a)}${leadBadge(a.leaders)}</span>
     </span>
   </a>`;
 }
@@ -1968,14 +2006,15 @@ function issueHtml(a, i){
   
   const seed = (!(a.db_themes && a.db_themes.length) && pressN >= 3 && a.theme !== 'macro')
     ? `<span class="newseed" title="우리 테마 DB에 아직 없는 새 이슈">새 이슈</span>` : '';
-  return `<article class="cl-it icard${a.lv === 2 ? ' t2' : (a.lv === 1 ? ' t1' : '')}${open?' open':''}" data-id="${esc(a.id)}">
+  return `<article class="cl-it icard${a.lv === 2 ? ' t2' : (a.lv === 1 ? ' t1' : '')}${a.new ? ' isnew' : ''}${open?' open':''}" data-id="${esc(a.id)}">
     ${rank !== '' ? `<span class="cl-t">${rank}</span>` : ''}
     <div class="cl-b">
       <a class="cl-tt" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a>
       <div class="cl-meta">
-        <span class="src">${hm(a.time)||relTime(a.time)} · ${esc(a.press||'')}</span>${themeChip(a)}${seed}${leadBadge(a.leaders)}${pressBadge}
+        <span class="src">${hm(a.time)||relTime(a.time)} · ${esc(a.press||'')}</span>${newBadge(a)}${themeChip(a)}${seed}${leadBadge(a.leaders)}${pressBadge}
         ${det ? `<button class="cl-exp exp" type="button" aria-label="요약과 다른 매체 기사 펼치기">${open?'▴':'▾'}</button>` : ''}
       </div>
+      ${relRow(a)}
       ${det}
     </div>
   </article>`;
@@ -2070,7 +2109,7 @@ function paintTrack(){
     const shut = r.state === '마감';
     const cum = Number(r.cum);
     return `<div class="tk-r">` +
-      `<span class="tk-d">${esc(trackMD(r.date))}</span>` +
+      `<span class="tk-d">${esc(trackMD(r.date))}${r.new ? '<i class="nnew tk-nw">NEW</i>' : ''}</span>` +
       `<span class="tk-p">${esc(trackPrice(r.rec_price))}</span>` +
       `<span class="tk-nm"><span class="tk-mask">*****</span></span>` +
       `<span class="tk-st${shut ? ' shut' : ''}">${shut ? '마감' : '진행'}</span>` +
